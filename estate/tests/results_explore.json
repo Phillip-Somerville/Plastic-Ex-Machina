@@ -1,0 +1,50 @@
+{
+ "A_exhaustive_configs": 240,
+ "A_exhaustive_identical": true,
+ "A_failures": [],
+ "A_depths_covered": {
+  "0": 240,
+  "1": 269,
+  "2": 208,
+  "3": 155,
+  "4": 95,
+  "5": 48,
+  "6": 16,
+  "7": 7,
+  "8": 1
+ },
+ "joint_provenance_no_conjunction": true,
+ "joint_provenance_fragments_exist": true,
+ "B_education_split": "train (the postings count training passages only, by design)",
+ "B_education_contexts_checked": 525,
+ "B_education_postings_equal": true,
+ "B_education_mismatches": [],
+ "B_seconds": 7.4,
+ "C_new_literal_found_by_literal_context": true,
+ "C_new_literal_as_context": true,
+ "C_returned_literals_certified": true,
+ "C_reinterpretation_or_instruction_rewrote_history": true,
+ "C_new_literal_found_by_type_symbol_after_instruction": true,
+ "C_type_symbol_now": [
+  "noun.animal/NN"
+ ],
+ "E_guard_rejects_occurrence_symbols": true,
+ "E_guard_rejects_right_context": true,
+ "E_guard_needs_cursor": true,
+ "E_guard_view_mode_agree": true,
+ "F_prospective_equals_snapshot_at_cursor": true,
+ "F_type_symbol_as_of_cursor": [
+  "unknown/NN"
+ ],
+ "F_future_passages_invisible": true,
+ "F_cursor_position_bounds_own_passage": true,
+ "F_prospective_at_position_equals_snapshot": true,
+ "F_retrospective_differs_so_test_is_sensitive": true,
+ "B_personal_contexts_checked": 500,
+ "B_personal_postings_equal": true,
+ "B_personal_mismatches": [],
+ "D_education_estate_unchanged": true,
+ "D_personal_estate_unchanged": true,
+ "seconds": 173.3,
+ "all_pass": true
+}
