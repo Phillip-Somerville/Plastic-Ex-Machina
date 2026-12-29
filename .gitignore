@@ -1,5 +1,5 @@
 # Estates, corpora and regenerated substrates never enter the repository
-estate/
+estates-local/
 estates/
 *.sqlite
 *.sqlite-wal

@@ -1,0 +1,76 @@
+{
+ "1": {
+  "ok": true,
+  "files": 25,
+  "mismatched": [],
+  "bytes": 83325540
+ },
+ "2": {
+  "ok": true,
+  "tables": 14,
+  "differing": [],
+  "queries_identical": true
+ },
+ "3": {
+  "ok": true,
+  "passages_rederived": 1230,
+  "thread_mismatches": 0,
+  "certificates": 53388,
+  "certificate_failures": 0,
+  "literal_failures": 0,
+  "postings_equal_recount": true
+ },
+ "4": {
+  "ok": true,
+  "differing": []
+ },
+ "5": {
+  "ok": true,
+  "max_deviation": 0.0,
+  "tokens": 38,
+  "file": "spr_type_s0_n3000.safetensors"
+ },
+ "6": {
+  "ok": true,
+  "new_passages": 1,
+  "new_units": 11,
+  "turns": 1,
+  "feedback": 1,
+  "earlier_content_unchanged": true
+ },
+ "7": {
+  "ok": true,
+  "identical_at_start": true,
+  "diverged": true,
+  "parent": "personal-1"
+ },
+ "8": {
+  "ok": null,
+  "status": "deferred until hosting (agreed 29 Dec 2026)"
+ },
+ "9": {
+  "ok": true,
+  "symbol_split": "noun.artifact/NN -> (<= 6 letters) + noun.artifact.long/NN (> 6)",
+  "tokens_moved": 11361,
+  "tokens_kept": 27660,
+  "composed_pairs_accuracy_first_3000_validation_words": {
+   "v1": 0.4087,
+   "v1_1": 0.4087
+  },
+  "literal_untouched": true
+ },
+ "10": {
+  "ok": true,
+  "wrong_passphrase_rejected": true,
+  "restored_identically": true,
+  "compatible_with_education": true,
+  "repository_estate_files": [],
+  "ciphertext_contains_no_plaintext": true
+ },
+ "11": {
+  "ok": true,
+  "frozen_files": 9,
+  "changed": []
+ },
+ "seconds": 240
+}

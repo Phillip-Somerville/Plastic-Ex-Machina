@@ -1,0 +1,79 @@
+{
+ "field": "literal",
+ "passages": 1230,
+ "literal_bytes": 7922068,
+ "word_occurrences": 1350878,
+ "word_units": 50302,
+ "gap_units": 3168,
+ "irregular_case_units": 488,
+ "case_codes": {
+  "1": 123393,
+  "0": 1202727,
+  "2": 21904,
+  "3": 2854
+ },
+ "unit_certificate_bytes": {
+  "word": 1496841,
+  "gap": 96490
+ },
+ "unit_string_bytes": {
+  "word": 434553,
+  "gap": 29882
+ },
+ "address_stream_bytes": 5067638,
+ "address_bits_per_occurrence": 30,
+ "exit_collisions": [
+  [
+   "they’d",
+   "griot"
+  ],
+  [
+   "thickets",
+   "nancy"
+  ],
+  [
+   "range",
+   "tuneless"
+  ],
+  [
+   "grandees",
+   "satisfaction’s"
+  ],
+  [
+   "rumpled",
+   "overlapped"
+  ],
+  [
+   "mademoiselle’s",
+   "edmund's"
+  ],
+  [
+   "progressive",
+   "parabolic"
+  ],
+  [
+   "truthful",
+   "schlegel"
+  ],
+  [
+   "revives",
+   "binmore's"
+  ],
+  [
+   "knobs",
+   "brucellosis"
+  ]
+ ],
+ "n_exit_collision_groups": 12,
+ "overrides": 0,
+ "units_too_long_for_16bit_N": 0,
+ "certify_and_verify_seconds": 45.4,
+ "certificate_bits_per_payload_bit": 3.82,
+ "whole_passage_option": {
+  "median_passage_bytes": 7889.5,
+  "max_passage_bytes": 31823,
+  "passages_over_16bit_N_limit": 822,
+  "N_limit_bytes": 2926,
+  "estimated_certificate_bytes": 22191630
+ }
+}
