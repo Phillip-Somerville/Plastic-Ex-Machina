@@ -7,13 +7,14 @@ Discount and minimum support chosen on validation. Unseen test words stay in the
 Composition: P(w|L,z,R) ∝ P(w|z) * (P(w|L,z)/P(w|z))^a * (P(w|z,R)/P(w|z))^b, normalised over
 the central symbol's members; a = b = 1 is the plain conditional-independence form.
 
-Usage: python3 kjv_resolution.py DATA_DIR SPLIT OUT_JSON
+Usage: python3 kjv_resolution.py DATA_DIR SPLIT OUT_JSON [LABELS_PKL]
 """
 import pickle, collections, math, sys, json, random, time
 
 DATA, SP, OUT = sys.argv[1], int(sys.argv[2]), sys.argv[3]
+LABELS = sys.argv[4] if len(sys.argv) > 4 else None
 C = pickle.load(open(f'{DATA}/common.pkl', 'rb')); V = C['vocab']
-lab = pickle.load(open(f'{DATA}/{SP}/p.pkl', 'rb'))['lab']
+lab = pickle.load(open(LABELS or f'{DATA}/{SP}/p.pkl', 'rb'))['lab']
 NP = 7  # ids 0..6: punctuation and verse boundary
 sym = [('punct', V[i]) for i in range(NP)] + [(l[1], l[2]) for l in lab]
 st = [tuple(map(int, l.split())) for l in open(f'{DATA}/{SP}/stream.txt')]
@@ -41,14 +42,14 @@ def keys(zv, i):
 KINDS = ('S', 'L', 'R', 'C3', 'L3', 'R3', 'C5')
 DB = {k: collections.defaultdict(collections.Counter) for k in KINDS}
 items = {0: [], 1: [], 2: []}
-for f, v in verses:
+for vi, (f, v) in enumerate(verses):
     zv = [sym[t] for t in v]
     for i, t in enumerate(v):
         if t < NP: continue
         kk = keys(zv, i)
         if f == 0:
             for k in KINDS: DB[k][kk[k]][t] += 1
-        items[f].append((t, kk))
+        items[f].append((t, kk, vi))
 TOT = {k: {c: sum(n.values()) for c, n in DB[k].items()} for k in KINDS}
 
 class Est:
@@ -82,7 +83,7 @@ METHODS = {
 
 def evaluate(e, rows, fn, floor=1e-5):
     ok = []; lb = []
-    for t, kk in rows:
+    for t, kk, _ in rows:
         S = e.base(kk['S'])
         if not S: ok.append(0); lb.append(-math.log2(floor)); continue
         P = fn(e, kk, S); g = max(P, key=lambda w: (P[w], -w))
@@ -108,17 +109,24 @@ for name, lo, ro, ws in (('composed left x right pairs', ['L'], ['R'], (0.5, 0.7
     res[name] = dict(acc=mean(ok), bits=mean(lb), weights=best, ok=ok)
     print(f'{name:28s} acc {mean(ok):.4f}  bits {mean(lb):.3f}  (weights {best})', flush=True)
 
-# paired verse-free bootstrap over test words is replaced by word-level bootstrap here (record notes verse level)
-r = random.Random(0); n = len(items[2])
-def ci(a, b):
-    d = [x - y for x, y in zip(res[a]['ok'], res[b]['ok'])]
-    bs = sorted(mean([d[r.randrange(n)] for _ in range(n)]) for _ in range(200))
-    return mean(d), bs[5], bs[194]
-cmp = {'triples vs quintuple': ci('composed left x right triples', 'centred quintuple'),
-       'pairs vs triple': ci('composed left x right pairs', 'centred triple')}
-print(cmp)
-unseen = sum(1 for t, kk in items[2] if not DB['S'].get(kk['S']) or t not in DB['S'][kk['S']]) / n
+# paired cluster bootstrap: resample verses (clusters) with replacement, 2,000 resamples, as in Phase I
+import numpy as np
+n = len(items[2]); cl = np.array([v for _, _, v in items[2]]); _, cl = np.unique(cl, return_inverse=True); K = cl.max() + 1
+rng = np.random.default_rng(0); W = np.stack([np.bincount(rng.integers(0, K, K), minlength=K) for _ in range(2000)])  # resample weights per verse
+cnt = np.bincount(cl, minlength=K).astype(float)
+def boot(x):
+    s = np.bincount(cl, weights=np.asarray(x, float), minlength=K); b = (W @ s) / (W @ cnt)
+    return float(np.mean(x)), float(np.percentile(b, 2.5)), float(np.percentile(b, 97.5))
+for k in res: res[k]['acc_ci'] = boot(res[k]['ok'])[1:]
+def ci(a, b): return boot(np.array(res[a]['ok']) - np.array(res[b]['ok']))
+cmp = {'composed triples - enumerated quintuple': ci('composed left x right triples', 'centred quintuple'),
+       'composed pairs - enumerated triple': ci('composed left x right pairs', 'centred triple'),
+       'centred quintuple - centred triple': ci('centred quintuple', 'centred triple')}
+print('clusters (verses):', K, 'resamples: 2000')
+for k, v in res.items(): print(f'  {k:30s} {v["acc"]:.4f} [{v["acc_ci"][0]:.4f}, {v["acc_ci"][1]:.4f}]')
+for k, v in cmp.items(): print(f'  {k:45s} {v[0]:+.4f} [{v[1]:+.4f}, {v[2]:+.4f}]')
+unseen = sum(1 for t, kk, _ in items[2] if not DB['S'].get(kk['S']) or t not in DB['S'][kk['S']]) / n
 json.dump(dict(split=SP, test_words=n, unseen_share=unseen, seconds=time.time() - t0,
                results={k: {a: b for a, b in v.items() if a != 'ok'} for k, v in res.items()},
-               comparisons=cmp), open(OUT, 'w'), indent=1)
+               comparisons=cmp, bootstrap='paired cluster bootstrap over verses, 2000 resamples, seed 0'), open(OUT, 'w'), indent=1)
 print('test words', n, 'unseen', round(unseen, 4), 'seconds', round(time.time() - t0))

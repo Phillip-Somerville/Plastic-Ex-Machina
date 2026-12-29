@@ -77,3 +77,110 @@ Findings and deviations:
 - **Wikimedia rate-limits** this workspace's shared address; pages were fetched 50 per request. Each passage
   records its page revision, but `fetch.py` fetches the current revision: exact reproduction needs a
   fetch-by-revision mode (to do).
+
+## Literal conservation and the frozen education corpus (29 Dec 2026)
+
+Accepted as assembled; no retrospective top-up or rebalancing.
+
+- **Literal and derived text are separate** (`corpus/literal.py`). Each passage conserves its `literal` source
+  text and carries `derived = normalise_v1(literal)`. Placeholders (`<URL>`, `<FORMULA>`, `<CODE>`), straight
+  quotes, plain dashes, hyphen rejoining, whitespace collapse and marker removal exist only in the derived
+  form. Gutenberg plain-text literals are exact character spans of the downloaded file (all 1,230 spans
+  checked); marked-up sources conserve their rendered text with every formula and code block verbatim.
+- **Revision-pinned retrieval.** Wikimedia pages are fetched by recorded revision ID and cached as wikitext;
+  Wikibooks budgets are replayed over every page consulted (`consulted_pages.json`).
+- **Rebuild check.** From pinned sources, the derived text equals the accepted corpus for 1,222 of 1,230
+  passages. The other 8 (Russell, *Introduction to Mathematical Philosophy*; Thompson, *Calculus Made Easy*;
+  Gutenberg HTML only) are flagged corrected renderings: the accepted text had silently dropped inline
+  mathematics encoded as `<img data-tex=…>`.
+- **Archive.** `archives/education-corpus-v1.zip` (28 MB; SHA-256 in `archives/SHA256SUMS`): corpus, register,
+  provenance, every cited source file as downloaded (614 files plus Brown), code, README, MANIFEST.sha256
+  (670 files).
+- **Recorded limitations:** Gutenberg is 45% of the corpus (556k of 1.24M words), almost all pre-1930;
+  contemporary dialogue is thin (Wikinews, 1961 Brown press, pre-1930 drama); practical instruction 11.6%
+  against 15%.
+
+## Clustered bootstrap restored
+
+KJV intervals are again a paired cluster bootstrap over verses, 2,000 resamples (`benchmarks/kjv`); the
+contemporary benchmark clusters by passage. KJV, frozen Phase I labels:
+
+| Comparison | Record | Rebuilt |
+|---|---|---|
+| Composed triples − enumerated quintuple | +2.0 [+1.8, +2.2] | +1.85 [+1.64, +2.06] |
+| Composed pairs − enumerated triple | +0.33 [+0.15, +0.52] | +0.35 [+0.16, +0.53] |
+
+## Schema v1 classifier (`estate/classifier.py`)
+
+One configurable classifier. With Phase I settings (archaic normalisation, Phase I tables, first WordNet
+sense) it reproduces **all 12,838 frozen KJV split-0 labels exactly** (`estate/tests/kjv_regression.py`).
+Schema v1 adds: contraction splitting with clitics as function words; indefinite pronouns, discourse words,
+further quantifiers, spatial, linking and wh-ever words; names subdivided into person, location,
+organisation and other; placeholder and numeral symbols; majority WordNet sense by SemCor counts.
+
+**KJV regression with schema v1 labels** (archaic on): 1.0% of tokens change semantic class, 0.02% syntactic;
+every resolution figure within 0.15 points of Phase I (58.02, 63.60, 62.85, 67.06, 67.91, 67.40, 69.75%),
+composed triples − quintuple +1.85 [+1.64, +2.06]. Passes the 0.5-point criterion.
+
+## Contemporary resolution benchmark (`benchmarks/contemporary/resolution.py`)
+
+True symbol chains, training passages only for counts, parameters on validation, scored on 136,288 words in
+126 held-out test passages; paired passage bootstrap, 2,000 resamples. 3.8% of test words never occur in training.
+
+| Resolution | KJV (Phase I) | Contemporary, occurrence | Contemporary, type majority |
+|---|---|---|---|
+| Individual symbol | 58.0% | 37.3% [36.1, 38.6] | 38.3% [37.1, 39.6] |
+| Left pair | 63.7% | 41.5% | 42.4% |
+| Right pair | 62.8% | 41.1% | 42.1% |
+| Centred triple | 67.2% | 43.7% | 44.8% |
+| Centred quintuple | 67.9% | 43.8% | 45.0% |
+| Composed pairs | 67.5% | 44.3% | 45.4% |
+| Composed triples | 69.9% | 45.7% [44.5, 46.9] | 46.9% [45.7, 48.1] |
+| Alphabet (symbols) | 436 | 816 | 496 |
+
+- **The relational result transfers:** composed triples beat the enumerated quintuple by +1.90 [+1.71, +2.10]
+  (occurrence) and +1.91 [+1.69, +2.13] (type), as on the KJV; composed pairs beat the enumerated triple by
+  +0.56 [+0.35, +0.76]. On triple configurations unseen in training (16% of words), composition gives 39.1%
+  against 36.1% for enumeration.
+- **Absolute resolution is much lower** than on the KJV (37–47% against 58–70%): a larger, more varied vocabulary.
+  Content words 10–20%, names 2–10%, function words 64–73%.
+- **Occurrence-specific labels resolve about 1 point worse** than type-majority labels here: per-token tags
+  enlarge the alphabet (816 against 496) and spread counts. Retrospective resolution rewards consistent labels,
+  so this does not settle whether occurrence labels carry more structure in the chain itself (the random-alphabet
+  lesson of Phase I); both are kept and reported.
+- Names: 9,045 types, of which 1,254 person, 614 location, 15 organisation, 7,162 other. WordNet has no
+  class for 0.8% of training tokens.
+
+## Canonical iterator encoding of literals (`estate/iterator.py`)
+
+Architectural clarification of 29 Dec 2026: the iterator's prospective computational faculties stay out of
+Version 0.1, but its canonical encoding is the **conserved numerical representation of literals**. Integer
+identifiers are database addresses only.
+
+- **Reference.** The frozen `verify.py` of *Exact Symbolic Recovery* (Encoder A′, seed 0.087801), copied unchanged
+  into `estate/canonical/` (SHA-256 `34c2ef11…851652ec`); rerun here, its output is byte-identical to the
+  published expected output (ALL CHECKS PASSED). The packed certificate is the Encrostic format:
+  N (16 bits) | exit − A (39) | jHang + 1 (2) | |J| flags (N − 2) | last | esc; every unit from the canonical seed.
+- **Cross-check against the established derivation.** Reproduces the Encrostic King James account exactly:
+  12,851 types, 366,026 certificate bytes against 104,414 string bytes, one exit collision (hodesh / joshbekashah).
+- **Education corpus, literal text** (`estate/iterator_account_education_v1.json`): the literal decomposes into
+  50,302 word units (lower-cased, plus 488 forms whose case a 2-bit code cannot restore) and 3,168 gap units
+  (the exact characters between words); 1,350,878 word occurrences. Every unit was encoded, decoded, checked to
+  close on the canonical seed and re-encoded to identical bytes (45 s). No overrides; no unit near the 16-bit N limit.
+
+| Representation | Bytes |
+|---|---|
+| Literal text, UTF-8 | 7,922,068 |
+| Unit certificates (word 1,496,841 + gap 96,490) | 1,593,331 |
+| Unit strings, for comparison | 464,435 |
+| Address stream (gap, word, case per occurrence; 30 bits fixed width) | 5,067,638 |
+| Certified units + address stream (reconstructs every passage exactly) | 6,660,969 |
+| Whole-passage certificates, estimated (≈2.8× payload) | ≈22,200,000 |
+
+- **Storage implication.** Certificates cost 3.4× the strings they conserve (Encrostic: 3.5×), but units are
+  stored once, so the marginal cost over an ordinary address-based database is the unit certificates:
+  1.6 MB for this corpus, about 1.2 bytes per word occurrence, growing only with new vocabulary.
+- **Exit values are not identities:** 12 exit collisions among 53,470 units; the full certificate distinguishes them.
+  The database key therefore stays an integer address; the certificate is the conserved value.
+- **Whole-passage certification is not recommended:** about 2.8× the literal, and 822 of 1,230 passages exceed the
+  16-bit N field (payloads above about 2.9 KB), which would require changing the established format.
