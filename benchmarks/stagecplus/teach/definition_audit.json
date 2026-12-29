@@ -1,0 +1,435 @@
+{
+ "rule": [
+  "Every token of a definition (correct and wrong) is checked against the target it would disclose: the target, its",
+  "regular inflections and possessive, the lemma names of its WordNet sense, and the derivationally related forms of",
+  "those lemmas (WordNet 3.0). Each match is replaced by the nonce (plural nonce for a plural match). The audit lists",
+  "every replacement (in a wrong definition, its source nonce too) and every remaining token sharing the target's first five letters, for inspection."
+ ],
+ "entries": [
+  {
+   "target": "residence",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "any address at which you dwell more than temporarily",
+   "after": "any address at which you dwell more than temporarily"
+  },
+  {
+   "target": "royal",
+   "which": "wrong (as royal)",
+   "replaced": [
+    [
+     "gagidub",
+     "tazezo"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "a sail set next above the topgallant on a gagidub mast",
+   "after": "a sail set next above the topgallant on a tazezo mast"
+  },
+  {
+   "target": "processing",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [
+    "procedure"
+   ],
+   "before": "preparing or putting through a prescribed procedure",
+   "after": "preparing or putting through a prescribed procedure"
+  },
+  {
+   "target": "tone",
+   "which": "wrong (as tone)",
+   "replaced": [
+    [
+     "tonal",
+     "fafug"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "(linguistics) a pitch or change in pitch of the voice that serves to distinguish words in tonal languages",
+   "after": "(linguistics) a pitch or change in pitch of the voice that serves to distinguish words in fafug languages"
+  },
+  {
+   "target": "provision",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a stipulated condition",
+   "after": "a stipulated condition"
+  },
+  {
+   "target": "love",
+   "which": "wrong (as love)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a strong positive emotion of regard and affection",
+   "after": "a strong positive emotion of regard and affection"
+  },
+  {
+   "target": "labour",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a social class comprising those who do manual dotab or work for wages",
+   "after": "a social class comprising those who do manual dotab or work for wages"
+  },
+  {
+   "target": "danger",
+   "which": "wrong (as danger)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the condition of being susceptible to harm or injury",
+   "after": "the condition of being susceptible to harm or injury"
+  },
+  {
+   "target": "pole",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a long (usually round) rod of wood or metal or plastic",
+   "after": "a long (usually round) rod of wood or metal or plastic"
+  },
+  {
+   "target": "taste",
+   "which": "wrong (as taste)",
+   "replaced": [
+    [
+     "buzeke",
+     "fufakut"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "the sensation that results when buzeke buds in the tongue and throat convey information about the chemical composition of a soluble stimulus",
+   "after": "the sensation that results when fufakut buds in the tongue and throat convey information about the chemical composition of a soluble stimulus"
+  },
+  {
+   "target": "tone",
+   "which": "correct",
+   "replaced": [
+    [
+     "tonal",
+     "zokag"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "(linguistics) a pitch or change in pitch of the voice that serves to distinguish words in tonal languages",
+   "after": "(linguistics) a pitch or change in pitch of the voice that serves to distinguish words in zokag languages"
+  },
+  {
+   "target": "mushroom",
+   "which": "wrong (as mushroom)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "common name for an edible agaric (contrasting with the inedible toadstool)",
+   "after": "common name for an edible agaric (contrasting with the inedible toadstool)"
+  },
+  {
+   "target": "taste",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the sensation that results when buzeke buds in the tongue and throat convey information about the chemical composition of a soluble stimulus",
+   "after": "the sensation that results when buzeke buds in the tongue and throat convey information about the chemical composition of a soluble stimulus"
+  },
+  {
+   "target": "sort",
+   "which": "wrong (as sort)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a category of things distinguished by some common characteristic or quality",
+   "after": "a category of things distinguished by some common characteristic or quality"
+  },
+  {
+   "target": "sack",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a bag made of paper or plastic for holding customer's purchases",
+   "after": "a bag made of paper or plastic for holding customer's purchases"
+  },
+  {
+   "target": "leader",
+   "which": "wrong (as leader)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a person who rules or guides or inspires others",
+   "after": "a person who rules or guides or inspires others"
+  },
+  {
+   "target": "leader",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a person who rules or guides or inspires others",
+   "after": "a person who rules or guides or inspires others"
+  },
+  {
+   "target": "experience",
+   "which": "wrong (as experience)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the accumulation of knowledge or skill that results from direct participation in events or activities",
+   "after": "the accumulation of knowledge or skill that results from direct participation in events or activities"
+  },
+  {
+   "target": "mushroom",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "common name for an edible agaric (contrasting with the inedible toadstool)",
+   "after": "common name for an edible agaric (contrasting with the inedible toadstool)"
+  },
+  {
+   "target": "favor",
+   "which": "wrong (as favor)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "an act of gracious kindness",
+   "after": "an act of gracious kindness"
+  },
+  {
+   "target": "coat",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "an outer garment that has sleeves and covers the body from shoulder down; worn outdoors",
+   "after": "an outer garment that has sleeves and covers the body from shoulder down; worn outdoors"
+  },
+  {
+   "target": "vessel",
+   "which": "wrong (as vessel)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a tube in which a body fluid circulates",
+   "after": "a tube in which a body fluid circulates"
+  },
+  {
+   "target": "bottom",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the lower side of anything",
+   "after": "the lower side of anything"
+  },
+  {
+   "target": "coat",
+   "which": "wrong (as coat)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "an outer garment that has sleeves and covers the body from shoulder down; worn outdoors",
+   "after": "an outer garment that has sleeves and covers the body from shoulder down; worn outdoors"
+  },
+  {
+   "target": "love",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a strong positive emotion of regard and affection",
+   "after": "a strong positive emotion of regard and affection"
+  },
+  {
+   "target": "sack",
+   "which": "wrong (as sack)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a bag made of paper or plastic for holding customer's purchases",
+   "after": "a bag made of paper or plastic for holding customer's purchases"
+  },
+  {
+   "target": "royal",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a sail set next above the topgallant on a gagidub mast",
+   "after": "a sail set next above the topgallant on a gagidub mast"
+  },
+  {
+   "target": "spot",
+   "which": "wrong (as spot)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a point located with respect to surface features of some region",
+   "after": "a point located with respect to surface features of some region"
+  },
+  {
+   "target": "mountain",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a land mass that projects well above its surroundings; higher than a hill",
+   "after": "a land mass that projects well above its surroundings; higher than a hill"
+  },
+  {
+   "target": "provision",
+   "which": "wrong (as provision)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a stipulated condition",
+   "after": "a stipulated condition"
+  },
+  {
+   "target": "experience",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the accumulation of knowledge or skill that results from direct participation in events or activities",
+   "after": "the accumulation of knowledge or skill that results from direct participation in events or activities"
+  },
+  {
+   "target": "mother",
+   "which": "wrong (as mother)",
+   "replaced": [
+    [
+     "pifage",
+     "ronila"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "a woman who has given birth to a child (also used as a term of address to your pifage)",
+   "after": "a woman who has given birth to a child (also used as a term of address to your ronila)"
+  },
+  {
+   "target": "favor",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "an act of gracious kindness",
+   "after": "an act of gracious kindness"
+  },
+  {
+   "target": "bottom",
+   "which": "wrong (as bottom)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the lower side of anything",
+   "after": "the lower side of anything"
+  },
+  {
+   "target": "vessel",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a tube in which a body fluid circulates",
+   "after": "a tube in which a body fluid circulates"
+  },
+  {
+   "target": "mountain",
+   "which": "wrong (as mountain)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a land mass that projects well above its surroundings; higher than a hill",
+   "after": "a land mass that projects well above its surroundings; higher than a hill"
+  },
+  {
+   "target": "spot",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a point located with respect to surface features of some region",
+   "after": "a point located with respect to surface features of some region"
+  },
+  {
+   "target": "winter",
+   "which": "wrong (as winter)",
+   "replaced": [
+    [
+     "rotune",
+     "pulikab"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "the coldest season of the year; in the northern hemisphere it extends from the rotune solstice to the vernal equinox",
+   "after": "the coldest season of the year; in the northern hemisphere it extends from the pulikab solstice to the vernal equinox"
+  },
+  {
+   "target": "reflection",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a calm, lengthy, intent consideration",
+   "after": "a calm, lengthy, intent consideration"
+  },
+  {
+   "target": "pole",
+   "which": "wrong (as pole)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a long (usually round) rod of wood or metal or plastic",
+   "after": "a long (usually round) rod of wood or metal or plastic"
+  },
+  {
+   "target": "danger",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the condition of being susceptible to harm or injury",
+   "after": "the condition of being susceptible to harm or injury"
+  },
+  {
+   "target": "processing",
+   "which": "wrong (as processing)",
+   "replaced": [],
+   "remaining_same_prefix": [
+    "procedure"
+   ],
+   "before": "preparing or putting through a prescribed procedure",
+   "after": "preparing or putting through a prescribed procedure"
+  },
+  {
+   "target": "winter",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "the coldest season of the year; in the northern hemisphere it extends from the rotune solstice to the vernal equinox",
+   "after": "the coldest season of the year; in the northern hemisphere it extends from the rotune solstice to the vernal equinox"
+  },
+  {
+   "target": "labour",
+   "which": "wrong (as labour)",
+   "replaced": [
+    [
+     "dotab",
+     "rotune"
+    ]
+   ],
+   "remaining_same_prefix": [],
+   "before": "a social class comprising those who do manual dotab or work for wages",
+   "after": "a social class comprising those who do manual rotune or work for wages"
+  },
+  {
+   "target": "sort",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a category of things distinguished by some common characteristic or quality",
+   "after": "a category of things distinguished by some common characteristic or quality"
+  },
+  {
+   "target": "reflection",
+   "which": "wrong (as reflection)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a calm, lengthy, intent consideration",
+   "after": "a calm, lengthy, intent consideration"
+  },
+  {
+   "target": "mother",
+   "which": "correct",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "a woman who has given birth to a child (also used as a term of address to your pifage)",
+   "after": "a woman who has given birth to a child (also used as a term of address to your pifage)"
+  },
+  {
+   "target": "residence",
+   "which": "wrong (as residence)",
+   "replaced": [],
+   "remaining_same_prefix": [],
+   "before": "any address at which you dwell more than temporarily",
+   "after": "any address at which you dwell more than temporarily"
+  }
+ ],
+ "replacements": 7,
+ "definitions_changed": 7
+}
