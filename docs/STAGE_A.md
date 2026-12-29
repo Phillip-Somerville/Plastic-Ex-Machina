@@ -40,3 +40,40 @@ Differences from the record, all within the 0.5-point regression tolerance:
   bootstrap (2,000). Verse-level resampling is to be restored.
 - Cross-entropy differs slightly (e.g. singleton 2.439 against 2.391 bits per word), because the unseen-word
   floor was not re-tuned on validation. Accuracies are unaffected.
+
+## Education corpus: assembled (29 Dec 2026)
+
+Recipe in `corpus/`: `register.py` (source register), `split.py` (held-out split, fixed before any text was
+fetched; seed 20261229; split checksum `c09ceb48…0508042`), `fetch.py` and `fetch_tex.py` (extraction and
+normalisation), `finalise.py` (deduplication, replay reserve, report). `register.json` holds every source with
+its split; `corpus_report.json` the measured result. The passages themselves (`corpus.jsonl`, 7 MB) are not
+committed; they become the first content of the education estate in stage B.
+
+| Domain | Planned share | Training words | Share of training |
+|---|---|---|---|
+| Scientific explanation | 15% | 155,403 | 16.0% |
+| Narrative and description | 15% | 156,318 | 16.1% |
+| Philosophy and reasoning | 15% | 152,000 | 15.7% |
+| Practical instruction | 15% | 112,811 | 11.6% |
+| Dialogue and contemporary expression | 10% | 95,073 | 9.8% |
+| History and biography | 10% | 105,138 | 10.8% |
+| Mathematics and logical argument | 10% | 94,064 | 9.7% |
+| Natural history and observation | 10% | 98,503 | 10.2% |
+
+1,230 passages; 1,241,291 words (969,310 training, about 136,000 each in validation and test); replay reserve
+103,846 words (10% of training passages, stratified). One exact duplicate removed, no near duplicates.
+Largest single author: 12,411 words (Russell, two works). Corpus checksum `1b738a57…0373727`.
+
+By family: Gutenberg 556k, Wikipedia 277k, OpenStax 175k, Wikibooks 99k, Brown 69k, Wikinews 65k words.
+
+Findings and deviations:
+- **OpenStax relicensed** its books to CC BY-NC-SA 4.0 in 2026. Each book is pinned to its last CC BY 4.0
+  commit (mostly 31 March 2023; commits recorded in the register). Calculus was never CC BY and is excluded.
+- **Practical instruction is 3.4 points short** of plan: the open how-to material on Wikibooks is thin.
+- **Contemporary dialogue** rests on Wikinews interviews and articles (2004–2026) plus Brown press (1961);
+  the rest of the domain is pre-1930 drama. Conversational English remains the weak cell, as expected.
+- **Six typeset mathematics books** exist on Gutenberg only as TeX or HTML; converted with formulas as
+  `<FORMULA>` placeholders.
+- **Wikimedia rate-limits** this workspace's shared address; pages were fetched 50 per request. Each passage
+  records its page revision, but `fetch.py` fetches the current revision: exact reproduction needs a
+  fetch-by-revision mode (to do).

@@ -9,3 +9,4 @@ estates/
 data/
 work/
 __pycache__/
+corpus/*.jsonl
