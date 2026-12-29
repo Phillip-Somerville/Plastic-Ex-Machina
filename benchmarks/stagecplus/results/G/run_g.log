@@ -1,0 +1,80 @@
+[     2s] training paragraphs 15573
+[     2s] symbolic counts
+[     5s] naive Bayes counts
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6034.55it/s]
+[    17s] dev
+[   939s] A1 dev scored
+[   956s] B1 dev (0.1, 2)
+[  1328s] B2 1 1e-06 0.20133333333333334
+[  1712s] B2 1 1e-05 0.17833333333333334
+[  2081s] B2 1 0.0001 0.1465
+[  2426s] B2 2 1e-06 0.21966666666666668
+[  2762s] B2 2 1e-05 0.194
+[  3122s] B2 2 0.0001 0.15566666666666668
+[  3488s] B2 4 1e-06 0.2065
+[  3858s] B2 4 1e-05 0.19266666666666668
+[  4222s] B2 4 0.0001 0.15633333333333332
+[  4222s] dense training positions
+[  4793s] dense embedded
+[  4854s] choices {"A1_R": 1, "A3_w": 0.5, "B1": {"alpha": 0.1, "n": 2}, "B2": {"n": 2, "l2": 1e-06}, "B_star": "B2", "C2_l2": 1e-05}
+[  4854s] test
+[  6180s] K1 scored
+[  6888s] K2 scored
+{
+ "B_star": "B2",
+ "E1": {
+  "success": false,
+  "A1_minus_Bstar": {
+   "mean": -0.0447,
+   "lo": -0.0588,
+   "hi": -0.031,
+   "n": 6000,
+   "clusters": 63
+  }
+ },
+ "E2": {
+  "success": true,
+  "A1_minus_Bstar_k8": {
+   "mean": 0.3133,
+   "lo": 0.2689,
+   "hi": 0.3556,
+   "n": 450,
+   "clusters": 450
+  },
+  "A1_gain_k8_minus_k1": {
+   "mean": 0.1511,
+   "lo": 0.1088,
+   "hi": 0.1978,
+   "n": 450,
+   "clusters": 450
+  }
+ },
+ "E3": {
+  "success": false,
+  "A1_minus_Bstar": {
+   "mean": 0.0056,
+   "lo": -0.0072,
+   "hi": 0.0177,
+   "n": 4288,
+   "clusters": 63
+  }
+ },
+ "U": {
+  "met": false,
+  "A1_k8_noun_verb_semantic": {
+   "mean": 0.2988,
+   "lo": 0.2485,
+   "hi": 0.3521,
+   "n": 338,
+   "clusters": 338
+  },
+  "majority_class_rate": 0.07396449704142012
+ },
+ "verdicts": {
+  "absolute_capacity": "not met",
+  "comparative_advantage": "E1 fails, E2 succeeds, E3 fails",
+  "phase2": "closed: endogenous classification closes"
+ },
+ "gates_ok": false,
+ "runtime_s": 6894
+}

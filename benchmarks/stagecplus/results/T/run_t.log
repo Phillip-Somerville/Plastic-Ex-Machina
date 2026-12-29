@@ -1,0 +1,41 @@
+[     8s] training paragraphs 15573
+[     8s] TR pool indexes
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6254.26it/s]
+[   206s] pool embedded
+[   214s] tc U immediate
+[   217s] tc S immediate
+[   221s] tc D immediate
+[   225s] tc Dg immediate
+[   230s] tc F immediate
+[   234s] tc W immediate
+[   238s] tc Wc immediate
+[   263s] tc U experienced
+[   295s] tc S experienced
+[   321s] tc D experienced
+[   352s] tc Dg experienced
+[   383s] tc F experienced
+[   414s] tc W experienced
+[   461s] tc Wc experienced
+[   466s] ti U immediate
+[   473s] ti S immediate
+[   479s] ti D immediate
+[   487s] ti Dg immediate
+[   496s] ti F immediate
+[   504s] ti W immediate
+[   516s] ti Wc immediate
+[   542s] ti U experienced
+[   575s] ti S experienced
+[   602s] ti D experienced
+[   637s] ti Dg experienced
+[   674s] ti F experienced
+[   709s] ti W experienced
+[   763s] ti Wc experienced
+{
+ "T1": false,
+ "T2": false,
+ "T3": true,
+ "T4": true,
+ "verdict": "Not teachable at the present bounds",
+ "runtime_s": 772
+}
+TE False

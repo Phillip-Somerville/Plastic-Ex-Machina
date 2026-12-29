@@ -1,0 +1,403 @@
+{
+ "T1": {
+  "success": false,
+  "F_minus_U": {
+   "mean": 0.0375,
+   "lo": 0.0167,
+   "hi": 0.0625,
+   "n": 24,
+   "clusters": 24
+  },
+  "F_minus_W": {
+   "mean": 0.0375,
+   "lo": 0.0167,
+   "hi": 0.0625,
+   "n": 24,
+   "clusters": 24
+  }
+ },
+ "T2": {
+  "success": false,
+  "F_minus_U": {
+   "mean": 0.0286,
+   "lo": 0.0,
+   "hi": 0.0938,
+   "n": 70,
+   "clusters": 60
+  },
+  "F_minus_U_target_clustered": {
+   "mean": 0.0286,
+   "lo": 0.0,
+   "hi": 0.0968,
+   "n": 70,
+   "clusters": 24
+  },
+  "F_minus_W": {
+   "mean": 0.0,
+   "lo": -0.0723,
+   "hi": 0.0923,
+   "n": 70,
+   "clusters": 60
+  }
+ },
+ "T3": {
+  "success": true,
+  "F_immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  }
+ },
+ "T4": {
+  "success": true,
+  "checks": {
+   "immediate": {
+    "threads_equal_F": true,
+    "both_conserved_and_linked": true,
+    "history_order": true,
+    "literal_identical": true,
+    "detail": []
+   },
+   "experienced": {
+    "threads_equal_F": true,
+    "both_conserved_and_linked": true,
+    "history_order": true,
+    "literal_identical": true,
+    "detail": []
+   }
+  }
+ },
+ "TE": {
+  "all_pass": false,
+  "checks": {
+   "tc-U-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": true
+   },
+   "tc-S-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": true
+   },
+   "tc-D-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-Dg-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-F-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-W-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-Wc-immediate": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-U-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": true
+   },
+   "tc-S-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": true
+   },
+   "tc-D-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-Dg-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-F-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-W-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "tc-Wc-experienced": {
+    "definitions_conserved": true,
+    "occurrences_linked": true,
+    "expansion_literal_unchanged": true,
+    "definitions_available": true,
+    "instruction_count_apart": true,
+    "counts_equal_experience": false
+   },
+   "ti-U-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-S-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-D-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-Dg-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-F-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-W-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-Wc-immediate": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-U-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-S-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-D-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-Dg-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-F-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-W-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   },
+   "ti-Wc-experienced": {
+    "one_question_per_unfamiliar_form_with_addresses": true
+   }
+  },
+  "M1": {
+   "U-immediate": {
+    "probes_absent": true,
+    "counts_exact": true,
+    "failures": []
+   },
+   "S-immediate": {
+    "probes_absent": true,
+    "counts_exact": true,
+    "failures": []
+   },
+   "D-immediate": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      0,
+      1
+     ]
+    ]
+   },
+   "Dg-immediate": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      0,
+      1
+     ]
+    ]
+   },
+   "F-immediate": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      0,
+      1
+     ]
+    ]
+   },
+   "W-immediate": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "mifisa",
+      0,
+      1
+     ]
+    ]
+   },
+   "Wc-immediate": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      1,
+      2
+     ],
+     [
+      "mifisa",
+      1,
+      2
+     ]
+    ]
+   },
+   "U-experienced": {
+    "probes_absent": true,
+    "counts_exact": true,
+    "failures": []
+   },
+   "S-experienced": {
+    "probes_absent": true,
+    "counts_exact": true,
+    "failures": []
+   },
+   "D-experienced": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      5,
+      6
+     ]
+    ]
+   },
+   "Dg-experienced": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      5,
+      6
+     ]
+    ]
+   },
+   "F-experienced": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      5,
+      6
+     ]
+    ]
+   },
+   "W-experienced": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "mifisa",
+      9,
+      10
+     ]
+    ]
+   },
+   "Wc-experienced": {
+    "probes_absent": true,
+    "counts_exact": false,
+    "failures": [
+     [
+      "ragot",
+      6,
+      7
+     ],
+     [
+      "mifisa",
+      10,
+      11
+     ]
+    ]
+   }
+  },
+  "scorer_inputs_clean": true
+ },
+ "verdict": "Not teachable at the present bounds",
+ "runtime_s": 772
+}

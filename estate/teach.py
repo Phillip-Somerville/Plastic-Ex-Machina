@@ -162,7 +162,8 @@ def assimilate(m, form):
         if Z2 == Z: continue
         P.asc.execute('INSERT INTO thread_history VALUES(?,?,?,?,?)', (pid, 'v1', st, at, f'instruction ({basis}): {form} -> {sem}/{syn}'))
         P.asc.execute('UPDATE thread SET type_symbols=? WHERE passage=?', (pack_ints(Z2), pid)); n += 1
-    RI.recount_type(m); P.lit.commit(); P.asc.commit()
+    if n: RI.recount_type(m)
+    P.lit.commit(); P.asc.commit()
     return dict(applied='%s/%s' % (sem, syn), basis=basis, threads_rederived=n)
 
 def after_ingest(m, pid):
@@ -170,7 +171,9 @@ def after_ingest(m, pid):
     current symbol to the new thread."""
     ensure(m); asked = ask(m, pid); taught = sorted({f for (f,) in m.per.lit.execute('SELECT form FROM instruction')})
     out = dict(asked=asked, linked=0, assimilated=[])
-    for f in taught:
+    th, = m.per.lit.execute('SELECT thread FROM passage WHERE id=?', (pid,)).fetchone(); xs = unpack_ints(th)
+    forms = dict(m.per.lit.execute("SELECT id, form FROM unit WHERE kind='word'")); here = {forms[xs[i]].lower() for i in range(1, len(xs) - 1, 3)}
+    for f in [f for f in taught if family(f) & here]:
         out['linked'] += link(m, f)
         if current_symbol(m, f): out['assimilated'].append(assimilate(m, f))
     return out

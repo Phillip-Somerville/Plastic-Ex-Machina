@@ -1,0 +1,56 @@
+{
+ "A1_R": 1,
+ "A1_dev_logloss": {
+  "0": 4.153794554410877,
+  "1": 3.9758074146888953,
+  "2": 3.990965820293392,
+  "4": 4.043190117008679,
+  "8": 4.100184813722369
+ },
+ "A3_w": 0.5,
+ "A3_dev_accuracy": {
+  "0": 0.15016666666666667,
+  "0.25": 0.17816666666666667,
+  "0.5": 0.18816666666666668,
+  "0.75": 0.1795,
+  "1": 0.16816666666666666
+ },
+ "B1": {
+  "alpha": 0.1,
+  "n": 2
+ },
+ "B1_dev": {
+  "0.01,1": 0.145,
+  "0.01,2": 0.148,
+  "0.01,4": 0.12783333333333333,
+  "0.1,1": 0.1425,
+  "0.1,2": 0.15133333333333332,
+  "0.1,4": 0.14233333333333334,
+  "1,1": 0.11433333333333333,
+  "1,2": 0.11883333333333333,
+  "1,4": 0.10133333333333333
+ },
+ "B2": {
+  "n": 2,
+  "l2": 1e-06
+ },
+ "B2_dev": {
+  "1,1e-06": 0.20133333333333334,
+  "1,1e-05": 0.17833333333333334,
+  "1,0.0001": 0.1465,
+  "2,1e-06": 0.21966666666666668,
+  "2,1e-05": 0.194,
+  "2,0.0001": 0.15566666666666668,
+  "4,1e-06": 0.2065,
+  "4,1e-05": 0.19266666666666668,
+  "4,0.0001": 0.15633333333333332
+ },
+ "B_star": "B2",
+ "C2_l2": 1e-05,
+ "C2_dev": {
+  "1e-06": 0.1295,
+  "1e-05": 0.13116666666666665,
+  "0.0001": 0.12333333333333334
+ },
+ "decisions": "\n G-D1 K2 accumulation prior P(z): training type-symbol frequency over each arm's own candidate set, add-one.\n G-D2 the semantic and syntactic accuracies are those of the top-1 symbol's components.\n G-D3 the majority-class rate in U is the share of the most frequent semantic class among the K2 noun and verb types.\n G-D4 a gold symbol outside an arm's candidate set scores as wrong, with log-loss at -log(1e-12).\n G-D6 B2 offset-word features are hashed into 2^17 buckets (CRC32); Adam, learning rate 0.05, 3 epochs, batch 2048.\n G-D7 C2 softmax regression: Adam, learning rate 0.01, 8 epochs, batch 1024.\n G-D8 A1 computes the shared left context once and the candidate-dependent suffix in a batch (identical to the full\n      forward within 2e-6, float rounding); results are checkpointed so that an interrupted run is resumed, not repeated.\n G-D5 the tagger (C1) reports syntactic accuracy only; at K2 it takes the majority tag over the k occurrences.\n"
+}

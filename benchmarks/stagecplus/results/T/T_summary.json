@@ -1,0 +1,3049 @@
+{
+ "TR": {
+  "U-immediate": {
+   "bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "lsa": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "dense": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "S-immediate": {
+   "bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "lsa": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "dense": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "D-immediate": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "Dg-immediate": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "F-immediate": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "W-immediate": {
+   "bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.0042,
+    "lo": 0.0,
+    "hi": 0.0125,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "Wc-immediate": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "U-experienced": {
+   "bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "lsa": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "dense": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "S-experienced": {
+   "bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "lsa": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 24
+   },
+   "dense": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "D-experienced": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "Dg-experienced": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "F-experienced": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "W-experienced": {
+   "bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.0042,
+    "lo": 0.0,
+    "hi": 0.0125,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  },
+  "Wc-experienced": {
+   "bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "lsa": {
+    "mean": 0.0167,
+    "lo": 0.0,
+    "hi": 0.0375,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   },
+   "dense": {
+    "mean": 0.1042,
+    "lo": 0.0458,
+    "hi": 0.175,
+    "n": 24,
+    "clusters": 24,
+    "abstained": 0
+   }
+  }
+ },
+ "TC": {
+  "U-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "S-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "D-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "Dg-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "F-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "W-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "Wc-immediate": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "U-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "S-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0143,
+      "lo": 0.0,
+      "hi": 0.0469,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0143,
+      "lo": 0.0,
+      "hi": 0.0484,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "instructional_share_of_winning_S_support": 0.14285714285714285
+  },
+  "D-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   }
+  },
+  "Dg-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0938,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0968,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "instructional_share_of_winning_S_support": 0.0
+  },
+  "F-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0938,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0968,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "instructional_share_of_winning_S_support": 0.1111111111111111
+  },
+  "W-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0732,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.08,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "instructional_share_of_winning_S_support": 0.0625
+  },
+  "Wc-experienced": {
+   "vssm_symbolic": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "literal_context": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0571,
+      "lo": 0.0,
+      "hi": 0.1316,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "vssm_combined": {
+    "top1": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 70,
+      "clusters": 24
+     }
+    },
+    "top10": {
+     "probe": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0938,
+      "n": 70,
+      "clusters": 60
+     },
+     "target_word": {
+      "mean": 0.0286,
+      "lo": 0.0,
+      "hi": 0.0968,
+      "n": 70,
+      "clusters": 24
+     }
+    }
+   },
+   "instructional_share_of_winning_S_support": 0.1
+  }
+ },
+ "TI": {
+  "U-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 0
+  },
+  "S-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "D-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 0
+  },
+  "Dg-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.4583,
+    "lo": 0.25,
+    "hi": 0.6667,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.4583,
+    "lo": 0.25,
+    "hi": 0.6667,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 21
+  },
+  "F-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "W-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.0833,
+    "lo": 0.0,
+    "hi": 0.2083,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.0833,
+    "lo": 0.0,
+    "hi": 0.2083,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "Wc-immediate": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "U-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 0.875,
+    "lo": 0.75,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 7
+  },
+  "S-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "D-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 0
+  },
+  "Dg-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.4583,
+    "lo": 0.25,
+    "hi": 0.6667,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.4583,
+    "lo": 0.25,
+    "hi": 0.6667,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 21
+  },
+  "F-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "W-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 0.0833,
+    "lo": 0.0,
+    "hi": 0.2083,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 0.0833,
+    "lo": 0.0,
+    "hi": 0.2083,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  },
+  "Wc-experienced": {
+   "I1_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "I2_syntactic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "semantic_change": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "literal_preservation": 1.0,
+   "history_recovery": 1.0,
+   "prospective_unchanged": 1.0,
+   "rederived": 24
+  }
+ },
+ "TG": {
+  "D-immediate": {
+   "mean": 0.4583,
+   "lo": 0.25,
+   "hi": 0.6667,
+   "n": 24,
+   "clusters": 24,
+   "no_genus": 3
+  },
+  "Dg-immediate": {
+   "mean": 0.4583,
+   "lo": 0.25,
+   "hi": 0.6667,
+   "n": 24,
+   "clusters": 24,
+   "no_genus": 3
+  },
+  "D-experienced": {
+   "mean": 0.4583,
+   "lo": 0.25,
+   "hi": 0.6667,
+   "n": 24,
+   "clusters": 24,
+   "no_genus": 3
+  },
+  "Dg-experienced": {
+   "mean": 0.4583,
+   "lo": 0.25,
+   "hi": 0.6667,
+   "n": 24,
+   "clusters": 24,
+   "no_genus": 3
+  }
+ },
+ "decomposition": {
+  "S - U, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "D - U, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - S, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - D, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "Wc - F, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - U, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - W, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.9167,
+    "lo": 0.7917,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "Dg - D, immediate": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.4583,
+    "lo": 0.25,
+    "hi": 0.6667,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "S - U, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0143,
+    "lo": 0.0,
+    "hi": 0.0469,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "D - U, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - S, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0143,
+    "lo": 0.0,
+    "hi": 0.0469,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - D, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0286,
+    "lo": 0.0,
+    "hi": 0.0938,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "Wc - F, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - U, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0286,
+    "lo": 0.0,
+    "hi": 0.0938,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "F - W, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0375,
+    "lo": 0.0167,
+    "hi": 0.0625,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0333,
+    "lo": 0.0125,
+    "hi": 0.0583,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0,
+    "lo": -0.0723,
+    "hi": 0.0923,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.9167,
+    "lo": 0.7917,
+    "hi": 1.0,
+    "n": 24,
+    "clusters": 24
+   }
+  },
+  "Dg - D, experienced": {
+   "TR_vssm_combined": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TR_bm25": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 24,
+    "clusters": 24
+   },
+   "TC_vssm_combined_top10": {
+    "mean": 0.0286,
+    "lo": 0.0,
+    "hi": 0.0938,
+    "n": 70,
+    "clusters": 60
+   },
+   "TC_literal_top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 70,
+    "clusters": 60
+   },
+   "TI_semantic": {
+    "mean": 0.4583,
+    "lo": 0.25,
+    "hi": 0.6667,
+    "n": 24,
+    "clusters": 24
+   }
+  }
+ }
+}
