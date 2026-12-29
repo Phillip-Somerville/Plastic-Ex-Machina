@@ -1,0 +1,133 @@
+{
+ "P1": {
+  "success": false,
+  "R3_minus_R0": {
+   "mean": 0.0479,
+   "lo": 0.0187,
+   "hi": 0.0833,
+   "n": 167,
+   "clusters": 134
+  },
+  "R3_minus_R0_target_clustered": {
+   "mean": 0.0479,
+   "lo": 0.0174,
+   "hi": 0.1,
+   "n": 167,
+   "clusters": 22
+  },
+  "intact_minus_shuffled": {
+   "mean": 0.0479,
+   "lo": 0.0187,
+   "hi": 0.0833,
+   "n": 167,
+   "clusters": 134
+  },
+  "intact_minus_shuffled_target_clustered": {
+   "mean": 0.0479,
+   "lo": 0.0174,
+   "hi": 0.1,
+   "n": 167,
+   "clusters": 22
+  }
+ },
+ "P2": {
+  "success": false,
+  "R3_minus_R0": {
+   "mean": 0.1499,
+   "lo": 0.0612,
+   "hi": 0.2491,
+   "n": 22,
+   "clusters": 22
+  },
+  "intact_minus_shuffled": {
+   "mean": 0.3208,
+   "lo": 0.1914,
+   "hi": 0.4408,
+   "n": 22,
+   "clusters": 22
+  }
+ },
+ "P3": {
+  "success": false,
+  "R3_minus_R0": {
+   "mean": 0.0455,
+   "lo": 0.0091,
+   "hi": 0.0909,
+   "n": 22,
+   "clusters": 22
+  },
+  "intact_minus_shuffled": {
+   "mean": 0.0091,
+   "lo": -0.0273,
+   "hi": 0.0545,
+   "n": 22,
+   "clusters": 22
+  }
+ },
+ "A": {
+  "success": true,
+  "R3_P2_L8_minus_L1": {
+   "mean": 0.2857,
+   "lo": 0.1937,
+   "hi": 0.3828,
+   "n": 22,
+   "clusters": 22
+  }
+ },
+ "verdict": "H0 retained",
+ "identity_through_experience": false,
+ "engineering": {
+  "superseded_contribute_nothing": true,
+  "literal_identical_across_correction": true,
+  "all_estates": true,
+  "weights_unchanged": true,
+  "education_unchanged": true,
+  "scorer_inputs_clean": true
+ },
+ "engineering_all": true,
+ "R3_minus_R1_L8": {
+  "P1_probe": {
+   "mean": -0.006,
+   "lo": -0.0325,
+   "hi": 0.0186,
+   "n": 167,
+   "clusters": 134
+  },
+  "P1_target": {
+   "mean": -0.006,
+   "lo": -0.0318,
+   "hi": 0.013,
+   "n": 167,
+   "clusters": 22
+  },
+  "P2": {
+   "mean": -0.0208,
+   "lo": -0.0484,
+   "hi": 0.0091,
+   "n": 22,
+   "clusters": 22
+  },
+  "P3": {
+   "mean": -0.0227,
+   "lo": -0.0682,
+   "hi": 0.0182,
+   "n": 22,
+   "clusters": 22
+  },
+  "R2_minus_R0_P1": {
+   "mean": 0.018,
+   "lo": 0.0,
+   "hi": 0.0398,
+   "n": 167,
+   "clusters": 134
+  },
+  "R1_minus_R0_P1": {
+   "mean": 0.0539,
+   "lo": 0.0234,
+   "hi": 0.0909,
+   "n": 167,
+   "clusters": 134
+  }
+ },
+ "runtime_s": 2270
+}

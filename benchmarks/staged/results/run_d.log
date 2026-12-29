@@ -1,0 +1,24 @@
+[    16s] recruiter education part 225412
+[    36s] probe positions 167
+[   280s] done L1
+[   502s] done L2
+[   693s] done L4
+[   889s] done L8
+[  1084s] done L1s
+[  1281s] done L2s
+[  1464s] done L4s
+[  1647s] done L8s
+[  1830s] done F0
+[  2052s] done F8
+[  2262s] done Wc8
+{
+ "P1": false,
+ "P2": false,
+ "P3": false,
+ "A": true,
+ "verdict": "H0 retained",
+ "identity_through_experience": false,
+ "engineering_all": true,
+ "runtime_s": 2270
+}
+engineering {'superseded_contribute_nothing': True, 'literal_identical_across_correction': True, 'all_estates': True, 'weights_unchanged': True, 'education_unchanged': True, 'scorer_inputs_clean': True}
