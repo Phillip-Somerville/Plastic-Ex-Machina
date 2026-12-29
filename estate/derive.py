@@ -44,7 +44,18 @@ def _paragraphs(doc):
     md = BRACKET.sub(' ', doc) if False else doc
     return re.split(r'\n\s*\n', doc)
 
+def derive_personal(literal):
+    """Personal (operator) text: every paragraph that holds a word is kept, however short. The five-word minimum
+    is a corpus-assembly rule for selecting prose from books; applied to personal ingestion it silently dropped short
+    definitions from classification and counting (Stage C+ Track T, engineering check TE). Maintenance 2026-12-29."""
+    out = []
+    for block in re.split(r'\n\s*\n', literal):
+        t = normalise_v1(block); t = re.sub(r'(\w)-\n(\w)', r'\1\2', t); t = ' '.join(t.split())
+        if t and not re.fullmatch(r'[\W\d_]+', t): out.append(t)
+    return finish('\n\n'.join(out))
+
 def derive(literal, family, source_format=None):
+    if family == 'personal': return derive_personal(literal)
     if family == 'gutenberg' and not source_format:
         # mask bracket blocks for segmentation exactly as at assembly, then take every kept paragraph of the span
         md = BRACKET.sub(' ', literal); out = []

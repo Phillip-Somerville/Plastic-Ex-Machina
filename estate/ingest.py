@@ -55,7 +55,7 @@ class Machine:
         if not self.model: return None
         words = [str(w) for w in flat_words]
         return self.model.score(words, [self.type_symbol(w) for w in words])
-    def derived(self, literal): return DV.derive(literal, 'gutenberg')   # plain-text rule: paragraphs, normalise_v1
+    def derived(self, literal): return DV.derive(literal, 'personal')    # personal rule: every paragraph with a word (maintenance 2026-12-29; was the corpus plain-text rule)
     def tokens(self, literal): return [t for t in (self.clf.tokenize(p) for p in self.derived(literal).split('\n\n')) if t]
 
     def instructed(self):

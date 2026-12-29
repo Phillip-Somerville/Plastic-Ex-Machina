@@ -1,0 +1,452 @@
+{
+ "gutenberg": [
+  {
+   "id": 2554,
+   "title": "Crime and Punishment",
+   "title_matches": true,
+   "raw_sha256": "ac71b01b0f890038e5c641c003404fa60f485b00d946b414c459119af4d15143"
+  },
+  {
+   "id": 1727,
+   "title": "The Odyssey",
+   "title_matches": true,
+   "raw_sha256": "34109c94c620c682d57c4977bb45d498914ddc14510a8510675d15b7fbbab5d0"
+  },
+  {
+   "id": 16,
+   "title": "Peter Pan",
+   "title_matches": true,
+   "raw_sha256": "8bed7e2b3611fb16743f06090315d1b841c7ff3843423979f551f52a4d4de541"
+  },
+  {
+   "id": 11,
+   "title": "Alice's Adventures in Wonderland",
+   "title_matches": true,
+   "raw_sha256": "9a6730d17a67f0a73034ab7df4b86779e67c8e19f6a64e1c5d81d0a697288278"
+  },
+  {
+   "id": 43,
+   "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+   "title_matches": true,
+   "raw_sha256": "48e3f455c90f42e2aa4e9b0413672974a175121eef5262ebe9d8cdec5b74cf14"
+  },
+  {
+   "id": 5200,
+   "title": "Metamorphosis",
+   "title_matches": true,
+   "raw_sha256": "637c707893ed87463a8e11fa49e25c4e526719faa462d8a52ec553f97cd46a43"
+  },
+  {
+   "id": 3600,
+   "title": "Essays of Michel de Montaigne — Complete",
+   "title_matches": true,
+   "raw_sha256": "3bf0e2438123e1e2750d35ef37d3a13211bfd4e434315b1c78afc8cbd3d75931"
+  },
+  {
+   "id": 1952,
+   "title": "The Yellow Wallpaper",
+   "title_matches": true,
+   "raw_sha256": "0f2d332195a529d58759b09087a412bb484dcb4bea5c38c5a43d2591b20e2047"
+  }
+ ],
+ "wikipedia": [
+  {
+   "title": "River",
+   "revid": 1387385839,
+   "timestamp": "2026-11-23T19:01:19Z"
+  },
+  {
+   "title": "Ocean",
+   "revid": 1392624324,
+   "timestamp": "2026-12-21T03:03:40Z"
+  },
+  {
+   "title": "Forest",
+   "revid": 1390387829,
+   "timestamp": "2026-12-09T05:12:39Z"
+  },
+  {
+   "title": "Desert",
+   "revid": 1386172005,
+   "timestamp": "2026-11-17T02:40:28Z"
+  },
+  {
+   "title": "Island",
+   "revid": 1393088724,
+   "timestamp": "2026-12-24T05:09:18Z"
+  },
+  {
+   "title": "Moon",
+   "revid": 1393704436,
+   "timestamp": "2026-12-28T16:05:20Z"
+  },
+  {
+   "title": "Sun",
+   "revid": 1393667974,
+   "timestamp": "2026-12-28T09:20:22Z"
+  },
+  {
+   "title": "Star",
+   "revid": 1390999287,
+   "timestamp": "2026-12-11T21:39:21Z"
+  },
+  {
+   "title": "Planet",
+   "revid": 1393828422,
+   "timestamp": "2026-12-29T09:36:21Z"
+  },
+  {
+   "title": "Weather",
+   "revid": 1390829942,
+   "timestamp": "2026-12-11T03:49:33Z"
+  },
+  {
+   "title": "Rain",
+   "revid": 1392991837,
+   "timestamp": "2026-12-23T14:36:31Z"
+  },
+  {
+   "title": "Snow",
+   "revid": 1390690305,
+   "timestamp": "2026-12-10T14:04:19Z"
+  },
+  {
+   "title": "Wind",
+   "revid": 1392298215,
+   "timestamp": "2026-12-18T23:24:01Z"
+  },
+  {
+   "title": "Fire",
+   "revid": 1392332814,
+   "timestamp": "2026-12-19T04:00:25Z"
+  },
+  {
+   "title": "Iron",
+   "revid": 1392980686,
+   "timestamp": "2026-12-23T12:14:07Z"
+  },
+  {
+   "title": "Copper",
+   "revid": 1392030211,
+   "timestamp": "2026-12-17T08:58:14Z"
+  },
+  {
+   "title": "Gold",
+   "revid": 1393763971,
+   "timestamp": "2026-12-29T00:08:33Z"
+  },
+  {
+   "title": "Salt",
+   "revid": 1390069829,
+   "timestamp": "2026-12-07T08:13:29Z"
+  },
+  {
+   "title": "Glass",
+   "revid": 1392500951,
+   "timestamp": "2026-12-20T08:34:05Z"
+  },
+  {
+   "title": "Paper",
+   "revid": 1379113755,
+   "timestamp": "2026-10-08T01:58:19Z"
+  },
+  {
+   "title": "Cotton",
+   "revid": 1393176493,
+   "timestamp": "2026-12-24T20:46:42Z"
+  },
+  {
+   "title": "Horse",
+   "revid": 1387623215,
+   "timestamp": "2026-11-24T21:46:50Z"
+  },
+  {
+   "title": "Dog",
+   "revid": 1393427974,
+   "timestamp": "2026-12-26T20:28:11Z"
+  },
+  {
+   "title": "Cat",
+   "revid": 1393410614,
+   "timestamp": "2026-12-26T18:09:02Z"
+  },
+  {
+   "title": "Bird",
+   "revid": 1393401149,
+   "timestamp": "2026-12-26T16:30:07Z"
+  },
+  {
+   "title": "Fish",
+   "revid": 1392633543,
+   "timestamp": "2026-12-21T04:02:58Z"
+  },
+  {
+   "title": "Tree",
+   "revid": 1390401056,
+   "timestamp": "2026-12-09T06:06:08Z"
+  },
+  {
+   "title": "Flower",
+   "revid": 1393354189,
+   "timestamp": "2026-12-26T07:27:25Z"
+  },
+  {
+   "title": "Fruit",
+   "revid": 1391687558,
+   "timestamp": "2026-12-15T14:56:51Z"
+  },
+  {
+   "title": "Vegetable",
+   "revid": 1383747812,
+   "timestamp": "2026-11-04T16:15:23Z"
+  }
+ ],
+ "overlap_12gram_passages_removed": [
+  {
+   "source": "wp:Snow",
+   "id": "c9d4d75a-bad8-5a55-bbc2-7fae26f15653",
+   "shared": 16
+  },
+  {
+   "source": "wp:Dog",
+   "id": "f7ed957d-ea95-5982-9d3e-cec94886df61",
+   "shared": 10
+  }
+ ],
+ "paragraphs": 2155,
+ "words": 138519,
+ "eligible": 3949,
+ "eligible_in_text": 593,
+ "chosen": 24,
+ "kept": 22,
+ "skipped_for_overlap": 326,
+ "definition_audit": [
+  {
+   "target": "neck",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "claws",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "protein",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "mantle",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "fortune",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "theory",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "reference",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "neutron",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "style",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "station",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "love",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "market",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "variation",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "rainforest",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "base",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "sediment",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "idea",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "flame",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "pulp",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "crystal",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "meaning",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "voice",
+   "which": "correct",
+   "replaced": []
+  },
+  {
+   "target": "neck",
+   "which": "wrong (as market)",
+   "replaced": []
+  },
+  {
+   "target": "claws",
+   "which": "wrong (as meaning)",
+   "replaced": []
+  },
+  {
+   "target": "protein",
+   "which": "wrong (as theory)",
+   "replaced": []
+  },
+  {
+   "target": "mantle",
+   "which": "wrong (as love)",
+   "replaced": []
+  },
+  {
+   "target": "fortune",
+   "which": "wrong (as sediment)",
+   "replaced": []
+  },
+  {
+   "target": "theory",
+   "which": "wrong (as station)",
+   "replaced": []
+  },
+  {
+   "target": "reference",
+   "which": "wrong (as pulp)",
+   "replaced": []
+  },
+  {
+   "target": "neutron",
+   "which": "wrong (as style)",
+   "replaced": []
+  },
+  {
+   "target": "style",
+   "which": "wrong (as neutron)",
+   "replaced": []
+  },
+  {
+   "target": "station",
+   "which": "wrong (as reference)",
+   "replaced": []
+  },
+  {
+   "target": "love",
+   "which": "wrong (as mantle)",
+   "replaced": []
+  },
+  {
+   "target": "market",
+   "which": "wrong (as protein)",
+   "replaced": []
+  },
+  {
+   "target": "variation",
+   "which": "wrong (as fortune)",
+   "replaced": []
+  },
+  {
+   "target": "rainforest",
+   "which": "wrong (as idea)",
+   "replaced": []
+  },
+  {
+   "target": "base",
+   "which": "wrong (as crystal)",
+   "replaced": []
+  },
+  {
+   "target": "sediment",
+   "which": "wrong (as claws)",
+   "replaced": []
+  },
+  {
+   "target": "idea",
+   "which": "wrong (as base)",
+   "replaced": []
+  },
+  {
+   "target": "flame",
+   "which": "wrong (as neck)",
+   "replaced": []
+  },
+  {
+   "target": "pulp",
+   "which": "wrong (as voice)",
+   "replaced": []
+  },
+  {
+   "target": "crystal",
+   "which": "wrong (as flame)",
+   "replaced": []
+  },
+  {
+   "target": "meaning",
+   "which": "wrong (as rainforest)",
+   "replaced": []
+  },
+  {
+   "target": "voice",
+   "which": "wrong (as variation)",
+   "replaced": []
+  }
+ ],
+ "probe_paragraphs": 134,
+ "acquisition_paragraphs": 157,
+ "files": {
+  "fresh_d.jsonl": "33ca789c701fe91f34574cf143069fc9dda474c5256d42c0a05b627bb8961a56",
+  "D_items.jsonl": "2e1edcbbd289f0ff2477cfceebd56fc68297153589aac833b9415ff20248831d"
+ },
+ "builder_sha256": "8aa8e1b302af5e629cfe7a0aa51b20e26e4ad9c6339be494cb898ac89b0076f2"
+}

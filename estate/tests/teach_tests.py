@@ -42,6 +42,10 @@ x = T.expand(m, p2); res['later_occurrences_linked_with_both_definitions'] = len
 res['expansion_leaves_literal'] = x['literal_sha256'] == m.per.lit.execute('SELECT literal_sha256 FROM passage WHERE id=?', (p2,)).fetchone()[0]
 rr = RI.reinterpret(m); res['inference_never_overrides_instruction'] = 'blorvex' not in rr.get('reinterpreted', {})
 res['no_new_question_for_taught_word'] = len(T.questions(m)) == 0
+r_s = T.teach(m, 'zintar', definition='zintar: a stipulated condition', symbol='noun.communication/NN')
+sid = {z: i for z, i in m.per._sym.items()}; lid = m.per._lex.get('zintar')
+cnt = m.per.get_posting(store.KIND['S'], store.ctx_key('S', [sid[('noun.communication', 'NN')]])).get(lid, 0) if lid else 0
+res['short_definition_classified_and_counted'] = cnt == 1
 res['weights_unchanged'] = sha(EDU + '/neural/spr_type_s0_n3000.safetensors') == w0
 res['education_estate_unchanged'] = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')} == e0
 res['all_pass'] = all(res.values())
