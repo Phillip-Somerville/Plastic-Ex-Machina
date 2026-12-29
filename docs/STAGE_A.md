@@ -93,7 +93,7 @@ Accepted as assembled; no retrospective top-up or rebalancing.
   passages. The other 8 (Russell, *Introduction to Mathematical Philosophy*; Thompson, *Calculus Made Easy*;
   Gutenberg HTML only) are flagged corrected renderings: the accepted text had silently dropped inline
   mathematics encoded as `<img data-tex=…>`.
-- **Archive.** `archives/education-corpus-v1.zip` (28 MB; SHA-256 in `archives/SHA256SUMS`): corpus, register,
+- **Archive.** `archives/education-corpus-v1.zip` (28 MB; SHA-256 in `archives/SHA256SUMS`; revised at the estate freeze with the OpenStax literal fix): corpus, register,
   provenance, every cited source file as downloaded (614 files plus Brown), code, README, MANIFEST.sha256
   (670 files).
 - **Recorded limitations:** Gutenberg is 45% of the corpus (556k of 1.24M words), almost all pre-1930;
