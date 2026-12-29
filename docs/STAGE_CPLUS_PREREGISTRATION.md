@@ -245,7 +245,8 @@ Each condition is a fresh personal estate on education-v1.
 | I2, definition + class | Definition and supplied class; no context |
 | I3, taught then experienced | I2, then the acquisition paragraphs |
 | I1c, definition then experienced | I1, then the acquisition paragraphs |
-| W3, wrong instruction | Wrong definition and wrong class, then the acquisition paragraphs |
+| W2, wrong instruction | Wrong definition and wrong class; no context |
+| W3, wrong instruction then experienced | W2, then the acquisition paragraphs |
 
 ## Measures
 
@@ -287,7 +288,7 @@ Statistics as Phase 1. Clusters are the target word for TR, TI and TG, and the p
 
 | Endpoint | Measure | Threshold |
 | --- | --- | --- |
-| T1, taught retrieval | TR precision at 10, VSSM combined: I2 − U0 | ≥ +10 points, interval excluding 0; and I2 − W3-instruction (wrong definition, no context) ≥ +10, interval excluding 0 |
+| T1, taught retrieval | TR precision at 10, VSSM combined: I2 − U0 | ≥ +10 points, interval excluding 0; and I2 − W2 ≥ +10, interval excluding 0 |
 | T2, taught composition | TC top 10, VSSM combined: I3 − U0 | ≥ +5 points, interval excluding 0; and I3 − W3 > 0, interval excluding 0 |
 | T3, taught reinterpretation | TI semantic agreement at t2, I2 | ≥ 90%, with literal preservation and history recovery at 100% |
 
@@ -297,4 +298,4 @@ Statistics as Phase 1. Clusters are the target word for TR, TI and TG, and the p
 
 **Power.** 24 targets: one target is 4.2 points, and the standard error for TR and TI is about 6 to 9 points. T1 and T3 are designed as large-effect tests. TC has 60 probe paragraphs and is likely to detect only differences of about 10 points or more.
 
-**Distinction kept.** Every reported acquisition result is labelled *instructed* (I1, I2, I3, I1c, W3) or *inferred* (U0, and Stage C). No inferred result is pooled with an instructed one.
+**Distinction kept.** Every reported acquisition result is labelled *instructed* (I1, I2, I3, I1c, W2, W3) or *inferred* (U0, and Stage C). No inferred result is pooled with an instructed one.
