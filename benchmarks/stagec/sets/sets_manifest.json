@@ -1,0 +1,72 @@
+{
+ "pool_test_paragraphs": {
+  "rows": 2499,
+  "sha256": "7dd2412c689db62093f8f45934f04e1749dc7412b18c8809bd3285e1892fcb8c"
+ },
+ "R1_test": {
+  "rows": 500,
+  "sha256": "e526b4b88bae92670c62215ffbb402dce5a11c9ee6dbad2e5cd78fd47119f835"
+ },
+ "R2b_test": {
+  "rows": 500,
+  "sha256": "d34f31018287d80b8ccb29d2c1b105e1209fae3d965d2b692a56f32fdb58cf7d"
+ },
+ "C2_test": {
+  "rows": 116,
+  "sha256": "303957b4c023f84627464d9ccd1f20c2d8aa0a6510b3bea50066bded7dfb1e60"
+ },
+ "pool_val_paragraphs": {
+  "rows": 2629,
+  "sha256": "257d9b651209e429bf2f4be72e17bd8e1643d9304d9e199b1f0167fbc96617d8"
+ },
+ "R1_val": {
+  "rows": 500,
+  "sha256": "aa0cbb8ef4ac6120f25f32ee9ab1d8b83ca73a14b8dd11ead187207e92bae3b9"
+ },
+ "R2b_val": {
+  "rows": 500,
+  "sha256": "6b340df40e3ce9af32e9ac6dff8bc49d794b1bc711ceb403ef3bfbeb10a75760"
+ },
+ "C2_val": {
+  "rows": 129,
+  "sha256": "6d5bef6b85ec88ceb564be7193ad21e704e8d5e112c0a82e0d1470292af7e53f"
+ },
+ "R2a_pool_kjv": {
+  "rows": 3092,
+  "sha256": "cf42d89e206b03fbb92b3ff7ab90b81db2ba1361824c4ccf63cdfde7b781e231"
+ },
+ "R2a": {
+  "rows": 500,
+  "sha256": "51ff6ad17129edbfed4d0d9065bd59267ad94a41151c3a8107e47366f03aae81"
+ },
+ "R2a_pool_kjv_val": {
+  "rows": 3028,
+  "sha256": "726f828a7a4ba48e38c298e82cdf3d8c3e53ad72a1398bb5a3310d6fff798349"
+ },
+ "R2a_val": {
+  "rows": 300,
+  "sha256": "8704fbbf75a6344171eb3f9dcd38d10347f58db6207da05dd33d2f550b8f77f0"
+ },
+ "A1": {
+  "rows": 29,
+  "sha256": "41e456b47da18ebd3fed206c49f95f5942b2ce254c3c51528003b81faa9f9ce4"
+ },
+ "A1_selection": {
+  "eligible": 3949,
+  "eligible_in_test": 653,
+  "chosen": 31,
+  "kept": 29,
+  "skipped_for_overlap": 312,
+  "bins": [
+   163,
+   163,
+   163,
+   164
+  ],
+  "banned_forms": 260114
+ },
+ "pool_test_substituted": {
+  "rows": 2499,
+  "sha256": "9739412f1ba4c88985fac30e51a83292e43d7e4e24108ee4b5b23a130627978e"
+ }
+}
