@@ -1,0 +1,191 @@
+{
+ "format": "plastic-ex-machina estate export 1",
+ "estate": {
+  "kind": "education",
+  "generation": "education-v1",
+  "corpus": "education-corpus-v1",
+  "created": "2026-12-29T14:32:58+1100",
+  "iterator": {
+   "reference": "canonical/verify.py",
+   "verify_sha256": "34c2ef112b4d90ed65fa34c2c0d6e9975d4e474eb4d643de671cb8ef851652ec",
+   "seed": 8780100000000,
+   "format": "N16|exit-A 39|jhang+1 2|flags N-2|last|esc"
+  },
+  "frozen": true,
+  "frozen_at": "2026-12-29T15:14:22+1100",
+  "inherited_model": "neural/spr_type_s0_n3000",
+  "comparative_control": "neural/control_type_s1_n3000",
+  "verification": {
+   "certificates": 53388,
+   "passages": 1230,
+   "postings_equal_recount": true
+  }
+ },
+ "generation": "education-v1",
+ "parent": null,
+ "note": "Stage A frozen education estate",
+ "exported": "2026-12-29T15:19:04+1100",
+ "versions": {
+  "python": "3.13.18",
+  "sqlite": "3.55.0",
+  "numpy": "2.5.3",
+  "torch": "2.16.0+cu132",
+  "nltk": "3.10.4",
+  "safetensors": "0.8.0",
+  "cryptography": "50.0.1"
+ },
+ "code": {
+  "store.py": "f7b681a252cb4471c1c4ea3768bce7b0c7e4c27e38bf5a8c8e6beab2f31dd4ca",
+  "iterator.py": "405fc77648034bf1cfafc09803208af0f4e828d1ba71e7eaa0fa8b9cfd330807",
+  "classifier.py": "c2c8ab62ed3a8c00c5c69b5e87f456142b5f28e6b4d200b005bd68f64dad36dc",
+  "derive.py": "3299d59131e0971094740e7768991064d969656d67c9e1b515fc437218c8020a",
+  "estate_io.py": "b3c60ba8e264690d577d8b7cb5e2d7eadc9e392a934ca27bf9507753fd1b6d6a",
+  "ingest.py": "eadcdd497affbbf479c923e37eb596d073545a29399694b6efc0d9ca576d11c5",
+  "query.py": "1652b06422fd6801c1cd4bb9154b6245714293628e2d0fe26e36f557824c38d8",
+  "canonical/verify.py": "34c2ef112b4d90ed65fa34c2c0d6e9975d4e474eb4d643de671cb8ef851652ec"
+ },
+ "schema": [
+  {
+   "version": "v1",
+   "checksum": "979fe05cb193e445693cc2a4ea512f77d8d56bc259c4239ab770d28a062f2ab1"
+  }
+ ],
+ "iterator": {
+  "verify_sha256": "34c2ef112b4d90ed65fa34c2c0d6e9975d4e474eb4d643de671cb8ef851652ec",
+  "seed": 8780100000000
+ },
+ "rows": {
+  "literal": {
+   "meta": 1,
+   "source": 194,
+   "passage": 1230,
+   "unit": 53388,
+   "conversation": 0,
+   "turn": 0,
+   "feedback": 0,
+   "designation": 0,
+   "event": 5
+  },
+  "associative": {
+   "meta": 2,
+   "schema": 1,
+   "symbol": 868,
+   "symbol_map": 0,
+   "lexeme": 48985,
+   "type_tag": 43407,
+   "thread": 1230,
+   "posting": 279467,
+   "recruitment": 0,
+   "queue": 0,
+   "benchmark": 5
+  }
+ },
+ "files": {
+  "literal/feedbacks.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "literal/events.jsonl": {
+   "bytes": 903,
+   "sha256": "dd1d439bb5b74ecd8bc25732e12a390ce73e222bd777cb3d0845e17e9e390d76"
+  },
+  "literal/designations.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "literal/conversations.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "literal/turns.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "literal/passages.jsonl": {
+   "bytes": 25394984,
+   "sha256": "4200d4f653aae3de3b8b7bfc16666f84badd3f8674af8909f243069735e3f1e9"
+  },
+  "literal/literal.sqlite": {
+   "bytes": 12238848,
+   "sha256": "dd795355507119099aa92f170154d56f00ae1492c626e8dfa70ecd32573adf62"
+  },
+  "literal/units.jsonl": {
+   "bytes": 7896946,
+   "sha256": "3f01fe66be5b1b389647776f8d376111528655678e28fdd7d6f0212145fa4c68"
+  },
+  "literal/sources.jsonl": {
+   "bytes": 67672,
+   "sha256": "e46cec3f7cb1c79326a9322aefc34f420e1e15bf212e765677192ce5276937ce"
+  },
+  "neural/control_type_s1_n3000.json": {
+   "bytes": 4818,
+   "sha256": "48ffe311edab0d0f48732c732c29e4e1af7aaad5d419fdddb547a7295071b081"
+  },
+  "neural/spr_type_s0_n3000.maps.json": {
+   "bytes": 525793,
+   "sha256": "f51321296be7d68605bfdfe7c13a86aa1d1dfc74db60a6381f1acbb5e7126eba"
+  },
+  "neural/control_type_s1_n3000.safetensors": {
+   "bytes": 24491972,
+   "sha256": "a0541e9121db860dd23e99640f1e4c14d7d2d884da1f0db77555130b71d58b7c"
+  },
+  "neural/spr_type_s0_n3000.probe.json": {
+   "bytes": 2207,
+   "sha256": "9a5ce26960dacde87b5d373ecbe13c222c1af5f50622a259d3b2b9bf4c20d833"
+  },
+  "neural/spr_type_s0_n3000.safetensors": {
+   "bytes": 24763236,
+   "sha256": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f"
+  },
+  "neural/spr_type_s0_n3000.json": {
+   "bytes": 4760,
+   "sha256": "74cef0582767d251eec0218d0f339bc591a495abb11ef7fa27c16d8757d27f2e"
+  },
+  "neural/control_type_s1_n3000.maps.json": {
+   "bytes": 525793,
+   "sha256": "f51321296be7d68605bfdfe7c13a86aa1d1dfc74db60a6381f1acbb5e7126eba"
+  },
+  "associative/lexemes.tsv": {
+   "bytes": 708090,
+   "sha256": "2388a5fcffbf7540ccf08ceb7924c8ba679869d6b4230948b6043f6ffe9b544b"
+  },
+  "associative/recruitment.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "associative/symbols.tsv": {
+   "bytes": 16784,
+   "sha256": "d736be473b1c45b4905f2b2175cf2f06ce2841efd26d79ecffd738d3d5cde812"
+  },
+  "associative/threads.jsonl": {
+   "bytes": 29399416,
+   "sha256": "f52dd5b15e7e6250acb0880cac73eb9ce886cd3e597a1106eadb25b7eafffc60"
+  },
+  "associative/associative.sqlite": {
+   "bytes": 34865152,
+   "sha256": "af3cf02f6daf696e00c578ccbbc001553e2b20d05e408a89c81ba371bafba07f"
+  },
+  "associative/type_tags.tsv": {
+   "bytes": 1363930,
+   "sha256": "718b166ccef128e39f550708dec8b0689b35d0a5fd46c61638fba8b24fd203fd"
+  },
+  "associative/schema.json": {
+   "bytes": 357560,
+   "sha256": "00ea915299fc9606390c607867ddde8542dbb6d6bdf63f112fa17b96e8362a9d"
+  },
+  "associative/benchmark.jsonl": {
+   "bytes": 19343,
+   "sha256": "831906619c5c5e7a4c11ee287de53301a56558b20da4a965e5197c23124ef202"
+  },
+  "associative/queue.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "bytes": {
+  "total": 162648207,
+  "literal": 45599353,
+  "associative": 66730275,
+  "neural": 50318579
+ }
+}

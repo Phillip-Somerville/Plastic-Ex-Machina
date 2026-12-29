@@ -186,3 +186,91 @@ identifiers are database addresses only.
   The database key therefore stays an integer address; the certificate is the conserved value.
 - **Whole-passage certification is not recommended:** about 2.8× the literal, and 822 of 1,230 passages exceed the
   16-bit N field (payloads above about 2.9 KB), which would require changing the established format.
+
+## Sequence models (29 Dec 2026)
+
+Same body as VSSM Phase I (2 layers, width 128, context 64, AdamW 2e-3, 3,000 steps of 2,048 tokens, about
+5.9 passes over the 1.12M training tokens); two seeds each; scored on the held-out test works (157,322 tokens).
+`estate/seq_prep.py`, `estate/seq_train.py`, `estate/seq_analyse.py`; records in `benchmarks/sequence/`.
+
+- **Control (Phase I reference):** literal word history; P(type symbol | history) × P(word | symbol, history), neural.
+- **Symbol-plus-residual:** input = symbol embedding + word residual (a word unseen in training enters by its
+  symbol alone); predicts the next symbol only; the word is resolved from the associative store,
+  P(word | symbol, two preceding words), prospectively.
+
+Test, mean of two seeds (range in brackets); word bits on in-vocabulary targets (96.7% of tokens):
+
+| Model | Params | Symbol bits/token | Word bits/token | Word bits after a novel word | Train time | Train FLOPs |
+|---|---|---|---|---|---|---|
+| Control | 6.12M | 5.495 [5.495, 5.495] | **7.856** [7.854, 7.857] | **8.476** | 817 s | 2.16e13 |
+| Symbol-plus-residual, type symbols | 6.19M | **5.000** [4.999, 5.000] | 8.107 [8.105, 8.109] | 8.649 | 394 s | 1.95e13 |
+| Symbol-plus-residual, occurrence symbols | 6.19M | 4.937* | 8.270* | 8.733* | 400 s | 1.95e13 |
+
+\* Not a valid prospective measure: the tagger assigns an occurrence symbol looking up to two words ahead, so the
+history the model reads carries some information about what follows. Type-majority symbols depend only on the
+word, so the type-symbol model and the control are compared on identical targets with no look-ahead.
+
+**Findings:**
+- **Symbol prediction improves:** on identical targets, the symbol-plus-residual model predicts the next symbol
+  0.49 bits/token better than the control, reaches the control's final validation level within its first 250
+  steps (about a twelfth of the training), and trains in 48% of the time at 90% of the analytic compute.
+- **Word prediction does not (negative):** total word bits are 0.25 bits/token worse. Resolving the word from counts
+  with two preceding words costs more than the control's neural choice within the symbol: the Phase I finding
+  for the static dictionary, repeated on contemporary prose.
+- **Open vocabulary (negative):** after a word unseen in training, the symbol-plus-residual model is still worse in
+  word bits (8.649 against 8.476). Entering novel words by their symbol does not, at this scale, recover the
+  control's advantage.
+- **Occurrence symbols are retrospective by construction:** their prospective use would need a causal tagger.
+  Both representations are kept in the estate; prospective models use type-majority symbols.
+
+The inherited model is the symbol-plus-residual model with type symbols, seed 0 (best on validation: 8.018
+word bits against 8.033); the control, seed 1 (7.814 against 7.825), is kept beside it as the comparative control.
+Neither is trained further in Version 0.1 operation.
+
+## The frozen education estate (generation education-v1)
+
+Built from corpus v1 by `estate/build_education.py`, frozen by `estate/freeze_education.py`.
+
+- **Literal layer (12.2 MB):** 194 sources; 1,230 passages, each with its checksum and literal thread; 53,388
+  literal units (word forms, gap strings and irregular-case forms), each conserved as its canonical iterator
+  certificate. The readable literal is rebuilt from the thread on demand and checked against its SHA-256.
+- **Associative layer (34.8 MB):** schema v1 (rules, classifier checksum, 9,045 fitted names, 43,407 frozen
+  type-majority tags); 868 symbols; 48,985 lexemes; both symbol threads for every passage, aligned to the literal
+  word occurrences (99.61% of derived word tokens aligned; the rest are inside formulas, code or URLs);
+  composition counts from training passages only, both representations (1,476,043 and 1,524,865 entries in
+  279,467 posting rows).
+- **Neural layer (50.3 MB):** the inherited model and the comparative control, safetensors with training records,
+  maps and a probe.
+- **Budget:** literal and associative together 47.1 MB against the 50 MB education budget. Two design choices
+  made it fit: the literal is conserved only as certificates plus threads (the readable text is a view), and
+  three-symbol contexts share posting rows by prefix.
+- **No derived text is stored.** `derive(literal)` reproduces the derived text of all 1,230 passages exactly, and
+  test 3 re-derives every symbol thread from the literal and the frozen schema.
+- **Frozen.** `FROZEN.json` holds the SHA-256 of every file; frozen estates open without writing a byte, and the test
+  suite confirms all nine files unchanged afterwards. Export `education-estate-gen1.zip`: 83 MB, SHA-256
+  `c514a2f7…6e823f18` (`archives/education-estate-gen1/`).
+
+**Correction made while freezing:** the derivation check found that 92 OpenStax literals duplicated the text that
+follows a MathML element (Python's XML serialiser includes an element's tail). The literal rendering is fixed, the
+corpus archive rebuilt, and no derived text changed.
+
+## Stage A acceptance
+
+**Engineering acceptance — met:**
+- Phase I substrate regenerated; KJV benchmark rebuilt and reproduced within 0.1 points; verse-clustered bootstrap restored.
+- Education corpus frozen with literal and derived text separated, revision-pinned sources, checksummed archive.
+- Schema v1 classifier: reproduces Phase I labels exactly; KJV regression within 0.15 points (criterion 0.5).
+- Contemporary benchmarks run in both representations.
+- Sequence models trained (control and symbol-plus-residual, two seeds each), reloadable bit for bit.
+- Education estate frozen with every literal unit certified and every certificate verified by exact round trip;
+  export and restoration tests pass (`docs/STAGE_B.md`).
+
+**Experimental results — reported as found, without retrospective optimisation:**
+- Positive: composition beats enumeration on contemporary prose as on the KJV (+1.9 points); symbol prediction from
+  symbol-plus-residual input is better and cheaper than from literal history.
+- Negative: absolute resolution on diverse prose is far lower than on the KJV (37–47% against 58–70%); prospective
+  word prediction through the count resolver is worse than the Phase I control (+0.25 bits/token), including after
+  novel words; occurrence-specific labels do not improve retrospective resolution (−1.1 points against type
+  majority) and cannot be used prospectively with the present tagger.
+- Recorded limitations: Gutenberg is 45% of the corpus; contemporary dialogue is thin; practical instruction is
+  short of plan.

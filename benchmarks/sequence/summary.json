@@ -1,0 +1,245 @@
+{
+ "control_type": {
+  "seeds": 2,
+  "params": 6118143,
+  "fwd_flops_per_token": 1157898.673956369,
+  "test_symbol_bits": {
+   "mean": 5.4947,
+   "min": 5.4946,
+   "max": 5.4948,
+   "n": 2
+  },
+  "test_word_bits_invocab": {
+   "mean": 7.8557,
+   "min": 7.8542,
+   "max": 7.8571,
+   "n": 2
+  },
+  "test_word_bits_after_novel": {
+   "mean": 8.4763,
+   "min": 8.4007,
+   "max": 8.5518,
+   "n": 2
+  },
+  "val_symbol_bits": {
+   "mean": 5.4506,
+   "min": 5.4459,
+   "max": 5.4552,
+   "n": 2
+  },
+  "val_word_bits_invocab": {
+   "mean": 7.8195,
+   "min": 7.814,
+   "max": 7.8251,
+   "n": 2
+  },
+  "train_seconds": {
+   "mean": 817.1964,
+   "min": 601.3067,
+   "max": 1033.0861,
+   "n": 2
+  },
+  "train_flops": {
+   "mean": 21599350364363.793,
+   "min": 21599350364363.793,
+   "max": 21599350364363.793,
+   "n": 2
+  },
+  "reach_control_final_val_symbol_bits": {
+   "target": 5.4152,
+   "reached": 1,
+   "of": 2,
+   "flops": [
+    21599350364363.793,
+    null
+   ],
+   "seconds": [
+    1033.1,
+    null
+   ],
+   "steps": [
+    3000,
+    null
+   ]
+  },
+  "reach_control_final_val_word_bits_invocab": {
+   "target": 7.5942,
+   "reached": 1,
+   "of": 2,
+   "flops": [
+    19799404500666.812,
+    null
+   ],
+   "seconds": [
+    984.0,
+    null
+   ],
+   "steps": [
+    2750,
+    null
+   ]
+  }
+ },
+ "spr_occ": {
+  "seeds": 2,
+  "params": 6185957,
+  "fwd_flops_per_token": 1041664,
+  "test_symbol_bits": {
+   "mean": 4.9368,
+   "min": 4.9339,
+   "max": 4.9397,
+   "n": 2
+  },
+  "test_word_bits_invocab": {
+   "mean": 8.2698,
+   "min": 8.2694,
+   "max": 8.2703,
+   "n": 2
+  },
+  "test_word_bits_after_novel": {
+   "mean": 8.7331,
+   "min": 8.7305,
+   "max": 8.7356,
+   "n": 2
+  },
+  "val_symbol_bits": {
+   "mean": 4.9023,
+   "min": 4.8959,
+   "max": 4.9086,
+   "n": 2
+  },
+  "val_word_bits_invocab": {
+   "mean": 8.1562,
+   "min": 8.1527,
+   "max": 8.1597,
+   "n": 2
+  },
+  "train_seconds": {
+   "mean": 400.1283,
+   "min": 248.1761,
+   "max": 552.0806,
+   "n": 2
+  },
+  "train_flops": {
+   "mean": 19459761042000,
+   "min": 19459761042000,
+   "max": 19459761042000,
+   "n": 2
+  },
+  "reach_control_final_val_symbol_bits": {
+   "target": 5.4152,
+   "reached": 2,
+   "of": 2,
+   "flops": [
+    1621646753500,
+    1621646753500
+   ],
+   "seconds": [
+    23.3,
+    20.5
+   ],
+   "steps": [
+    250,
+    250
+   ]
+  },
+  "reach_control_final_val_word_bits_invocab": {
+   "target": 7.5942,
+   "reached": 0,
+   "of": 2,
+   "flops": [
+    null,
+    null
+   ],
+   "seconds": [
+    null,
+    null
+   ],
+   "steps": [
+    null,
+    null
+   ]
+  }
+ },
+ "spr_type": {
+  "seeds": 2,
+  "params": 6185957,
+  "fwd_flops_per_token": 1041664,
+  "test_symbol_bits": {
+   "mean": 4.9999,
+   "min": 4.9994,
+   "max": 5.0004,
+   "n": 2
+  },
+  "test_word_bits_invocab": {
+   "mean": 8.1068,
+   "min": 8.1052,
+   "max": 8.1085,
+   "n": 2
+  },
+  "test_word_bits_after_novel": {
+   "mean": 8.6493,
+   "min": 8.6437,
+   "max": 8.6549,
+   "n": 2
+  },
+  "val_symbol_bits": {
+   "mean": 4.9783,
+   "min": 4.9692,
+   "max": 4.9875,
+   "n": 2
+  },
+  "val_word_bits_invocab": {
+   "mean": 8.0251,
+   "min": 8.0177,
+   "max": 8.0326,
+   "n": 2
+  },
+  "train_seconds": {
+   "mean": 393.7323,
+   "min": 253.0916,
+   "max": 534.373,
+   "n": 2
+  },
+  "train_flops": {
+   "mean": 19459761042000,
+   "min": 19459761042000,
+   "max": 19459761042000,
+   "n": 2
+  },
+  "reach_control_final_val_symbol_bits": {
+   "target": 5.4152,
+   "reached": 2,
+   "of": 2,
+   "flops": [
+    1621646753500,
+    1621646753500
+   ],
+   "seconds": [
+    86.3,
+    21.6
+   ],
+   "steps": [
+    250,
+    250
+   ]
+  },
+  "reach_control_final_val_word_bits_invocab": {
+   "target": 7.5942,
+   "reached": 0,
+   "of": 2,
+   "flops": [
+    null,
+    null
+   ],
+   "seconds": [
+    null,
+    null
+   ],
+   "steps": [
+    null,
+    null
+   ]
+  }
+ }
+}
