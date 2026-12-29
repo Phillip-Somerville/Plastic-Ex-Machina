@@ -42,6 +42,19 @@ class Machine:
         P.lexeme('</p>'); P.symbol(('punct', '</p>')); P.log('create', education_generation=edu.get('generation')); P.lit.commit(); P.asc.commit()
         return P
 
+    # ---------- prospective interface: words in, type symbols derived from each word alone (no tagger look-ahead)
+    def type_symbol(self, w):
+        if w in C.P: return ('punct', w)
+        if w in C.PH: return C.PH[w]
+        if w == '</p>': return ('punct', '</p>')
+        f = self.clf.fold(w); tt = self.ttag.get(f) or self.clf.suffix_tag(f)
+        return self.clf.symbol(f, tt)
+    def prospective_surprise(self, flat_words):
+        """Prospective symbol bits per token. Accepts words only; symbols are type-majority, functions of each word
+        alone, so no score can depend on a later token. Occurrence symbols never enter this path."""
+        if not self.model: return None
+        words = [str(w) for w in flat_words]
+        return self.model.score(words, [self.type_symbol(w) for w in words])
     def derived(self, literal): return DV.derive(literal, 'gutenberg')   # plain-text rule: paragraphs, normalise_v1
     def tokens(self, literal): return [t for t in (self.clf.tokenize(p) for p in self.derived(literal).split('\n\n')) if t]
 
@@ -106,7 +119,7 @@ class Machine:
         punct = {P._sym[z] for z in P._sym if z[0] == 'punct' or z[1] == 'PH'}
         P.add_counts(self.counts_of(flat, zt, lex, punct, 0)); P.add_counts(self.counts_of(flat, zo, lex, punct, 10))
         # 6b: predictive surprise from the frozen sequence model
-        surprise = self.model.score(flat, st) if self.model else None
+        surprise = self.prospective_surprise(flat)
         # 7: queue
         reasons = []
         if info_new: reasons.append(('words new to both estates', info_new))

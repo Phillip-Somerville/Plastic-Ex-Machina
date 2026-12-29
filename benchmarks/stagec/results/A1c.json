@@ -1,0 +1,908 @@
+{
+ "candidates": 4565,
+ "candidates_without_dense_sentences": 9,
+ "pre": {
+  "note": "nonce has no contexts; every arm undefined, reported as chance",
+  "median_rank": 2283.0,
+  "top10": 0.002190580503833516,
+  "top100": 0.02190580503833516
+ },
+ "post": {
+  "vssm": {
+   "median_rank": 273.0,
+   "top10": {
+    "mean": 0.1724,
+    "lo": 0.0345,
+    "hi": 0.3103,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.3103,
+    "lo": 0.1379,
+    "hi": 0.4828,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "literal": {
+   "median_rank": 87.0,
+   "top10": {
+    "mean": 0.1724,
+    "lo": 0.0345,
+    "hi": 0.3103,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.5517,
+    "lo": 0.3448,
+    "hi": 0.7241,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "lsa": {
+   "median_rank": 100.0,
+   "top10": {
+    "mean": 0.1724,
+    "lo": 0.0345,
+    "hi": 0.3103,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.5517,
+    "lo": 0.3793,
+    "hi": 0.7241,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "dense": {
+   "median_rank": 87.0,
+   "top10": {
+    "mean": 0.1724,
+    "lo": 0.0345,
+    "hi": 0.3103,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.5862,
+    "lo": 0.4138,
+    "hi": 0.7586,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "paired": {
+   "vssm - literal (top100)": {
+    "mean": -0.2414,
+    "lo": -0.4828,
+    "hi": -0.0345,
+    "n": 29,
+    "clusters": 29
+   },
+   "lsa - literal (top100)": {
+    "mean": 0.0,
+    "lo": -0.2414,
+    "hi": 0.2414,
+    "n": 29,
+    "clusters": 29
+   },
+   "dense - literal (top100)": {
+    "mean": 0.0345,
+    "lo": -0.1724,
+    "hi": 0.2759,
+    "n": 29,
+    "clusters": 29
+   }
+  }
+ },
+ "shuffled": {
+  "vssm": {
+   "median_rank": 950.0,
+   "top10": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.1379,
+    "lo": 0.0345,
+    "hi": 0.2759,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "literal": {
+   "median_rank": 631.0,
+   "top10": {
+    "mean": 0.0345,
+    "lo": 0.0,
+    "hi": 0.1034,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.2414,
+    "lo": 0.1034,
+    "hi": 0.4138,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "lsa": {
+   "median_rank": 100.0,
+   "top10": {
+    "mean": 0.1724,
+    "lo": 0.0345,
+    "hi": 0.3103,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.5517,
+    "lo": 0.3793,
+    "hi": 0.7241,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "dense": {
+   "median_rank": 77.0,
+   "top10": {
+    "mean": 0.2414,
+    "lo": 0.1034,
+    "hi": 0.4138,
+    "n": 29,
+    "clusters": 29
+   },
+   "top100": {
+    "mean": 0.5172,
+    "lo": 0.3448,
+    "hi": 0.6897,
+    "n": 29,
+    "clusters": 29
+   },
+   "undefined": 0
+  },
+  "paired": {
+   "vssm - literal (top100)": {
+    "mean": -0.1034,
+    "lo": -0.2414,
+    "hi": 0.0,
+    "n": 29,
+    "clusters": 29
+   },
+   "lsa - literal (top100)": {
+    "mean": 0.3103,
+    "lo": 0.0345,
+    "hi": 0.5517,
+    "n": 29,
+    "clusters": 29
+   },
+   "dense - literal (top100)": {
+    "mean": 0.2759,
+    "lo": 0.069,
+    "hi": 0.4828,
+    "n": 29,
+    "clusters": 29
+   }
+  }
+ },
+ "rows": [
+  {
+   "cond": "post",
+   "target": "suspicion",
+   "nonce": "budadar",
+   "vssm": 2653.0,
+   "vssm_undefined": false,
+   "literal": 435.0,
+   "literal_undefined": false,
+   "lsa": 861.0,
+   "dense": 597.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "post",
+   "target": "drive",
+   "nonce": "vumop",
+   "vssm": 273.0,
+   "vssm_undefined": false,
+   "literal": 53.0,
+   "literal_undefined": false,
+   "lsa": 239.0,
+   "dense": 3326.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "scarlet",
+   "nonce": "tepol",
+   "vssm": 228.0,
+   "vssm_undefined": false,
+   "literal": 3276.0,
+   "literal_undefined": false,
+   "lsa": 3309.0,
+   "dense": 744.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "post",
+   "target": "beach",
+   "nonce": "pimiva",
+   "vssm": 242.0,
+   "vssm_undefined": false,
+   "literal": 1817.0,
+   "literal_undefined": false,
+   "lsa": 69.0,
+   "dense": 87.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "habitat",
+   "nonce": "kinoto",
+   "vssm": 1186.0,
+   "vssm_undefined": false,
+   "literal": 98.0,
+   "literal_undefined": false,
+   "lsa": 6.0,
+   "dense": 1.0,
+   "dense_sentences": 9
+  },
+  {
+   "cond": "post",
+   "target": "quarter",
+   "nonce": "rivara",
+   "vssm": 6.0,
+   "vssm_undefined": false,
+   "literal": 21.0,
+   "literal_undefined": false,
+   "lsa": 242.0,
+   "dense": 400.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "post",
+   "target": "peace",
+   "nonce": "vigapob",
+   "vssm": 228.0,
+   "vssm_undefined": false,
+   "literal": 45.0,
+   "literal_undefined": false,
+   "lsa": 525.0,
+   "dense": 188.0,
+   "dense_sentences": 5
+  },
+  {
+   "cond": "post",
+   "target": "concern",
+   "nonce": "fuberu",
+   "vssm": 1262.0,
+   "vssm_undefined": false,
+   "literal": 114.0,
+   "literal_undefined": false,
+   "lsa": 60.0,
+   "dense": 37.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "post",
+   "target": "player",
+   "nonce": "kokidab",
+   "vssm": 1039.0,
+   "vssm_undefined": false,
+   "literal": 570.0,
+   "literal_undefined": false,
+   "lsa": 2921.0,
+   "dense": 1127.0,
+   "dense_sentences": 9
+  },
+  {
+   "cond": "post",
+   "target": "bean",
+   "nonce": "kulabes",
+   "vssm": 6.0,
+   "vssm_undefined": false,
+   "literal": 2.0,
+   "literal_undefined": false,
+   "lsa": 192.0,
+   "dense": 41.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "integer",
+   "nonce": "mafug",
+   "vssm": 236.0,
+   "vssm_undefined": false,
+   "literal": 14.0,
+   "literal_undefined": false,
+   "lsa": 30.0,
+   "dense": 12.0,
+   "dense_sentences": 13
+  },
+  {
+   "cond": "post",
+   "target": "uncle",
+   "nonce": "zizomi",
+   "vssm": 12.0,
+   "vssm_undefined": false,
+   "literal": 685.0,
+   "literal_undefined": false,
+   "lsa": 100.0,
+   "dense": 95.0,
+   "dense_sentences": 9
+  },
+  {
+   "cond": "post",
+   "target": "glance",
+   "nonce": "rubare",
+   "vssm": 2.0,
+   "vssm_undefined": false,
+   "literal": 5.0,
+   "literal_undefined": false,
+   "lsa": 1.0,
+   "dense": 1.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "post",
+   "target": "harm",
+   "nonce": "vegote",
+   "vssm": 712.0,
+   "vssm_undefined": false,
+   "literal": 87.0,
+   "literal_undefined": false,
+   "lsa": 53.0,
+   "dense": 22.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "recipe",
+   "nonce": "kimemog",
+   "vssm": 14.0,
+   "vssm_undefined": false,
+   "literal": 1329.0,
+   "literal_undefined": false,
+   "lsa": 31.0,
+   "dense": 15.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "student",
+   "nonce": "divag",
+   "vssm": 809.0,
+   "vssm_undefined": false,
+   "literal": 41.0,
+   "literal_undefined": false,
+   "lsa": 138.0,
+   "dense": 16.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "post",
+   "target": "oven",
+   "nonce": "sumal",
+   "vssm": 1323.0,
+   "vssm_undefined": false,
+   "literal": 118.0,
+   "literal_undefined": false,
+   "lsa": 82.0,
+   "dense": 88.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "post",
+   "target": "specimen",
+   "nonce": "nunut",
+   "vssm": 84.0,
+   "vssm_undefined": false,
+   "literal": 3576.0,
+   "literal_undefined": false,
+   "lsa": 100.0,
+   "dense": 2.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "afternoon",
+   "nonce": "ranukes",
+   "vssm": 684.0,
+   "vssm_undefined": false,
+   "literal": 79.0,
+   "literal_undefined": false,
+   "lsa": 146.0,
+   "dense": 101.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "post",
+   "target": "hill",
+   "nonce": "zufug",
+   "vssm": 171.0,
+   "vssm_undefined": false,
+   "literal": 214.0,
+   "literal_undefined": false,
+   "lsa": 246.0,
+   "dense": 798.0,
+   "dense_sentences": 10
+  },
+  {
+   "cond": "post",
+   "target": "protein",
+   "nonce": "famidat",
+   "vssm": 408.0,
+   "vssm_undefined": false,
+   "literal": 17.0,
+   "literal_undefined": false,
+   "lsa": 3.0,
+   "dense": 3.0,
+   "dense_sentences": 20
+  },
+  {
+   "cond": "post",
+   "target": "mush",
+   "nonce": "nodolug",
+   "vssm": 1850.0,
+   "vssm_undefined": false,
+   "literal": 1795.0,
+   "literal_undefined": false,
+   "lsa": 92.0,
+   "dense": 181.0,
+   "dense_sentences": 12
+  },
+  {
+   "cond": "post",
+   "target": "reasoning",
+   "nonce": "sufato",
+   "vssm": 51.0,
+   "vssm_undefined": false,
+   "literal": 25.0,
+   "literal_undefined": false,
+   "lsa": 31.0,
+   "dense": 34.0,
+   "dense_sentences": 12
+  },
+  {
+   "cond": "post",
+   "target": "party",
+   "nonce": "feradop",
+   "vssm": 274.0,
+   "vssm_undefined": false,
+   "literal": 275.0,
+   "literal_undefined": false,
+   "lsa": 1892.0,
+   "dense": 441.0,
+   "dense_sentences": 12
+  },
+  {
+   "cond": "post",
+   "target": "source",
+   "nonce": "momav",
+   "vssm": 551.0,
+   "vssm_undefined": false,
+   "literal": 4.0,
+   "literal_undefined": false,
+   "lsa": 9.0,
+   "dense": 165.0,
+   "dense_sentences": 10
+  },
+  {
+   "cond": "post",
+   "target": "graph",
+   "nonce": "buraver",
+   "vssm": 2.0,
+   "vssm_undefined": false,
+   "literal": 1.0,
+   "literal_undefined": false,
+   "lsa": 4.0,
+   "dense": 6.0,
+   "dense_sentences": 23
+  },
+  {
+   "cond": "post",
+   "target": "coefficient",
+   "nonce": "dumisu",
+   "vssm": 8.0,
+   "vssm_undefined": false,
+   "literal": 5.0,
+   "literal_undefined": false,
+   "lsa": 792.0,
+   "dense": 14.0,
+   "dense_sentences": 20
+  },
+  {
+   "cond": "post",
+   "target": "cloud",
+   "nonce": "todug",
+   "vssm": 1582.0,
+   "vssm_undefined": false,
+   "literal": 21.0,
+   "literal_undefined": false,
+   "lsa": 29.0,
+   "dense": 20.0,
+   "dense_sentences": 12
+  },
+  {
+   "cond": "post",
+   "target": "grain",
+   "nonce": "sasinab",
+   "vssm": 1366.0,
+   "vssm_undefined": false,
+   "literal": 276.0,
+   "literal_undefined": false,
+   "lsa": 1343.0,
+   "dense": 322.0,
+   "dense_sentences": 19
+  },
+  {
+   "cond": "shuffled",
+   "target": "suspicion",
+   "nonce": "budadar",
+   "vssm": 2045.0,
+   "vssm_undefined": false,
+   "literal": 1338.0,
+   "literal_undefined": false,
+   "lsa": 861.0,
+   "dense": 302.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "shuffled",
+   "target": "drive",
+   "nonce": "vumop",
+   "vssm": 202.0,
+   "vssm_undefined": false,
+   "literal": 112.0,
+   "literal_undefined": false,
+   "lsa": 239.0,
+   "dense": 2695.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "shuffled",
+   "target": "scarlet",
+   "nonce": "tepol",
+   "vssm": 1132.0,
+   "vssm_undefined": false,
+   "literal": 1661.0,
+   "literal_undefined": false,
+   "lsa": 3309.0,
+   "dense": 642.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "shuffled",
+   "target": "beach",
+   "nonce": "pimiva",
+   "vssm": 2976.0,
+   "vssm_undefined": false,
+   "literal": 1279.0,
+   "literal_undefined": false,
+   "lsa": 69.0,
+   "dense": 173.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "shuffled",
+   "target": "habitat",
+   "nonce": "kinoto",
+   "vssm": 941.0,
+   "vssm_undefined": false,
+   "literal": 1830.0,
+   "literal_undefined": false,
+   "lsa": 6.0,
+   "dense": 2.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "shuffled",
+   "target": "quarter",
+   "nonce": "rivara",
+   "vssm": 83.0,
+   "vssm_undefined": false,
+   "literal": 37.0,
+   "literal_undefined": false,
+   "lsa": 242.0,
+   "dense": 397.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "shuffled",
+   "target": "peace",
+   "nonce": "vigapob",
+   "vssm": 901.0,
+   "vssm_undefined": false,
+   "literal": 4017.0,
+   "literal_undefined": false,
+   "lsa": 525.0,
+   "dense": 274.0,
+   "dense_sentences": 5
+  },
+  {
+   "cond": "shuffled",
+   "target": "concern",
+   "nonce": "fuberu",
+   "vssm": 3478.0,
+   "vssm_undefined": false,
+   "literal": 175.0,
+   "literal_undefined": false,
+   "lsa": 60.0,
+   "dense": 305.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "shuffled",
+   "target": "player",
+   "nonce": "kokidab",
+   "vssm": 3149.0,
+   "vssm_undefined": false,
+   "literal": 24.0,
+   "literal_undefined": false,
+   "lsa": 2921.0,
+   "dense": 175.0,
+   "dense_sentences": 9
+  },
+  {
+   "cond": "shuffled",
+   "target": "bean",
+   "nonce": "kulabes",
+   "vssm": 519.0,
+   "vssm_undefined": false,
+   "literal": 56.0,
+   "literal_undefined": false,
+   "lsa": 192.0,
+   "dense": 59.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "shuffled",
+   "target": "integer",
+   "nonce": "mafug",
+   "vssm": 31.0,
+   "vssm_undefined": false,
+   "literal": 73.0,
+   "literal_undefined": false,
+   "lsa": 30.0,
+   "dense": 7.0,
+   "dense_sentences": 14
+  },
+  {
+   "cond": "shuffled",
+   "target": "uncle",
+   "nonce": "zizomi",
+   "vssm": 107.0,
+   "vssm_undefined": false,
+   "literal": 1086.0,
+   "literal_undefined": false,
+   "lsa": 100.0,
+   "dense": 63.0,
+   "dense_sentences": 9
+  },
+  {
+   "cond": "shuffled",
+   "target": "glance",
+   "nonce": "rubare",
+   "vssm": 323.0,
+   "vssm_undefined": false,
+   "literal": 216.0,
+   "literal_undefined": false,
+   "lsa": 1.0,
+   "dense": 1.0,
+   "dense_sentences": 6
+  },
+  {
+   "cond": "shuffled",
+   "target": "harm",
+   "nonce": "vegote",
+   "vssm": 1876.0,
+   "vssm_undefined": false,
+   "literal": 413.0,
+   "literal_undefined": false,
+   "lsa": 53.0,
+   "dense": 33.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "shuffled",
+   "target": "recipe",
+   "nonce": "kimemog",
+   "vssm": 950.0,
+   "vssm_undefined": false,
+   "literal": 2749.0,
+   "literal_undefined": false,
+   "lsa": 31.0,
+   "dense": 22.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "shuffled",
+   "target": "student",
+   "nonce": "divag",
+   "vssm": 1316.0,
+   "vssm_undefined": false,
+   "literal": 1182.0,
+   "literal_undefined": false,
+   "lsa": 138.0,
+   "dense": 255.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "shuffled",
+   "target": "oven",
+   "nonce": "sumal",
+   "vssm": 3913.0,
+   "vssm_undefined": false,
+   "literal": 568.0,
+   "literal_undefined": false,
+   "lsa": 82.0,
+   "dense": 77.0,
+   "dense_sentences": 9
+  },
+  {
+   "cond": "shuffled",
+   "target": "specimen",
+   "nonce": "nunut",
+   "vssm": 2933.0,
+   "vssm_undefined": false,
+   "literal": 1894.0,
+   "literal_undefined": false,
+   "lsa": 100.0,
+   "dense": 2.0,
+   "dense_sentences": 8
+  },
+  {
+   "cond": "shuffled",
+   "target": "afternoon",
+   "nonce": "ranukes",
+   "vssm": 1320.0,
+   "vssm_undefined": false,
+   "literal": 1487.0,
+   "literal_undefined": false,
+   "lsa": 146.0,
+   "dense": 41.0,
+   "dense_sentences": 7
+  },
+  {
+   "cond": "shuffled",
+   "target": "hill",
+   "nonce": "zufug",
+   "vssm": 206.0,
+   "vssm_undefined": false,
+   "literal": 1819.0,
+   "literal_undefined": false,
+   "lsa": 246.0,
+   "dense": 1250.0,
+   "dense_sentences": 10
+  },
+  {
+   "cond": "shuffled",
+   "target": "protein",
+   "nonce": "famidat",
+   "vssm": 642.0,
+   "vssm_undefined": false,
+   "literal": 24.0,
+   "literal_undefined": false,
+   "lsa": 3.0,
+   "dense": 2.0,
+   "dense_sentences": 19
+  },
+  {
+   "cond": "shuffled",
+   "target": "mush",
+   "nonce": "nodolug",
+   "vssm": 134.0,
+   "vssm_undefined": false,
+   "literal": 2080.0,
+   "literal_undefined": false,
+   "lsa": 92.0,
+   "dense": 192.0,
+   "dense_sentences": 12
+  },
+  {
+   "cond": "shuffled",
+   "target": "reasoning",
+   "nonce": "sufato",
+   "vssm": 249.0,
+   "vssm_undefined": false,
+   "literal": 631.0,
+   "literal_undefined": false,
+   "lsa": 31.0,
+   "dense": 36.0,
+   "dense_sentences": 12
+  },
+  {
+   "cond": "shuffled",
+   "target": "party",
+   "nonce": "feradop",
+   "vssm": 2149.0,
+   "vssm_undefined": false,
+   "literal": 1329.0,
+   "literal_undefined": false,
+   "lsa": 1892.0,
+   "dense": 782.0,
+   "dense_sentences": 11
+  },
+  {
+   "cond": "shuffled",
+   "target": "source",
+   "nonce": "momav",
+   "vssm": 1416.0,
+   "vssm_undefined": false,
+   "literal": 572.0,
+   "literal_undefined": false,
+   "lsa": 9.0,
+   "dense": 524.0,
+   "dense_sentences": 10
+  },
+  {
+   "cond": "shuffled",
+   "target": "graph",
+   "nonce": "buraver",
+   "vssm": 78.0,
+   "vssm_undefined": false,
+   "literal": 15.0,
+   "literal_undefined": false,
+   "lsa": 4.0,
+   "dense": 7.0,
+   "dense_sentences": 22
+  },
+  {
+   "cond": "shuffled",
+   "target": "coefficient",
+   "nonce": "dumisu",
+   "vssm": 26.0,
+   "vssm_undefined": false,
+   "literal": 9.0,
+   "literal_undefined": false,
+   "lsa": 792.0,
+   "dense": 9.0,
+   "dense_sentences": 16
+  },
+  {
+   "cond": "shuffled",
+   "target": "cloud",
+   "nonce": "todug",
+   "vssm": 1702.0,
+   "vssm_undefined": false,
+   "literal": 3332.0,
+   "literal_undefined": false,
+   "lsa": 29.0,
+   "dense": 15.0,
+   "dense_sentences": 11
+  },
+  {
+   "cond": "shuffled",
+   "target": "grain",
+   "nonce": "sasinab",
+   "vssm": 1355.0,
+   "vssm_undefined": false,
+   "literal": 266.0,
+   "literal_undefined": false,
+   "lsa": 1343.0,
+   "dense": 319.0,
+   "dense_sentences": 19
+  }
+ ],
+ "novelty": "acquired; dense arm context possibly pretrained",
+ "profiles": {
+  "vssm": "L1, R1, L2, R2 type-symbol contexts, PPMI, cosine (Addendum A item 7)",
+  "literal": "+-2 window words, PPMI, cosine",
+  "grouping": "D7"
+ }
+}

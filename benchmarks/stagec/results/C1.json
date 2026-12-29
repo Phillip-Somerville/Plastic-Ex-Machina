@@ -1,0 +1,111 @@
+{
+ "n": 516,
+ "passages": 61,
+ "novelty": "corpus-encoded; possibly pre-encoded (real words: tagger pretraining, WordNet)",
+ "C1a": {
+  "vssm_composed": {
+   "mean": 0.407,
+   "lo": 0.3636,
+   "hi": 0.4525,
+   "n": 516,
+   "clusters": 61
+  },
+  "vssm_enumerated": {
+   "mean": 0.3721,
+   "lo": 0.3234,
+   "hi": 0.4225,
+   "n": 516,
+   "clusters": 61
+  },
+  "literal_context": {
+   "mean": 0.0659,
+   "lo": 0.0429,
+   "hi": 0.0896,
+   "n": 516,
+   "clusters": 61
+  },
+  "combined": {
+   "mean": 0.4419,
+   "lo": 0.3953,
+   "hi": 0.4891,
+   "n": 516,
+   "clusters": 61
+  },
+  "paired": {
+   "vssm_composed - literal_context": {
+    "mean": 0.3411,
+    "lo": 0.3039,
+    "hi": 0.3834,
+    "n": 516,
+    "clusters": 61
+   },
+   "vssm_enumerated - literal_context": {
+    "mean": 0.3062,
+    "lo": 0.2599,
+    "hi": 0.3549,
+    "n": 516,
+    "clusters": 61
+   },
+   "combined - literal_context": {
+    "mean": 0.376,
+    "lo": 0.334,
+    "hi": 0.4198,
+    "n": 516,
+    "clusters": 61
+   }
+  }
+ },
+ "C1b": {
+  "vssm_composed": {
+   "mean": 0.0174,
+   "lo": 0.0076,
+   "hi": 0.028,
+   "n": 516,
+   "clusters": 61
+  },
+  "vssm_enumerated": {
+   "mean": 0.0252,
+   "lo": 0.0134,
+   "hi": 0.0375,
+   "n": 516,
+   "clusters": 61
+  },
+  "literal_context": {
+   "mean": 0.0659,
+   "lo": 0.0429,
+   "hi": 0.0896,
+   "n": 516,
+   "clusters": 61
+  },
+  "combined": {
+   "mean": 0.031,
+   "lo": 0.0181,
+   "hi": 0.046,
+   "n": 516,
+   "clusters": 61
+  },
+  "paired": {
+   "vssm_composed - literal_context": {
+    "mean": -0.0484,
+    "lo": -0.0738,
+    "hi": -0.0227,
+    "n": 516,
+    "clusters": 61
+   },
+   "vssm_enumerated - literal_context": {
+    "mean": -0.0407,
+    "lo": -0.0638,
+    "hi": -0.0169,
+    "n": 516,
+    "clusters": 61
+   },
+   "combined - literal_context": {
+    "mean": -0.0349,
+    "lo": -0.0558,
+    "hi": -0.0141,
+    "n": 516,
+    "clusters": 61
+   }
+  }
+ }
+}

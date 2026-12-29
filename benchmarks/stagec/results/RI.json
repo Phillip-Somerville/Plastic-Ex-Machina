@@ -1,0 +1,2780 @@
+{
+ "rows": [
+  {
+   "cond": "post",
+   "target": "suspicion",
+   "nonce": "budadar",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "budadar",
+      "symbol": "unknown/NN",
+      "original": "suspicion",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1346.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.2946976336546889
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "budadar",
+      "symbol": "unknown/NN",
+      "original": "suspicion",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2548.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5580631025416302
+   },
+   "rule": {
+    "reinterpreted": {
+     "budadar": "unknown/NN",
+     "budadars": "unknown/NNS",
+     "gallienus": "unknown/NN"
+    },
+    "threads_rederived": 1
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "drive",
+   "nonce": "vumop",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "vumop",
+      "symbol": "unknown/NN",
+      "original": "drive",
+      "original_symbol": "noun.act/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0006573181419807187
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "vumop",
+      "symbol": "unknown/VB",
+      "original": "drive",
+      "original_symbol": "noun.act/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 17.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0035056967572304996
+   },
+   "rule": {
+    "reinterpreted": {
+     "vumop": "unknown/VB"
+    },
+    "threads_rederived": 6
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "scarlet",
+   "nonce": "tepol",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "tepol",
+      "symbol": "unknown/NN",
+      "original": "scarlet",
+      "original_symbol": "noun.attribute/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2620.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5738387379491674
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "tepol",
+      "symbol": "unknown/NN",
+      "original": "scarlet",
+      "original_symbol": "noun.attribute/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 334.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.07296231375985977
+   },
+   "rule": {
+    "reinterpreted": {
+     "tepol": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "beach",
+   "nonce": "pimiva",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "pimiva",
+      "symbol": "unknown/NN",
+      "original": "beach",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 272.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05937773882559159
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "pimiva",
+      "symbol": "unknown/NN",
+      "original": "beach",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 240.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05236634531113059
+   },
+   "rule": {
+    "reinterpreted": {
+     "pimiva": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "habitat",
+   "nonce": "kinoto",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kinoto",
+      "symbol": "unknown/NN",
+      "original": "habitat",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 68.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.014680105170902716
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kinoto",
+      "symbol": "unknown/NN",
+      "original": "habitat",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 630.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.137817703768624
+   },
+   "rule": {
+    "reinterpreted": {
+     "kinoto": "unknown/NN",
+     "kinotos": "unknown/NNS",
+     "platypuses": "noun.animal/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "quarter",
+   "nonce": "rivara",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "rivara",
+      "symbol": "unknown/NN",
+      "original": "quarter",
+      "original_symbol": "noun.quantity/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 134.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.029141104294478526
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "rivara",
+      "symbol": "unknown/NN",
+      "original": "quarter",
+      "original_symbol": "noun.quantity/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.00043821209465381246
+   },
+   "rule": {
+    "reinterpreted": {
+     "rivara": "unknown/NN",
+     "rivaras": "unknown/NN",
+     "cr\u00eape": "unknown/NN"
+    },
+    "threads_rederived": 3
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "peace",
+   "nonce": "vigapob",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "vigapob",
+      "symbol": "unknown/NN",
+      "original": "peace",
+      "original_symbol": "noun.state/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 59.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.012708150744960562
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "vigapob",
+      "symbol": "unknown/NN",
+      "original": "peace",
+      "original_symbol": "noun.state/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 109.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.02366345311130587
+   },
+   "rule": {
+    "reinterpreted": {
+     "vigapob": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "concern",
+   "nonce": "fuberu",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "fuberus",
+      "symbol": "unknown/NNS",
+      "original": "concerns",
+      "original_symbol": "noun.cognition/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 24.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.005039439088518843
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "fuberus",
+      "symbol": "unknown/NN",
+      "original": "concerns",
+      "original_symbol": "noun.cognition/NNS"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 210.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0457931638913234
+   },
+   "rule": {
+    "reinterpreted": {
+     "fuberus": "unknown/NN",
+     "hawthorne": "noun.person/NN"
+    },
+    "threads_rederived": 5
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "player",
+   "nonce": "kokidab",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kokidabs",
+      "symbol": "unknown/NNS",
+      "original": "players",
+      "original_symbol": "noun.person/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3231.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.7078220858895705
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kokidabs",
+      "symbol": "unknown/NNS",
+      "original": "players",
+      "original_symbol": "noun.person/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1181.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.25854513584574934
+   },
+   "rule": {
+    "reinterpreted": {
+     "kokidabs": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "bean",
+   "nonce": "kulabes",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kulabes",
+      "symbol": "unknown/NNS",
+      "original": "bean",
+      "original_symbol": "noun.food/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 3093.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.6775854513584575
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kulabes",
+      "symbol": "unknown/NNS",
+      "original": "bean",
+      "original_symbol": "noun.food/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 7.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0013146362839614374
+   },
+   "rule": {
+    "reinterpreted": {
+     "kulabes": "unknown/NNS",
+     "kulabeses": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "integer",
+   "nonce": "mafug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "mafugs",
+      "symbol": "unknown/NNS",
+      "original": "integers",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3581.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.7843996494303243
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "mafugs",
+      "symbol": "unknown/NNS",
+      "original": "integers",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 252.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05499561787905346
+   },
+   "rule": {
+    "reinterpreted": {
+     "mafugs": "unknown/NNS",
+     "mafug": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "uncle",
+   "nonce": "zizomi",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "zizomi",
+      "symbol": "unknown/NN",
+      "original": "uncle",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 757.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.1656441717791411
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "zizomi",
+      "symbol": "unknown/NN",
+      "original": "uncle",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 13.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0026292725679228747
+   },
+   "rule": {
+    "reinterpreted": {
+     "zizomi": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "glance",
+   "nonce": "rubare",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "rubares",
+      "symbol": "unknown/NNS",
+      "original": "glances",
+      "original_symbol": "noun.act/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1042.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.22808939526730937
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "rubares",
+      "symbol": "unknown/NNS",
+      "original": "glances",
+      "original_symbol": "noun.act/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.00021910604732690623
+   },
+   "rule": {
+    "reinterpreted": {
+     "rubares": "unknown/NNS",
+     "amory": "unknown/JJ",
+     "rubare": "unknown/NN"
+    },
+    "threads_rederived": 2
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "harm",
+   "nonce": "vegote",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "vegotes",
+      "symbol": "unknown/NNS",
+      "original": "harms",
+      "original_symbol": "noun.state/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4206.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.9214504820333042
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "vegotes",
+      "symbol": "unknown/NNS",
+      "original": "harms",
+      "original_symbol": "noun.state/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1051.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.23006134969325154
+   },
+   "rule": {
+    "reinterpreted": {
+     "vegote": "unknown/NN",
+     "mulch": "noun.artifact/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "recipe",
+   "nonce": "kimemog",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kimemog",
+      "symbol": "unknown/NN",
+      "original": "recipe",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2441.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5346187554776511
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kimemog",
+      "symbol": "unknown/NN",
+      "original": "recipe",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 17.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0035056967572304996
+   },
+   "rule": {
+    "reinterpreted": {
+     "kimemog": "unknown/NN",
+     "kimemogs": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "student",
+   "nonce": "divag",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "divag",
+      "symbol": "unknown/NN",
+      "original": "student",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4023.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8813540753724802
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "divag",
+      "symbol": "unknown/NN",
+      "original": "student",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1025.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.22436459246275198
+   },
+   "rule": {
+    "reinterpreted": {
+     "divag": "unknown/NN",
+     "tardigrades": "noun.animal/NNS",
+     "divags": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "oven",
+   "nonce": "sumal",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "sumal",
+      "symbol": "unknown/NN",
+      "original": "oven",
+      "original_symbol": "noun.artifact/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2843.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.6226993865030674
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "sumal",
+      "symbol": "unknown/JJ",
+      "original": "oven",
+      "original_symbol": "noun.artifact/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1567.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.34312007011393514
+   },
+   "rule": {
+    "reinterpreted": {
+     "sumal": "unknown/JJ",
+     "dehydrator": "unknown/NN"
+    },
+    "threads_rederived": 8
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "specimen",
+   "nonce": "nunut",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "nunut",
+      "symbol": "unknown/NN",
+      "original": "specimen",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 619.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.13540753724802804
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "nunut",
+      "symbol": "unknown/NN",
+      "original": "specimen",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 91.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.01971954425942156
+   },
+   "rule": {
+    "reinterpreted": {
+     "nunut": "unknown/NN",
+     "canid": "noun.animal/NN",
+     "tardigrades": "noun.animal/NNS",
+     "nunuts": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "afternoon",
+   "nonce": "ranukes",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "ranukes",
+      "symbol": "unknown/NNS",
+      "original": "afternoon",
+      "original_symbol": "noun.time/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1804.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.3950482033304119
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "ranukes",
+      "symbol": "unknown/NNS",
+      "original": "afternoon",
+      "original_symbol": "noun.time/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 725.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.1586327782646801
+   },
+   "rule": {
+    "reinterpreted": {
+     "ranukes": "unknown/NNS",
+     "assertibles": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "hill",
+   "nonce": "zufug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "zufug",
+      "symbol": "unknown/NN",
+      "original": "hill",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 250.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05455740578439965
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "zufug",
+      "symbol": "unknown/NN",
+      "original": "hill",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 159.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.034618755477651184
+   },
+   "rule": {
+    "reinterpreted": {
+     "zufug": "unknown/NN",
+     "pegeen": "unknown/NN",
+     "zufugs": "unknown/NN",
+     "doc": "noun.person/NN"
+    },
+    "threads_rederived": 3
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "protein",
+   "nonce": "famidat",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "famidat",
+      "symbol": "unknown/NN",
+      "original": "protein",
+      "original_symbol": "noun.substance/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2363.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5175284837861525
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "famidat",
+      "symbol": "unknown/NN",
+      "original": "protein",
+      "original_symbol": "noun.substance/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 370.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.08085013146362839
+   },
+   "rule": {
+    "reinterpreted": {
+     "famidat": "unknown/NN",
+     "antisense": "unknown/NN",
+     "tardigrades": "noun.animal/NNS",
+     "famidats": "unknown/NNS",
+     "neutrophils": "noun.body/NNS",
+     "dsup": "unknown/JJ"
+    },
+    "threads_rederived": 1
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "mush",
+   "nonce": "nodolug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "nodolug",
+      "symbol": "unknown/NN",
+      "original": "mush",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4050.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8871603856266433
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "nodolug",
+      "symbol": "unknown/NN",
+      "original": "mush",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1922.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.4209027169149869
+   },
+   "rule": {
+    "reinterpreted": {
+     "nodolug": "unknown/NN",
+     "frapp\u00e9": "unknown/JJ"
+    },
+    "threads_rederived": 4
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "reasoning",
+   "nonce": "sufato",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "sufato",
+      "symbol": "unknown/NN",
+      "original": "reasoning",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1797.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.39351446099912357
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "sufato",
+      "symbol": "unknown/NN",
+      "original": "reasoning",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 53.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.011393514460999123
+   },
+   "rule": {
+    "reinterpreted": {
+     "toa": "unknown/JJ",
+     "sufato": "unknown/NN",
+     "sufatos": "unknown/NN"
+    },
+    "threads_rederived": 5
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "party",
+   "nonce": "feradop",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "feradop",
+      "symbol": "unknown/NN",
+      "original": "party",
+      "original_symbol": "noun.group/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1578.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.34553023663453114
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "feradop",
+      "symbol": "unknown/NN",
+      "original": "party",
+      "original_symbol": "noun.group/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 316.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.06901840490797546
+   },
+   "rule": {
+    "reinterpreted": {
+     "apartheid": "noun.communication/NN",
+     "anc": "unknown/JJ",
+     "feradop": "unknown/NN"
+    },
+    "threads_rederived": 3
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "source",
+   "nonce": "momav",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "momav",
+      "symbol": "unknown/NN",
+      "original": "source",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 696.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.15227870289219983
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "momav",
+      "symbol": "unknown/NN",
+      "original": "source",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 644.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.1408851884312007
+   },
+   "rule": {
+    "reinterpreted": {
+     "momav": "unknown/NN",
+     "electroreceptors": "unknown/NNS",
+     "1201": "num/CD",
+     "takedown": "noun.event/JJ"
+    },
+    "threads_rederived": 3
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "graph",
+   "nonce": "buraver",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "buravers",
+      "symbol": "unknown/NNS",
+      "original": "graphs",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1847.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.40446976336546886
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "buravers",
+      "symbol": "unknown/NNS",
+      "original": "graphs",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 2.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.00021910604732690623
+   },
+   "rule": {
+    "reinterpreted": {
+     "buravers": "unknown/NNS",
+     "longwave": "unknown/JJ",
+     "buraver": "unknown/NN"
+    },
+    "threads_rederived": 1
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "coefficient",
+   "nonce": "dumisu",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "dumisus",
+      "symbol": "unknown/NNS",
+      "original": "coefficients",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2539.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5560911481156879
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "dumisus",
+      "symbol": "unknown/NNS",
+      "original": "coefficients",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 9.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0017528483786152498
+   },
+   "rule": {
+    "reinterpreted": {
+     "dumisu": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "cloud",
+   "nonce": "todug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "todugs",
+      "symbol": "unknown/NNS",
+      "original": "clouds",
+      "original_symbol": "noun.phenomenon/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3738.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8187992988606485
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "todugs",
+      "symbol": "unknown/NNS",
+      "original": "clouds",
+      "original_symbol": "noun.phenomenon/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1889.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.4136722173531989
+   },
+   "rule": {
+    "reinterpreted": {
+     "todugs": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "post",
+   "target": "grain",
+   "nonce": "sasinab",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "sasinab",
+      "symbol": "unknown/NN",
+      "original": "grain",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1231.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.26950043821209463
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "sasinab",
+      "symbol": "unknown/NN",
+      "original": "grain",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1377.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.30148992112182293
+   },
+   "rule": {
+    "reinterpreted": {
+     "sasinabs": "unknown/NNS",
+     "\u2081\u2080": "num/CD"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "suspicion",
+   "nonce": "budadar",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "budadar",
+      "symbol": "unknown/NN",
+      "original": "suspicion",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1346.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.2946976336546889
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "budadar",
+      "symbol": "unknown/NN",
+      "original": "suspicion",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1999.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.4377738825591586
+   },
+   "rule": {
+    "reinterpreted": {
+     "budadar": "unknown/NN",
+     "gallienus": "unknown/NN"
+    },
+    "threads_rederived": 1
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "drive",
+   "nonce": "vumop",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "vumop",
+      "symbol": "unknown/NN",
+      "original": "drive",
+      "original_symbol": "noun.act/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0006573181419807187
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "vumop",
+      "symbol": "unknown/NN",
+      "original": "drive",
+      "original_symbol": "noun.act/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 15.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.003067484662576687
+   },
+   "rule": {
+    "reinterpreted": {
+     "vumop": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "scarlet",
+   "nonce": "tepol",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "tepol",
+      "symbol": "unknown/NN",
+      "original": "scarlet",
+      "original_symbol": "noun.attribute/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2620.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5738387379491674
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "tepol",
+      "symbol": "unknown/NN",
+      "original": "scarlet",
+      "original_symbol": "noun.attribute/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1385.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.3032427695004382
+   },
+   "rule": {
+    "reinterpreted": {
+     "tepol": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "beach",
+   "nonce": "pimiva",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "pimiva",
+      "symbol": "unknown/NN",
+      "original": "beach",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 272.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05937773882559159
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "pimiva",
+      "symbol": "unknown/NN",
+      "original": "beach",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1106.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.24211218229623138
+   },
+   "rule": {
+    "reinterpreted": {
+     "pimiva": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "habitat",
+   "nonce": "kinoto",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kinoto",
+      "symbol": "unknown/NN",
+      "original": "habitat",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 68.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.014680105170902716
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kinoto",
+      "symbol": "unknown/NN",
+      "original": "habitat",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 303.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.06617002629272568
+   },
+   "rule": {
+    "reinterpreted": {
+     "kinoto": "unknown/NN",
+     "platypuses": "noun.animal/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "quarter",
+   "nonce": "rivara",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "rivara",
+      "symbol": "unknown/NN",
+      "original": "quarter",
+      "original_symbol": "noun.quantity/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 134.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.029141104294478526
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "rivara",
+      "symbol": "unknown/NN",
+      "original": "quarter",
+      "original_symbol": "noun.quantity/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 45.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.009640666082383873
+   },
+   "rule": {
+    "reinterpreted": {
+     "rivara": "unknown/NN",
+     "cr\u00eape": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "peace",
+   "nonce": "vigapob",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "vigapob",
+      "symbol": "unknown/NN",
+      "original": "peace",
+      "original_symbol": "noun.state/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 59.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.012708150744960562
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "vigapob",
+      "symbol": "unknown/JJ",
+      "original": "peace",
+      "original_symbol": "noun.state/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 178.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0387817703768624
+   },
+   "rule": {
+    "reinterpreted": {
+     "vigapob": "unknown/JJ"
+    },
+    "threads_rederived": 6
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "concern",
+   "nonce": "fuberu",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "fuberus",
+      "symbol": "unknown/NNS",
+      "original": "concerns",
+      "original_symbol": "noun.cognition/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 24.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.005039439088518843
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "fuberus",
+      "symbol": "unknown/NNS",
+      "original": "concerns",
+      "original_symbol": "noun.cognition/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 200.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.04360210341805434
+   },
+   "rule": {
+    "reinterpreted": {
+     "fuberu": "unknown/NN",
+     "hawthorne": "noun.person/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "player",
+   "nonce": "kokidab",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kokidabs",
+      "symbol": "unknown/NNS",
+      "original": "players",
+      "original_symbol": "noun.person/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3231.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.7078220858895705
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kokidabs",
+      "symbol": "unknown/NNS",
+      "original": "players",
+      "original_symbol": "noun.person/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3457.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.7572304995617879
+   },
+   "rule": {
+    "reinterpreted": {
+     "kokidab": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "bean",
+   "nonce": "kulabes",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kulabes",
+      "symbol": "unknown/NNS",
+      "original": "bean",
+      "original_symbol": "noun.food/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 3093.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.6775854513584575
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kulabes",
+      "symbol": "unknown/NNS",
+      "original": "bean",
+      "original_symbol": "noun.food/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 797.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.17440841367221735
+   },
+   "rule": {
+    "reinterpreted": {
+     "kulabes": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "integer",
+   "nonce": "mafug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "mafugs",
+      "symbol": "unknown/NNS",
+      "original": "integers",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3581.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.7843996494303243
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "mafugs",
+      "symbol": "unknown/NNS",
+      "original": "integers",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 33.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.007011393514460999
+   },
+   "rule": {
+    "reinterpreted": {
+     "mafug": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "uncle",
+   "nonce": "zizomi",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "zizomi",
+      "symbol": "unknown/NN",
+      "original": "uncle",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 757.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.1656441717791411
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "zizomi",
+      "symbol": "unknown/NN",
+      "original": "uncle",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 108.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.023444347063978965
+   },
+   "rule": {
+    "reinterpreted": {
+     "zizomi": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "glance",
+   "nonce": "rubare",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "rubares",
+      "symbol": "unknown/NNS",
+      "original": "glances",
+      "original_symbol": "noun.act/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1042.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.22808939526730937
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "rubares",
+      "symbol": "unknown/NNS",
+      "original": "glances",
+      "original_symbol": "noun.act/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 420.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.0918054338299737
+   },
+   "rule": {
+    "reinterpreted": {
+     "amory": "unknown/JJ",
+     "rubare": "unknown/NN"
+    },
+    "threads_rederived": 2
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "harm",
+   "nonce": "vegote",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "vegotes",
+      "symbol": "unknown/NNS",
+      "original": "harms",
+      "original_symbol": "noun.state/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4206.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.9214504820333042
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "vegotes",
+      "symbol": "unknown/NNS",
+      "original": "harms",
+      "original_symbol": "noun.state/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2772.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.6071428571428571
+   },
+   "rule": {
+    "reinterpreted": {
+     "vegote": "unknown/VB",
+     "mulch": "noun.artifact/NN"
+    },
+    "threads_rederived": 7
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "recipe",
+   "nonce": "kimemog",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "kimemog",
+      "symbol": "unknown/NN",
+      "original": "recipe",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2441.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5346187554776511
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "kimemog",
+      "symbol": "unknown/NN",
+      "original": "recipe",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1042.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.22808939526730937
+   },
+   "rule": {
+    "reinterpreted": {
+     "kimemog": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "student",
+   "nonce": "divag",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "divag",
+      "symbol": "unknown/NN",
+      "original": "student",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4023.5,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8813540753724802
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "divag",
+      "symbol": "unknown/NN",
+      "original": "student",
+      "original_symbol": "noun.person/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1579.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.34574934268185803
+   },
+   "rule": {
+    "reinterpreted": {
+     "divag": "unknown/NN",
+     "tardigrades": "noun.animal/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "oven",
+   "nonce": "sumal",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "sumal",
+      "symbol": "unknown/NN",
+      "original": "oven",
+      "original_symbol": "noun.artifact/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2843.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.6226993865030674
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "sumal",
+      "symbol": "unknown/JJ",
+      "original": "oven",
+      "original_symbol": "noun.artifact/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 4076.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8928571428571429
+   },
+   "rule": {
+    "reinterpreted": {
+     "sumal": "unknown/JJ",
+     "dehydrator": "unknown/NN"
+    },
+    "threads_rederived": 8
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "specimen",
+   "nonce": "nunut",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "nunut",
+      "symbol": "unknown/NN",
+      "original": "specimen",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 619.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.13540753724802804
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "nunut",
+      "symbol": "unknown/JJ",
+      "original": "specimen",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1473.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.32252410166520595
+   },
+   "rule": {
+    "reinterpreted": {
+     "nunut": "unknown/JJ",
+     "canid": "noun.animal/NN",
+     "tardigrades": "noun.animal/NNS"
+    },
+    "threads_rederived": 6
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "afternoon",
+   "nonce": "ranukes",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "ranukes",
+      "symbol": "unknown/NNS",
+      "original": "afternoon",
+      "original_symbol": "noun.time/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1804.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.3950482033304119
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "ranukes",
+      "symbol": "unknown/NNS",
+      "original": "afternoon",
+      "original_symbol": "noun.time/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1320.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.2890008764241893
+   },
+   "rule": {
+    "reinterpreted": {
+     "ranukes": "unknown/NNS",
+     "assertibles": "unknown/NNS"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "hill",
+   "nonce": "zufug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "zufug",
+      "symbol": "unknown/NN",
+      "original": "hill",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 250.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05455740578439965
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "zufug",
+      "symbol": "unknown/NN",
+      "original": "hill",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 116.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.025197195442594217
+   },
+   "rule": {
+    "reinterpreted": {
+     "zufug": "unknown/NN",
+     "pegeen": "unknown/NN",
+     "doc": "noun.person/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "protein",
+   "nonce": "famidat",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "famidat",
+      "symbol": "unknown/NN",
+      "original": "protein",
+      "original_symbol": "noun.substance/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2363.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5175284837861525
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "famidat",
+      "symbol": "unknown/NN",
+      "original": "protein",
+      "original_symbol": "noun.substance/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 681.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.14899211218229624
+   },
+   "rule": {
+    "reinterpreted": {
+     "famidat": "unknown/NN",
+     "antisense": "unknown/NN",
+     "tardigrades": "noun.animal/NNS",
+     "neutrophils": "noun.body/NNS",
+     "dsup": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "mush",
+   "nonce": "nodolug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "nodolug",
+      "symbol": "unknown/NN",
+      "original": "mush",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 4050.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8871603856266433
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "nodolug",
+      "symbol": "unknown/NN",
+      "original": "mush",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 163.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.03549517966695881
+   },
+   "rule": {
+    "reinterpreted": {
+     "nodolug": "unknown/NN",
+     "frapp\u00e9": "unknown/JJ"
+    },
+    "threads_rederived": 4
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "reasoning",
+   "nonce": "sufato",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "sufato",
+      "symbol": "unknown/NN",
+      "original": "reasoning",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1797.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.39351446099912357
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "sufato",
+      "symbol": "unknown/NN",
+      "original": "reasoning",
+      "original_symbol": "noun.cognition/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 268.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.05850131463628396
+   },
+   "rule": {
+    "reinterpreted": {
+     "toa": "unknown/JJ",
+     "sufato": "unknown/NN"
+    },
+    "threads_rederived": 1
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "party",
+   "nonce": "feradop",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "feradop",
+      "symbol": "unknown/NN",
+      "original": "party",
+      "original_symbol": "noun.group/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1578.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.34553023663453114
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "feradop",
+      "symbol": "unknown/NN",
+      "original": "party",
+      "original_symbol": "noun.group/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2301.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5039439088518843
+   },
+   "rule": {
+    "reinterpreted": {
+     "apartheid": "noun.communication/NN",
+     "anc": "unknown/JJ",
+     "feradop": "unknown/NN"
+    },
+    "threads_rederived": 3
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "source",
+   "nonce": "momav",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "momav",
+      "symbol": "unknown/NN",
+      "original": "source",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 696.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.15227870289219983
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "momav",
+      "symbol": "unknown/NN",
+      "original": "source",
+      "original_symbol": "noun.location/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1074.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.23510078878177038
+   },
+   "rule": {
+    "reinterpreted": {
+     "momav": "unknown/NN",
+     "electroreceptors": "unknown/NNS",
+     "1201": "num/CD",
+     "takedown": "noun.event/JJ"
+    },
+    "threads_rederived": 3
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "graph",
+   "nonce": "buraver",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "buravers",
+      "symbol": "unknown/NNS",
+      "original": "graphs",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 1847.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.40446976336546886
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "buravers",
+      "symbol": "unknown/NNS",
+      "original": "graphs",
+      "original_symbol": "noun.communication/NN"
+     }
+    ],
+    "tag_agreement": 0.0,
+    "attachment_rank": 79.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.017090271691498685
+   },
+   "rule": {
+    "reinterpreted": {
+     "longwave": "unknown/JJ",
+     "buraver": "unknown/NN"
+    },
+    "threads_rederived": 1
+   },
+   "literal_preserved": true,
+   "rederived": true,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "coefficient",
+   "nonce": "dumisu",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "dumisus",
+      "symbol": "unknown/NNS",
+      "original": "coefficients",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2539.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.5560911481156879
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "dumisus",
+      "symbol": "unknown/NNS",
+      "original": "coefficients",
+      "original_symbol": "noun.quantity/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 35.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.007449605609114811
+   },
+   "rule": {
+    "reinterpreted": {
+     "dumisu": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "cloud",
+   "nonce": "todug",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "todugs",
+      "symbol": "unknown/NNS",
+      "original": "clouds",
+      "original_symbol": "noun.phenomenon/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 3738.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.8187992988606485
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "todugs",
+      "symbol": "unknown/NNS",
+      "original": "clouds",
+      "original_symbol": "noun.phenomenon/NNS"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 2046.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.44807186678352323
+   },
+   "rule": {
+    "reinterpreted": {
+     "todug": "unknown/NN"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  },
+  {
+   "cond": "shuffled",
+   "target": "grain",
+   "nonce": "sasinab",
+   "I1": {
+    "occurrences": [
+     {
+      "form": "sasinab",
+      "symbol": "unknown/NN",
+      "original": "grain",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1231.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.26950043821209463
+   },
+   "I2": {
+    "occurrences": [
+     {
+      "form": "sasinab",
+      "symbol": "unknown/NN",
+      "original": "grain",
+      "original_symbol": "noun.object/NN"
+     }
+    ],
+    "tag_agreement": 1.0,
+    "attachment_rank": 1375.0,
+    "attachment_undefined": false,
+    "attachment_percentile": 0.30105170902716916
+   },
+   "rule": {
+    "reinterpreted": {
+     "sasinab": "unknown/NN",
+     "\u2081\u2080": "num/CD"
+    },
+    "threads_rederived": 0
+   },
+   "literal_preserved": true,
+   "rederived": false,
+   "history_recovers_I1": true,
+   "prospective_t1_unchanged": true
+  }
+ ],
+ "post": {
+  "n": 29,
+  "tag_agreement_I1": {
+   "mean": 0.8966,
+   "lo": 0.7586,
+   "hi": 1.0,
+   "n": 29,
+   "clusters": 29
+  },
+  "tag_agreement_I2": {
+   "mean": 0.7931,
+   "lo": 0.6207,
+   "hi": 0.931,
+   "n": 29,
+   "clusters": 29
+  },
+  "tag_agreement_change": {
+   "mean": -0.1034,
+   "lo": -0.2414,
+   "hi": 0.0,
+   "n": 29,
+   "clusters": 29
+  },
+  "attachment_median_rank_I1": 1797.0,
+  "attachment_median_rank_I2": 252.0,
+  "attachment_percentile_improvement": {
+   "mean": 0.2682,
+   "lo": 0.173,
+   "hi": 0.3705,
+   "n": 29,
+   "clusters": 29
+  },
+  "attachment_undefined_I1": 0,
+  "literal_preservation": 1.0,
+  "history_recovery": 1.0,
+  "threads_rederived": 8,
+  "prospective_unchanged": 1.0,
+  "_dt": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "_da": [
+   -0.2633654688869413,
+   -0.002848378615249781,
+   0.5008764241893077,
+   0.007011393514460999,
+   -0.12313759859772129,
+   0.028702892199824713,
+   -0.01095530236634531,
+   -0.04075372480280456,
+   0.4492769500438212,
+   0.676270815074496,
+   0.7294040315512708,
+   0.16301489921121823,
+   0.22787028921998245,
+   0.6913891323400526,
+   0.5311130587204207,
+   0.6569894829097283,
+   0.2795793163891323,
+   0.11568799298860648,
+   0.2364154250657318,
+   0.01993865030674847,
+   0.43667835232252405,
+   0.46625766871165647,
+   0.38212094653812445,
+   0.2765118317265557,
+   0.011393514460999121,
+   0.40425065731814197,
+   0.5543382997370727,
+   0.4051270815074496,
+   -0.031989482909728306
+  ]
+ },
+ "shuffled": {
+  "n": 29,
+  "tag_agreement_I1": {
+   "mean": 0.8966,
+   "lo": 0.7586,
+   "hi": 1.0,
+   "n": 29,
+   "clusters": 29
+  },
+  "tag_agreement_I2": {
+   "mean": 0.7931,
+   "lo": 0.6207,
+   "hi": 0.931,
+   "n": 29,
+   "clusters": 29
+  },
+  "tag_agreement_change": {
+   "mean": -0.1034,
+   "lo": -0.2414,
+   "hi": 0.0,
+   "n": 29,
+   "clusters": 29
+  },
+  "attachment_median_rank_I1": 1797.0,
+  "attachment_median_rank_I2": 797.0,
+  "attachment_percentile_improvement": {
+   "mean": 0.1648,
+   "lo": 0.0621,
+   "hi": 0.2755,
+   "n": 29,
+   "clusters": 29
+  },
+  "attachment_undefined_I1": 0,
+  "literal_preservation": 1.0,
+  "history_recovery": 1.0,
+  "threads_rederived": 8,
+  "prospective_unchanged": 1.0,
+  "_dt": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.0,
+   0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "_da": [
+   -0.14307624890446974,
+   -0.0024101665205959683,
+   0.2705959684487292,
+   -0.1827344434706398,
+   -0.05148992112182297,
+   0.019500438212094653,
+   -0.026073619631901843,
+   -0.03856266432953549,
+   -0.04940841367221738,
+   0.5031770376862401,
+   0.7773882559158632,
+   0.14219982471516213,
+   0.13628396143733568,
+   0.31430762489044706,
+   0.3065293602103418,
+   0.5356047326906221,
+   -0.27015775635407546,
+   -0.18711656441717792,
+   0.1060473269062226,
+   0.029360210341805436,
+   0.3685363716038562,
+   0.8516652059596845,
+   0.33501314636283963,
+   -0.1584136722173532,
+   -0.08282208588957055,
+   0.3873794916739702,
+   0.5486415425065732,
+   0.3707274320771253,
+   -0.03155127081507453
+  ]
+ },
+ "post - shuffled": {
+  "tag_agreement_change": {
+   "mean": 0.0,
+   "lo": -0.1379,
+   "hi": 0.1379,
+   "n": 29,
+   "clusters": 29
+  },
+  "attachment_percentile_improvement": {
+   "mean": 0.1034,
+   "lo": 0.0334,
+   "hi": 0.1755,
+   "n": 29,
+   "clusters": 29
+  }
+ },
+ "novelty": "acquired"
+}

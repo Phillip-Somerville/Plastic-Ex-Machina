@@ -1,0 +1,70 @@
+{
+ "P1": {
+  "success": false,
+  "combined_minus_literal": {
+   "mean": -0.0635,
+   "lo": -0.1154,
+   "hi": -0.024,
+   "n": 126,
+   "clusters": 114
+  },
+  "combined_minus_literal_target_clustered": {
+   "mean": -0.0635,
+   "lo": -0.146,
+   "hi": 0.0,
+   "n": 126,
+   "clusters": 29
+  },
+  "post_minus_shuffled": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 126,
+   "clusters": 114
+  },
+  "post_minus_shuffled_target_clustered": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 126,
+   "clusters": 29
+  }
+ },
+ "P2": {
+  "success": false,
+  "vssm_minus_literal_top100": {
+   "mean": -0.2414,
+   "lo": -0.4828,
+   "hi": -0.0345,
+   "n": 29,
+   "clusters": 29
+  }
+ },
+ "P3": {
+  "success": false,
+  "vssm_combined_minus_bm25_R10": {
+   "mean": -0.01,
+   "lo": -0.0275,
+   "hi": 0.0068,
+   "n": 500,
+   "clusters": 110
+  }
+ },
+ "verdict": "H0 retained",
+ "RI": {
+  "engineering_pass": true,
+  "experimental_success": false
+ },
+ "W1": true,
+ "gates": {
+  "L1_L2": "see gates_L1_L2_W1.json",
+  "M1": true,
+  "M1_scorer_inputs": {
+   "scorer_inputs": 228,
+   "all_masked_texts": true,
+   "none_contains_nonce": true
+  },
+  "W1": true
+ },
+ "runtime_s": 689
+}

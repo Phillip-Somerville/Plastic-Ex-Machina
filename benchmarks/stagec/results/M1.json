@@ -1,0 +1,13 @@
+{
+ "masked_texts_clean": true,
+ "scorer_inputs_clean": null,
+ "probes_absent": true,
+ "counts_exact": true,
+ "nonce_absent_from_education": true,
+ "failures": [],
+ "duplicate_acquisition_paragraphs_conserved_once": [
+  "a0e0bf5b-c13c-507d-938a-70106e7b995c#44",
+  "a0e0bf5b-c13c-507d-938a-70106e7b995c#48"
+ ],
+ "note": "The education estate holds the held-out test passages as literal records (split=test), never counted. They carry the original words, not the nonces. No scorer reads the education literal layer: VSSM reads postings, which equal the training threads exactly (asserted above), and the literal arm reads training threads only."
+}

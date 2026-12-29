@@ -1,0 +1,1088 @@
+{
+ "n_positions": 126,
+ "n_probe_paragraphs": 114,
+ "n_nonces": 29,
+ "A1a": {
+  "pre": {
+   "n": 126,
+   "arms": {
+    "vssm_symbolic": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    },
+    "literal_context": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    },
+    "vssm_combined": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    }
+   },
+   "phase1_control": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "note": "cannot produce an unseen word; 0 by construction"
+   },
+   "paired": {
+    "vssm_combined - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    },
+    "vssm_symbolic - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    },
+    "vssm_combined - vssm_symbolic (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    }
+   }
+  },
+  "post": {
+   "n": 126,
+   "arms": {
+    "vssm_symbolic": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    },
+    "literal_context": {
+     "top1": {
+      "probe": {
+       "mean": 0.0476,
+       "lo": 0.0156,
+       "hi": 0.0902,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0476,
+       "lo": 0.0,
+       "hi": 0.1349,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0635,
+       "lo": 0.024,
+       "hi": 0.1154,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0635,
+       "lo": 0.0,
+       "hi": 0.146,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    },
+    "vssm_combined": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    }
+   },
+   "phase1_control": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "note": "cannot produce an unseen word; 0 by construction"
+   },
+   "paired": {
+    "vssm_combined - literal_context (top10)": {
+     "probe": {
+      "mean": -0.0635,
+      "lo": -0.1154,
+      "hi": -0.024,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": -0.0635,
+      "lo": -0.146,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    },
+    "vssm_symbolic - literal_context (top10)": {
+     "probe": {
+      "mean": -0.0635,
+      "lo": -0.1154,
+      "hi": -0.024,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": -0.0635,
+      "lo": -0.146,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    },
+    "vssm_combined - vssm_symbolic (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    }
+   }
+  },
+  "shuffled": {
+   "n": 126,
+   "arms": {
+    "vssm_symbolic": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    },
+    "literal_context": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    },
+    "vssm_combined": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 114
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 126,
+       "clusters": 29
+      }
+     }
+    }
+   },
+   "phase1_control": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "note": "cannot produce an unseen word; 0 by construction"
+   },
+   "paired": {
+    "vssm_combined - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    },
+    "vssm_symbolic - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    },
+    "vssm_combined - vssm_symbolic (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 114
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 126,
+      "clusters": 29
+     }
+    }
+   }
+  },
+  "post - shuffled": {
+   "vssm_symbolic": {
+    "probe": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 126,
+     "clusters": 114
+    },
+    "target_word": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 126,
+     "clusters": 29
+    }
+   },
+   "literal_context": {
+    "probe": {
+     "mean": 0.0635,
+     "lo": 0.024,
+     "hi": 0.1154,
+     "n": 126,
+     "clusters": 114
+    },
+    "target_word": {
+     "mean": 0.0635,
+     "lo": 0.0,
+     "hi": 0.146,
+     "n": 126,
+     "clusters": 29
+    }
+   },
+   "vssm_combined": {
+    "probe": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 126,
+     "clusters": 114
+    },
+    "target_word": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 126,
+     "clusters": 29
+    }
+   }
+  }
+ },
+ "C3": {
+  "pre": {
+   "n": 44,
+   "arms": {
+    "vssm_symbolic": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    },
+    "literal_context": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    },
+    "vssm_combined": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    }
+   },
+   "phase1_control": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "note": "cannot produce an unseen word; 0 by construction"
+   },
+   "paired": {
+    "vssm_combined - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    },
+    "vssm_symbolic - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    },
+    "vssm_combined - vssm_symbolic (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    }
+   }
+  },
+  "post": {
+   "n": 44,
+   "arms": {
+    "vssm_symbolic": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    },
+    "literal_context": {
+     "top1": {
+      "probe": {
+       "mean": 0.0227,
+       "lo": 0.0,
+       "hi": 0.0698,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0227,
+       "lo": 0.0,
+       "hi": 0.0833,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0455,
+       "lo": 0.0,
+       "hi": 0.1163,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0455,
+       "lo": 0.0,
+       "hi": 0.1087,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    },
+    "vssm_combined": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    }
+   },
+   "phase1_control": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "note": "cannot produce an unseen word; 0 by construction"
+   },
+   "paired": {
+    "vssm_combined - literal_context (top10)": {
+     "probe": {
+      "mean": -0.0455,
+      "lo": -0.1163,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": -0.0455,
+      "lo": -0.1087,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    },
+    "vssm_symbolic - literal_context (top10)": {
+     "probe": {
+      "mean": -0.0455,
+      "lo": -0.1163,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": -0.0455,
+      "lo": -0.1087,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    },
+    "vssm_combined - vssm_symbolic (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    }
+   }
+  },
+  "shuffled": {
+   "n": 44,
+   "arms": {
+    "vssm_symbolic": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    },
+    "literal_context": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    },
+    "vssm_combined": {
+     "top1": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     },
+     "top10": {
+      "probe": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 43
+      },
+      "target_word": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 44,
+       "clusters": 20
+      }
+     }
+    }
+   },
+   "phase1_control": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "note": "cannot produce an unseen word; 0 by construction"
+   },
+   "paired": {
+    "vssm_combined - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    },
+    "vssm_symbolic - literal_context (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    },
+    "vssm_combined - vssm_symbolic (top10)": {
+     "probe": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 43
+     },
+     "target_word": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 44,
+      "clusters": 20
+     }
+    }
+   }
+  },
+  "post - shuffled": {
+   "vssm_symbolic": {
+    "probe": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 44,
+     "clusters": 43
+    },
+    "target_word": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 44,
+     "clusters": 20
+    }
+   },
+   "literal_context": {
+    "probe": {
+     "mean": 0.0455,
+     "lo": 0.0,
+     "hi": 0.1163,
+     "n": 44,
+     "clusters": 43
+    },
+    "target_word": {
+     "mean": 0.0455,
+     "lo": 0.0,
+     "hi": 0.1087,
+     "n": 44,
+     "clusters": 20
+    }
+   },
+   "vssm_combined": {
+    "probe": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 44,
+     "clusters": 43
+    },
+    "target_word": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 44,
+     "clusters": 20
+    }
+   }
+  }
+ },
+ "provenance_vssm_combined_top10_successes": {
+  "n": 0,
+  "mean_personal_share_of_lexeme_support": null,
+  "mean_personal_share_of_symbol_selection": null,
+  "C3_successes": 0
+ },
+ "novelty": "acquired"
+}

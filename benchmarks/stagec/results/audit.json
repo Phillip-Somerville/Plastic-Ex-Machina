@@ -1,0 +1,11 @@
+{
+ "post": {
+  "nonce_occurrences": 306,
+  "tagged_noun_share": 0.8627450980392157
+ },
+ "shuffled": {
+  "nonce_occurrences": 307,
+  "tagged_noun_share": 0.5407166123778502
+ },
+ "tagger_note": "the pretrained tagger assigns these syntactic classes to words it has never seen: pretrained knowledge even for new words"
+}

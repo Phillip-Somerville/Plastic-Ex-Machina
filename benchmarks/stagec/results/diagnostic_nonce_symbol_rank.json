@@ -1,0 +1,14 @@
+{
+ "positions": 126,
+ "nonce_symbols": {
+  "unknown/NN": 76,
+  "unknown/NNS": 49,
+  "unknown/NN.gen": 1
+ },
+ "symbol_attested": 113,
+ "median_symbol_rank": 47.0,
+ "share_symbol_in_top5": 0.015873015873015872,
+ "median_nonce_share_of_its_symbol": 0.002023944867854085,
+ "unknown_NN_members": 1664,
+ "unknown_NN_count": 4191
+}
