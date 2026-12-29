@@ -1,0 +1,20 @@
+{
+ "ask_one_question_with_addresses": true,
+ "wrong_assimilated": true,
+ "correction_current": true,
+ "both_instructions_conserved": true,
+ "history_order": true,
+ "instruction_count_moved": true,
+ "thread_history_recovers_original": true,
+ "thread_rederived_to_correction": true,
+ "literal_unchanged": true,
+ "prospective_record_unchanged": true,
+ "later_occurrences_classified_as_taught": true,
+ "later_occurrences_linked_with_both_definitions": true,
+ "expansion_leaves_literal": true,
+ "inference_never_overrides_instruction": true,
+ "no_new_question_for_taught_word": true,
+ "weights_unchanged": true,
+ "education_estate_unchanged": true,
+ "all_pass": true
+}

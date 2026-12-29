@@ -24,9 +24,10 @@ def reinterpret(m, min_occ=MIN_OCC):
             f = lexrev[l]
             if f == '</p>' or f in C.P or f in C.PH or symrev[z][0] == 'punct': continue
             if f not in m.ttag: occ[f][symrev[z][1]] += 1
-    already = {lexrev[l] for (l,) in P.asc.execute("SELECT lexeme FROM type_tag WHERE source='personal reinterpretation'")}
+    instructed = {lexrev[l] for (l,) in P.asc.execute("SELECT lexeme FROM type_tag WHERE source LIKE 'instruction:%'")}
     new = {}
     for f, c in occ.items():
+        if f in instructed: continue          # an instructed entry is never overridden by inference
         if sum(c.values()) >= min_occ:
             tag = sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0]
             z = m.clf.symbol(f, tag)

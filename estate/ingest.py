@@ -58,9 +58,15 @@ class Machine:
     def derived(self, literal): return DV.derive(literal, 'gutenberg')   # plain-text rule: paragraphs, normalise_v1
     def tokens(self, literal): return [t for t in (self.clf.tokenize(p) for p in self.derived(literal).split('\n\n')) if t]
 
+    def instructed(self):
+        """{form: (sem, syn)} from personal instruction (teach.py); used retrospectively by classification only."""
+        try:
+            return {f: (s, y) for f, s, y in self.per.asc.execute("SELECT l.form, s.sem, s.syn FROM type_tag t JOIN lexeme l ON l.id = t.lexeme JOIN symbol s ON s.id = t.symbol WHERE t.source LIKE 'instruction:%'")}
+        except Exception: return {}
     def classify(self, paras):
-        """Occurrence and type-majority symbols for tokenised paragraphs; returns flat token list and both symbol lists."""
-        flat, so, st, uncertain = [], [], [], collections.Counter()
+        """Occurrence and type-majority symbols for tokenised paragraphs; returns flat token list and both symbol lists.
+        A word with a personal instructed entry takes its taught symbol (type) and its taught semantic class (occurrence)."""
+        flat, so, st, uncertain = [], [], [], collections.Counter(); taught = self.instructed()
         for ts in paras:
             tags = self.clf.tag(ts)
             for w, t in zip(ts, tags):
@@ -70,6 +76,7 @@ class Machine:
                     f = self.clf.fold(w); tt = self.ttag.get(f)
                     if tt is None: uncertain['unseen in education'] += 1; tt = self.clf.suffix_tag(f)
                     zo, zt = self.clf.symbol(f, t), self.clf.symbol(f, tt)
+                    if f in taught: zt = taught[f]; zo = (taught[f][0], zo[1]); uncertain['instructed'] += 1
                     if zo[0] == 'unknown': uncertain['no WordNet class'] += 1
                     if zo != zt: uncertain['occurrence differs from type'] += 1
                     so.append(zo); st.append(zt)
@@ -90,7 +97,7 @@ class Machine:
                 start = i + 1
         return cnt
 
-    def ingest(self, text, title=None, source=None, protected=False, kind='passage', corrects=None, at=None):
+    def ingest(self, text, title=None, source=None, protected=False, kind='passage', corrects=None, at=None, extra=None):
         t0 = time.time(); P = self.per
         literal = text
         sha = hashlib.sha256(literal.encode()).hexdigest()
@@ -103,7 +110,7 @@ class Machine:
         known = lambda k, f: (k, f) in P._units or (k, f) in self.edu._units
         info_new = sum(1 for m in store.WORD.finditer(literal) if not known('word', store.case_code(m.group(0))[1]))
         rec = dict(id=pid, source=sid, item=title, split=None, role='personal', protected=protected, literal=literal, literal_sha256=sha,
-                   kind=kind, corrects=corrects, family='personal', title=title)
+                   kind=kind, corrects=corrects, family='personal', title=title, **(extra or {}))
         info = P.add_passage(rec, src)
         # 4: classify (frozen schema v1)
         paras = self.tokens(literal); flat, so, st, uncertain = self.classify(paras)
