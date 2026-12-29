@@ -124,6 +124,8 @@ composed triples − quintuple +1.85 [+1.64, +2.06]. Passes the 0.5-point criter
 
 ## Contemporary resolution benchmark (`benchmarks/contemporary/resolution.py`)
 
+Run on the frozen corpus v1 derived text (`results_corpus_v1.json`); a first run on the accepted text differed by at most 0.03 points.
+
 True symbol chains, training passages only for counts, parameters on validation, scored on 136,288 words in
 126 held-out test passages; paired passage bootstrap, 2,000 resamples. 3.8% of test words never occur in training.
 
@@ -135,17 +137,17 @@ True symbol chains, training passages only for counts, parameters on validation,
 | Centred triple | 67.2% | 43.7% | 44.8% |
 | Centred quintuple | 67.9% | 43.8% | 45.0% |
 | Composed pairs | 67.5% | 44.3% | 45.4% |
-| Composed triples | 69.9% | 45.7% [44.5, 46.9] | 46.9% [45.7, 48.1] |
-| Alphabet (symbols) | 436 | 816 | 496 |
+| Composed triples | 69.9% | 45.7% [44.6, 47.0] | 46.8% [45.6, 48.1] |
+| Alphabet (symbols) | 436 | 815 | 496 |
 
-- **The relational result transfers:** composed triples beat the enumerated quintuple by +1.90 [+1.71, +2.10]
-  (occurrence) and +1.91 [+1.69, +2.13] (type), as on the KJV; composed pairs beat the enumerated triple by
-  +0.56 [+0.35, +0.76]. On triple configurations unseen in training (16% of words), composition gives 39.1%
+- **The relational result transfers:** composed triples beat the enumerated quintuple by +1.93 [+1.73, +2.13]
+  (occurrence) and +1.88 [+1.69, +2.06] (type), as on the KJV; composed pairs beat the enumerated triple by
+  +0.57 [+0.35, +0.77] (occurrence). On triple configurations unseen in training (16% of words), composition gives 39.1%
   against 36.1% for enumeration.
 - **Absolute resolution is much lower** than on the KJV (37–47% against 58–70%): a larger, more varied vocabulary.
   Content words 10–20%, names 2–10%, function words 64–73%.
 - **Occurrence-specific labels resolve about 1 point worse** than type-majority labels here: per-token tags
-  enlarge the alphabet (816 against 496) and spread counts. Retrospective resolution rewards consistent labels,
+  enlarge the alphabet (815 against 496) and spread counts. Retrospective resolution rewards consistent labels,
   so this does not settle whether occurrence labels carry more structure in the chain itself (the random-alphabet
   lesson of Phase I); both are kept and reported.
 - Names: 9,045 types, of which 1,254 person, 614 location, 15 organisation, 7,162 other. WordNet has no

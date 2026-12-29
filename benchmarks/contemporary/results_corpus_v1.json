@@ -1,0 +1,459 @@
+{
+ "schema": "v1",
+ "changes": [
+  "contractions split into host + clitic (do + n't, it + 's, I + 'm, we + 're, they + 've, you + 'll, he + 'd)",
+  "clitics classed as function words: n't (neg), 'm 're and pronoun 's (be), 've (have), 'll 'd (modal), let's 's (person)",
+  "function-word table extended: indefinite pronouns (fn.indef), discourse interjections, quantifiers, spatial and linking words, wh-ever forms, its",
+  "names subdivided: person, location, organisation (WordNet instance class or title cue), other",
+  "placeholders <URL> <FORMULA> <CODE> and numerals given their own symbols",
+  "sense choice by largest WordNet (SemCor) lemma count where counts exist, else first synset"
+ ],
+ "tag_seconds": 22,
+ "names": 9044,
+ "name_kinds": {
+  "other": 7161,
+  "location": 614,
+  "person": 1254,
+  "organisation": 15
+ },
+ "bootstrap": "paired cluster bootstrap over passages, 2000 resamples, seed 0",
+ "occurrence": {
+  "methods": {
+   "singleton": {
+    "acc": [
+     0.3731216247945527,
+     0.36054564603268024,
+     0.38577302583502704
+    ],
+    "bits": 4.7243563693365855,
+    "D": 0.5,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.6404779772556717,
+     "content": 0.10015295292795605,
+     "name": 0.01880984952120383
+    },
+    "by_domain": {
+     "dialogue": 0.405747738158595,
+     "history": 0.33027744270205067,
+     "mathematics": 0.4031553066520967,
+     "narrative": 0.39912319942739555,
+     "natural": 0.315840061514802,
+     "philosophy": 0.4323243178697236,
+     "practical": 0.30182529335071706,
+     "science": 0.3748842473505505
+    }
+   },
+   "left pair": {
+    "acc": [
+     0.4148054120685607,
+     0.4034361314603872,
+     0.4263524643218759
+    ],
+    "bits": 4.559558244179573,
+    "D": 0.75,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.6850863014489407,
+     "content": 0.13896866025721064,
+     "name": 0.054035567715458276
+    },
+    "by_domain": {
+     "dialogue": 0.4427354976051091,
+     "history": 0.36397265782066746,
+     "mathematics": 0.44488457860947955,
+     "narrative": 0.4365214279323611,
+     "natural": 0.35322952710495964,
+     "philosophy": 0.46599797002806137,
+     "practical": 0.36734028683181225,
+     "science": 0.41398292005350346
+    }
+   },
+   "right pair": {
+    "acc": [
+     0.41104132425451984,
+     0.3996077701437108,
+     0.4225849776218784
+    ],
+    "bits": 4.5340762426026995,
+    "D": 0.75,
+    "minsup": 2,
+    "by_class": {
+     "function": 0.6764417248744444,
+     "content": 0.13940566862279935,
+     "name": 0.07387140902872777
+    },
+    "by_domain": {
+     "dialogue": 0.43587014369345395,
+     "history": 0.3590671491757137,
+     "mathematics": 0.4453626553749488,
+     "narrative": 0.4316900778384182,
+     "natural": 0.34573241061130333,
+     "philosophy": 0.46432622843154814,
+     "practical": 0.3641273980257031,
+     "science": 0.4115649758205577
+    }
+   },
+   "centred triple": {
+    "acc": [
+     0.43700839398919933,
+     0.42543912404905615,
+     0.4493573268729031
+    ],
+    "bits": 4.529517128198552,
+    "D": 0.75,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.7055359926109797,
+     "content": 0.16308215757273067,
+     "name": 0.0759233926128591
+    },
+    "by_domain": {
+     "dialogue": 0.4626929217668973,
+     "history": 0.37498994772818656,
+     "mathematics": 0.4761644584073214,
+     "narrative": 0.4547731949539232,
+     "natural": 0.37120338331410996,
+     "philosophy": 0.48522299838796346,
+     "practical": 0.39672192214565094,
+     "science": 0.44011729601810884
+    }
+   },
+   "centred quintuple": {
+    "acc": [
+     0.4378742075604602,
+     0.42615238791303633,
+     0.4506221227615451
+    ],
+    "bits": 4.492521061118068,
+    "D": 0.9,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.705940079662876,
+     "content": 0.16453364964415032,
+     "name": 0.07489740082079344
+    },
+    "by_domain": {
+     "dialogue": 0.4640766365087813,
+     "history": 0.37595496582227583,
+     "mathematics": 0.4834039065701407,
+     "narrative": 0.45423637827681845,
+     "natural": 0.37062668204536714,
+     "philosophy": 0.4856409337870918,
+     "practical": 0.3961631588750233,
+     "science": 0.43996295915217615
+    }
+   },
+   "composed left x right pairs": {
+    "acc": [
+     0.4427022188307114,
+     0.4315047679835226,
+     0.45450953947408257
+    ],
+    "bits": 4.3567151546998995,
+    "weights": [
+     0.75,
+     0.75
+    ],
+    "by_class": {
+     "function": 0.709778906655891,
+     "content": 0.17001186165563742,
+     "name": 0.08891928864569083
+    },
+    "by_domain": {
+     "dialogue": 0.46625864821713675,
+     "history": 0.38021712907117006,
+     "mathematics": 0.48080863270045077,
+     "narrative": 0.4606334436789836,
+     "natural": 0.3814878892733564,
+     "philosophy": 0.4880888411248433,
+     "practical": 0.40431178990501027,
+     "science": 0.4466508900092602
+    }
+   },
+   "composed left x right triples": {
+    "acc": [
+     0.4571275534162949,
+     0.4456583107669955,
+     0.4694717796972352
+    ],
+    "bits": 4.360438865697211,
+    "weights": [
+     0.75,
+     0.75
+    ],
+    "by_class": {
+     "function": 0.7242827454828841,
+     "content": 0.1844955674865776,
+     "name": 0.10020519835841313
+    },
+    "by_domain": {
+     "dialogue": 0.48030867482703565,
+     "history": 0.39469240048250903,
+     "mathematics": 0.5040295041660975,
+     "narrative": 0.47078822582088214,
+     "natural": 0.3883121876201461,
+     "philosophy": 0.5019404143530957,
+     "practical": 0.4245203948593779,
+     "science": 0.4578660356003704
+    }
+   },
+   "_novel_triple_configurations": {
+    "share": 0.16084321436957033,
+    "enumerated_triple": 0.360613110715752,
+    "composed_pairs": 0.39026504265316364
+   }
+  },
+  "comparisons": {
+   "composed triples - enumerated quintuple": [
+    0.019253345855834703,
+    0.01727735421392127,
+    0.02133328769894333
+   ],
+   "composed pairs - enumerated triple": [
+    0.005693824841512092,
+    0.003476928674780899,
+    0.007692921627043771
+   ]
+  },
+  "test_words": 136288,
+  "test_passages": 126,
+  "unseen_test_words": 0.03756016670579948,
+  "alphabet": 815,
+  "class_share": {
+   "function": 0.5084233388119277,
+   "content": 0.47012209438835406,
+   "name": 0.021454566799718244
+  },
+  "unknown_semantic_share": 0.008344086021505376,
+  "storage_entries": {
+   "S": 56367,
+   "L": 223574,
+   "R": 231355,
+   "C3": 485861,
+   "L3": 505516,
+   "R3": 508053,
+   "C5": 894296
+  }
+ },
+ "type": {
+  "methods": {
+   "singleton": {
+    "acc": [
+     0.3832105541206856,
+     0.37045765347639914,
+     0.3960067988871884
+    ],
+    "bits": 4.490347271146688,
+    "D": 0.5,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.6518501414304682,
+     "content": 0.10931452116369085,
+     "name": 0.01880984952120383
+    },
+    "by_domain": {
+     "dialogue": 0.41303885045236827,
+     "history": 0.3357458785685565,
+     "mathematics": 0.41005327141100945,
+     "narrative": 0.4086516954460052,
+     "natural": 0.3224721261053441,
+     "philosophy": 0.446175891097976,
+     "practical": 0.31262804991618554,
+     "science": 0.3915011832493055
+    }
+   },
+   "left pair": {
+    "acc": [
+     0.4243440361587227,
+     0.4126274636452904,
+     0.4363337487936308
+    ],
+    "bits": 4.323149747891922,
+    "D": 0.75,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.6922588466201004,
+     "content": 0.15131414658509176,
+     "name": 0.05813953488372093
+    },
+    "by_domain": {
+     "dialogue": 0.45534858967535924,
+     "history": 0.3656614394853237,
+     "mathematics": 0.45308018030323727,
+     "narrative": 0.4453789031045898,
+     "natural": 0.35832372164552095,
+     "philosophy": 0.47662547017732404,
+     "practical": 0.38289253119761596,
+     "science": 0.42216277394793705
+    }
+   },
+   "right pair": {
+    "acc": [
+     0.4206459849729984,
+     0.4087852011583324,
+     0.43267663123078637
+    ],
+    "bits": 4.293018710238641,
+    "D": 0.9,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.6840472204583502,
+     "content": 0.1519384442502185,
+     "name": 0.06668946648426813
+    },
+    "by_domain": {
+     "dialogue": 0.4508249068653539,
+     "history": 0.3628468033775633,
+     "mathematics": 0.4532167736647999,
+     "narrative": 0.4414869821955802,
+     "natural": 0.35149942329873124,
+     "philosophy": 0.47567018926503074,
+     "practical": 0.37618737195008384,
+     "science": 0.41866447165346227
+    }
+   },
+   "centred triple": {
+    "acc": [
+     0.44808053533693354,
+     0.43596993738044204,
+     0.46083323574709933
+    ],
+    "bits": 4.295249358080367,
+    "D": 0.75,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.7145990879177971,
+     "content": 0.17655137969783993,
+     "name": 0.08207934336525308
+    },
+    "by_domain": {
+     "dialogue": 0.4766365087812666,
+     "history": 0.3771612384398874,
+     "mathematics": 0.48627236716295585,
+     "narrative": 0.46747785631206945,
+     "natural": 0.37860438292964244,
+     "philosophy": 0.49573108842318947,
+     "practical": 0.415719873346992,
+     "science": 0.4466508900092602
+    }
+   },
+   "centred quintuple": {
+    "acc": [
+     0.4495333411598967,
+     0.4372391210346744,
+     0.4624996437975237
+    ],
+    "bits": 4.25623767430848,
+    "D": 0.9,
+    "minsup": 1,
+    "by_class": {
+     "function": 0.7152773768977659,
+     "content": 0.1790329629167187,
+     "name": 0.07934336525307797
+    },
+    "by_domain": {
+     "dialogue": 0.47828632251197445,
+     "history": 0.37852834740651387,
+     "mathematics": 0.4927605518371807,
+     "narrative": 0.4677909993737139,
+     "natural": 0.37783544790465207,
+     "philosophy": 0.49656695922144606,
+     "practical": 0.41674427267647607,
+     "science": 0.4476798024488116
+    }
+   },
+   "composed left x right pairs": {
+    "acc": [
+     0.45367897393754403,
+     0.44209050757302143,
+     0.46574318359924544
+    ],
+    "bits": 4.119760221791191,
+    "weights": [
+     0.75,
+     0.75
+    ],
+    "by_class": {
+     "function": 0.7167782716619523,
+     "content": 0.1857285553752029,
+     "name": 0.09028727770177838
+    },
+    "by_domain": {
+     "dialogue": 0.48233102714209686,
+     "history": 0.38367511057498993,
+     "mathematics": 0.4894140144788963,
+     "narrative": 0.46998300080522504,
+     "natural": 0.38629373317954635,
+     "philosophy": 0.5006866081557108,
+     "practical": 0.4241478860122928,
+     "science": 0.4532873752443667
+    }
+   },
+   "composed left x right triples": {
+    "acc": [
+     0.46828774360178443,
+     0.45641496865489245,
+     0.48097910372924874
+    ],
+    "bits": 4.122807637253452,
+    "weights": [
+     0.75,
+     0.75
+    ],
+    "by_class": {
+     "function": 0.7299832592507072,
+     "content": 0.20203833187663878,
+     "name": 0.10088919288645691
+    },
+    "by_domain": {
+     "dialogue": 0.49329430548163916,
+     "history": 0.3976678729392843,
+     "mathematics": 0.5137276328370441,
+     "narrative": 0.48018251767021564,
+     "natural": 0.3958093041138024,
+     "philosophy": 0.5134634903576333,
+     "practical": 0.44351834606071894,
+     "science": 0.4686181705936825
+    }
+   },
+   "_novel_triple_configurations": {
+    "share": 0.17324342568678094,
+    "enumerated_triple": 0.372072339163949,
+    "composed_pairs": 0.4057854389903011
+   }
+  },
+  "comparisons": {
+   "composed triples - enumerated quintuple": [
+    0.018754402441887766,
+    0.016861773067819455,
+    0.020590528568855695
+   ],
+   "composed pairs - enumerated triple": [
+    0.005598438600610472,
+    0.0032749070209886315,
+    0.007746449909577362
+   ]
+  },
+  "test_words": 136288,
+  "test_passages": 126,
+  "unseen_test_words": 0.03756016670579948,
+  "alphabet": 496,
+  "class_share": {
+   "function": 0.5084233388119277,
+   "content": 0.47012209438835406,
+   "name": 0.021454566799718244
+  },
+  "unknown_semantic_share": 0.008344086021505376,
+  "storage_entries": {
+   "S": 43407,
+   "L": 209831,
+   "R": 215940,
+   "C3": 484035,
+   "L3": 501266,
+   "R3": 505599,
+   "C5": 896853
+  }
+ },
+ "seconds": 1945
+}
