@@ -1,0 +1,8 @@
+527b05c44efeffd15305b5d9969ae4876dbac584d57eb5d21fa2de4071ea4a7b  ../../docs/GEOMETRY_PREREGISTRATION.md
+49a8bbbcf65b0c50ec786a7d1af31b6e1aff4fcfeb492622fd575a23e696567c  gcommon.py
+72e5193e4b9339c4459699d3ea6481faa30de941041419ace5f17e1bb7e099f6  stages.py
+3ef93a3094ddf2dd943cdfcda79305833974f1a3fe202006398990901bcddbbb  g5.py
+43c61f3af05ddad96eb011187133912505e9742d0236c9c1e1bf30a48fb37733  train_matched.py
+3a96eae6f1a4c6a57a57eeda8760e145dcf5599a0dc5e167d3cdea229375b743  run_stage.sh
+7a096701e4f4e27deff517eef91992f21680f1e181623c34e4dd4cfcbf7392d8  ../../scripts/conservation_check.py
+cec2b920b2ad52328e27aa893e3ab11a875ae7a289cc5963308117594be8cfa8  ../../estate/explore.py
