@@ -1,0 +1,287 @@
+{
+ "gutenberg": [
+  {
+   "id": 84,
+   "title": "Frankenstein; or, The modern Prometheus",
+   "title_matches": true,
+   "raw_sha256": "c81dab38cf527498f1d6ad6328f12254d759e49a1e64217e68fb1c0ebbfec908"
+  },
+  {
+   "id": 345,
+   "title": "Dracula",
+   "title_matches": true,
+   "raw_sha256": "9516dd7e092027e700b179c8f6d35499da43f4bb495c33184b655610aa2d17fe"
+  },
+  {
+   "id": 174,
+   "title": "The Picture of Dorian Gray",
+   "title_matches": true,
+   "raw_sha256": "600bbc501d8ba3f78d8c0c16d5f86687e18d7c45d514b54585686a8229fd204d"
+  },
+  {
+   "id": 1260,
+   "title": "Jane Eyre: An Autobiography",
+   "title_matches": true,
+   "raw_sha256": "2988664342a69c6d5352501e1630b54d5bea8f47b50181cc84cedffaa279512d"
+  },
+  {
+   "id": 768,
+   "title": "Wuthering Heights",
+   "title_matches": true,
+   "raw_sha256": "9965064b84494983b47fc8af75bf2c6f07454a1197a56f8abdaf301ca9c3af56"
+  },
+  {
+   "id": 35,
+   "title": "The Time Machine",
+   "title_matches": true,
+   "raw_sha256": "e15455dd6bf7522eefe6990444c034f87edf149a47b8e58aca97f20e48c3cf07"
+  },
+  {
+   "id": 1228,
+   "title": "On the Origin of Species By Means of Natural Selection",
+   "title_matches": true,
+   "raw_sha256": "f10ed81dec402b212054edee999f65ca760b07346bf411dab1b51676987cc471"
+  },
+  {
+   "id": 3300,
+   "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+   "title_matches": true,
+   "raw_sha256": "30e5b0f102ae3d961d7f17d8f85e14bf68bba2ef6cb8e4babc5cb950580051e6"
+  },
+  {
+   "id": 1232,
+   "title": "The Prince",
+   "title_matches": true,
+   "raw_sha256": "948dcf754b809ad1164d0f3bb2113e3bb340a1cf5ad6ddb7e8b55610aa318368"
+  },
+  {
+   "id": 147,
+   "title": "Common Sense",
+   "title_matches": true,
+   "raw_sha256": "62f8655f6a65bb61fb00dd6819846ef6e449b8ac4414ba1a284a18c630a44d93"
+  },
+  {
+   "id": 2397,
+   "title": "The Story of My Life",
+   "title_matches": true,
+   "raw_sha256": "ab708f03c425ede547ade9f25188701b279df453ba8a83db621fce2d1d916068"
+  },
+  {
+   "id": 10136,
+   "title": "The Book of Household Management",
+   "title_matches": true,
+   "raw_sha256": "539fcd9f68a99e0777548608cdac565f6fabff00f3e33b1e10283dee9454eb0c"
+  }
+ ],
+ "wikipedia": [
+  {
+   "title": "Mitochondrion",
+   "revid": 1393426169,
+   "timestamp": "2026-12-26T20:17:31Z"
+  },
+  {
+   "title": "Earthquake",
+   "revid": 1391300961,
+   "timestamp": "2026-12-13T13:41:06Z"
+  },
+  {
+   "title": "Glacier",
+   "revid": 1393620398,
+   "timestamp": "2026-12-28T01:33:18Z"
+  },
+  {
+   "title": "Tide",
+   "revid": 1393020757,
+   "timestamp": "2026-12-23T19:22:25Z"
+  },
+  {
+   "title": "Enzyme",
+   "revid": 1393434453,
+   "timestamp": "2026-12-26T21:14:23Z"
+  },
+  {
+   "title": "Atom",
+   "revid": 1393242859,
+   "timestamp": "2026-12-25T08:04:32Z"
+  },
+  {
+   "title": "Logic",
+   "revid": 1390312111,
+   "timestamp": "2026-12-08T19:21:06Z"
+  },
+  {
+   "title": "Skepticism",
+   "revid": 1391380985,
+   "timestamp": "2026-12-14T00:09:32Z"
+  },
+  {
+   "title": "Ottoman Empire",
+   "revid": 1392794486,
+   "timestamp": "2026-12-22T05:01:52Z"
+  },
+  {
+   "title": "Renaissance",
+   "revid": 1393565463,
+   "timestamp": "2026-12-27T18:21:24Z"
+  },
+  {
+   "title": "Silk Road",
+   "revid": 1392650112,
+   "timestamp": "2026-12-21T07:03:34Z"
+  },
+  {
+   "title": "Black Death",
+   "revid": 1392112016,
+   "timestamp": "2026-12-17T20:02:32Z"
+  },
+  {
+   "title": "Inca Empire",
+   "revid": 1393078340,
+   "timestamp": "2026-12-24T03:43:31Z"
+  },
+  {
+   "title": "Charles Darwin",
+   "revid": 1393544535,
+   "timestamp": "2026-12-27T15:12:49Z"
+  },
+  {
+   "title": "Isaac Newton",
+   "revid": 1393743333,
+   "timestamp": "2026-12-28T21:05:57Z"
+  },
+  {
+   "title": "Florence Nightingale",
+   "revid": 1393757677,
+   "timestamp": "2026-12-28T23:03:15Z"
+  },
+  {
+   "title": "James Cook",
+   "revid": 1391451995,
+   "timestamp": "2026-12-14T09:38:51Z"
+  },
+  {
+   "title": "Koala",
+   "revid": 1387619908,
+   "timestamp": "2026-11-24T21:27:58Z"
+  },
+  {
+   "title": "Emu",
+   "revid": 1390294912,
+   "timestamp": "2026-12-08T17:28:12Z"
+  },
+  {
+   "title": "Wombat",
+   "revid": 1393129224,
+   "timestamp": "2026-12-24T12:19:40Z"
+  },
+  {
+   "title": "Elephant",
+   "revid": 1390351498,
+   "timestamp": "2026-12-09T00:32:26Z"
+  },
+  {
+   "title": "Calculus",
+   "revid": 1390622067,
+   "timestamp": "2026-12-10T06:26:26Z"
+  },
+  {
+   "title": "Logarithm",
+   "revid": 1392558361,
+   "timestamp": "2026-12-20T19:17:47Z"
+  },
+  {
+   "title": "Euclidean geometry",
+   "revid": 1393520250,
+   "timestamp": "2026-12-27T10:13:16Z"
+  },
+  {
+   "title": "Printing press",
+   "revid": 1389929880,
+   "timestamp": "2026-12-06T15:22:28Z"
+  },
+  {
+   "title": "Steam engine",
+   "revid": 1390693587,
+   "timestamp": "2026-12-10T14:26:03Z"
+  },
+  {
+   "title": "Democracy",
+   "revid": 1391266286,
+   "timestamp": "2026-12-13T08:37:26Z"
+  },
+  {
+   "title": "Agriculture",
+   "revid": 1391458829,
+   "timestamp": "2026-12-14T10:41:29Z"
+  },
+  {
+   "title": "Bread",
+   "revid": 1393536363,
+   "timestamp": "2026-12-27T13:43:04Z"
+  },
+  {
+   "title": "Tea",
+   "revid": 1391025960,
+   "timestamp": "2026-12-11T23:31:02Z"
+  }
+ ],
+ "education_overlap_12gram": {
+  "passages_with_any": 0,
+  "shingles": 0,
+  "detail": {}
+ },
+ "phase1": {
+  "passages": 63,
+  "words": 77966,
+  "sources": [
+   "pg10136",
+   "pg1228",
+   "pg147",
+   "pg2397",
+   "pg3300",
+   "pg35",
+   "wp:Agriculture",
+   "wp:Bread",
+   "wp:Calculus",
+   "wp:Democracy",
+   "wp:Earthquake",
+   "wp:Elephant",
+   "wp:Enzyme",
+   "wp:Koala",
+   "wp:Mitochondrion",
+   "wp:Printing press",
+   "wp:Silk Road",
+   "wp:Skepticism",
+   "wp:Steam engine",
+   "wp:Tide",
+   "wp:Wombat"
+  ]
+ },
+ "phase2_sealed": {
+  "passages": 64,
+  "words": 77712,
+  "sources": [
+   "pg1232",
+   "pg1260",
+   "pg174",
+   "pg345",
+   "pg768",
+   "pg84",
+   "wp:Atom",
+   "wp:Black Death",
+   "wp:Charles Darwin",
+   "wp:Emu",
+   "wp:Euclidean geometry",
+   "wp:Florence Nightingale",
+   "wp:Glacier",
+   "wp:Inca Empire",
+   "wp:Isaac Newton",
+   "wp:James Cook",
+   "wp:Logarithm",
+   "wp:Logic",
+   "wp:Ottoman Empire",
+   "wp:Renaissance",
+   "wp:Tea"
+  ]
+ }
+}
