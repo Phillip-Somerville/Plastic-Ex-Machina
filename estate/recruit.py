@@ -119,7 +119,7 @@ class Recruiter:
         return np.where(den > 0, num / np.maximum(den, 1e-12), 0.0)
     def position_index(self):
         """Education training positions x coordinates (binary), and each position's paragraph, for retrieval."""
-        if 'pos' in self._mats: return self._mats['pos']
+        if getattr(self, '_pos', None) is not None: return self._pos     # education only; unaffected by refresh
         rows, cols, para = [], [], []; k = 0
         for pi, (ws, zs) in enumerate(self.edu_paras):
             for t, z in enumerate(zs):
@@ -128,7 +128,7 @@ class Recruiter:
                 for c in lit + sym: rows.append(k); cols.append(self.coord_ix[c])
                 para.append(pi); k += 1
         P = sp.csr_matrix((np.ones(len(rows), np.float32), (rows, cols)), shape=(k, len(self.coord_ix)))
-        self._mats['pos'] = (P, np.array(para)); return self._mats['pos']
+        self._pos = (P, np.array(para)); return self._pos
     def retrieve(self, form, families=(LIT, SYM)):
         """Paragraph scores: the best position's summed PPMI of FORM's profile over that position's coordinates."""
         i = self.word_ix.get(form); P, para = self.position_index()
