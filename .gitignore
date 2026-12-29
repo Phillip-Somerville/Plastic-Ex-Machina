@@ -1,0 +1,11 @@
+# Estates, corpora and regenerated substrates never enter the repository
+estate/
+estates/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.npz
+*.pkl
+data/
+work/
+__pycache__/
