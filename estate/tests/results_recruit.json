@@ -1,0 +1,24 @@
+{
+ "build_seconds": 16.7,
+ "profile_counts_match_occurrences": true,
+ "profile_keeps_literal_coordinates": true,
+ "recomputation_identical": true,
+ "kinds_sum_to_total": true,
+ "superseded_instruction_contributes_nothing": true,
+ "instruction_kept_apart": true,
+ "nonce_scored_by_recruitment": true,
+ "retrieval_scores_paragraphs": true,
+ "storage": {
+  "words": 43408,
+  "coordinates": 225419,
+  "profile_entries": 3666117,
+  "in_memory_bytes": 44167040,
+  "personal_coordinate_occurrences": 350,
+  "persisted_index_bytes_if_stored": 43993404,
+  "note": "recomputed from threads; nothing persisted"
+ },
+ "literals_unchanged": true,
+ "weights_unchanged": true,
+ "education_estate_unchanged": true,
+ "all_pass": true
+}

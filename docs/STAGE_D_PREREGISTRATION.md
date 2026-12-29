@@ -181,3 +181,19 @@ Only the second would warrant a separately registered representational structure
 | fresh\_d.jsonl | `33ca789c701fe91f…` |
 | D\_items.jsonl | `2e1edcbbd289f0ff…` |
 | build\_sets.py | `8aa8e1b302af5e62…` |
+
+## Clarification before any result (no change to the mechanism or thresholds)
+
+Under the registered coordinates (offsets ±2), a definition passage "nonce: a large wading bird …" contributes only its headword's own inline environment: the paragraph edges, ":" and "a". Its content words do not become coordinates of the defined literal.
+
+Instruction is therefore expected to add little to recruitment. Definition content still reaches retrieval through R0's definition expansion, as in Track T. The F0 and F8 measures are reported under this property. Nothing is added to the mechanism in anticipation of the result.
+
+Engineering tests for `estate/recruit.py` (`estate/tests/recruit_tests.py`) pass 12 of 12. Among them:
+
+- profile counts equal occurrences;
+- recomputation is identical;
+- the two evidential kinds sum to the total;
+- a superseded instruction contributes nothing;
+- literals, weights and the education estate are unchanged.
+
+Profiles hold 3.67 million entries, 44 MB in memory, and are recomputed from threads in 19 s. Nothing is persisted.
