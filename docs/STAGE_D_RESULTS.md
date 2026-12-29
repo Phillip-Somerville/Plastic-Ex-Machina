@@ -74,4 +74,4 @@
 
 - Profiles: 3.71 million entries, 44.7 MB in memory, recomputed from threads. Nothing is persisted.
 - Personal coordinate occurrences at L8: 135,690.
-- Recruitment scoring: under a second per position, all arms included.
+- Composition scoring: about 22 ms per masked position, all arms included.
