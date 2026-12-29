@@ -1,0 +1,156 @@
+{
+ "gutenberg": [
+  {
+   "id": 98,
+   "title": "A Tale of Two Cities",
+   "title_matches": true,
+   "raw_sha256": "1171fbcf7f54ec7cde5bc83b64361b4e9ed8bfd060ccac183711f03331025296"
+  },
+  {
+   "id": 158,
+   "title": "Emma",
+   "title_matches": true,
+   "raw_sha256": "89fb4db29efb116fb8f203d8d5a65c1c62094c0731e6c27b66f64775c1d158cc"
+  },
+  {
+   "id": 1184,
+   "title": "The Count of Monte Cristo",
+   "title_matches": true,
+   "raw_sha256": "0e6b8e75bb986632bdc9804e624d1eb2abb9659481f1ff6b7a17bd5bfcecd955"
+  },
+  {
+   "id": 2591,
+   "title": "Grimms' Fairy Tales",
+   "title_matches": true,
+   "raw_sha256": "15b8415f2caa3707c8d77b6f7d9c97977ab0500117e4134f2237cedefaf4686e"
+  },
+  {
+   "id": 815,
+   "title": "Democracy in America — Volume 1",
+   "title_matches": true,
+   "raw_sha256": "ba74f97c49bc9fbda18f95608d841c505283c0ae9a39914a111fc55f5e501f69"
+  },
+  {
+   "id": 1404,
+   "title": "The Federalist Papers",
+   "title_matches": true,
+   "raw_sha256": "733406387f5d2c9ff1d67b986031d7c9a66fbb5213d9db4dff0959331c3968b3"
+  }
+ ],
+ "wikipedia": [
+  {
+   "title": "Rainbow",
+   "revid": 1391217193,
+   "timestamp": "2026-12-13T02:16:56Z"
+  },
+  {
+   "title": "Lightning",
+   "revid": 1391270428,
+   "timestamp": "2026-12-13T09:10:28Z"
+  },
+  {
+   "title": "Magnet",
+   "revid": 1389725707,
+   "timestamp": "2026-12-05T08:06:30Z"
+  },
+  {
+   "title": "Comet",
+   "revid": 1392671429,
+   "timestamp": "2026-12-21T11:47:38Z"
+  },
+  {
+   "title": "Bacteria",
+   "revid": 1385548356,
+   "timestamp": "2026-11-13T21:58:53Z"
+  },
+  {
+   "title": "Fungus",
+   "revid": 1393711055,
+   "timestamp": "2026-12-28T17:05:32Z"
+  },
+  {
+   "title": "Dinosaur",
+   "revid": 1393648121,
+   "timestamp": "2026-12-28T06:02:21Z"
+  },
+  {
+   "title": "Penguin",
+   "revid": 1388707675,
+   "timestamp": "2026-11-29T16:57:38Z"
+  },
+  {
+   "title": "Shark",
+   "revid": 1392634849,
+   "timestamp": "2026-12-21T04:11:27Z"
+  },
+  {
+   "title": "Wheat",
+   "revid": 1393366134,
+   "timestamp": "2026-12-26T09:23:56Z"
+  },
+  {
+   "title": "Rice",
+   "revid": 1389563191,
+   "timestamp": "2026-12-04T12:45:40Z"
+  },
+  {
+   "title": "Chocolate",
+   "revid": 1393761720,
+   "timestamp": "2026-12-28T23:48:27Z"
+  },
+  {
+   "title": "Pyramid",
+   "revid": 1393350884,
+   "timestamp": "2026-12-26T06:34:16Z"
+  },
+  {
+   "title": "Castle",
+   "revid": 1391977228,
+   "timestamp": "2026-12-17T02:39:28Z"
+  },
+  {
+   "title": "Violin",
+   "revid": 1393081602,
+   "timestamp": "2026-12-24T04:19:48Z"
+  },
+  {
+   "title": "Bicycle",
+   "revid": 1391606886,
+   "timestamp": "2026-12-15T05:51:21Z"
+  },
+  {
+   "title": "Telescope",
+   "revid": 1387365661,
+   "timestamp": "2026-11-23T17:02:19Z"
+  },
+  {
+   "title": "Library",
+   "revid": 1392423702,
+   "timestamp": "2026-12-19T20:13:42Z"
+  },
+  {
+   "title": "Olympic Games",
+   "revid": 1389079198,
+   "timestamp": "2026-12-01T18:06:58Z"
+  },
+  {
+   "title": "Hospital",
+   "revid": 1388080319,
+   "timestamp": "2026-11-26T14:15:04Z"
+  }
+ ],
+ "overlap_12gram": 0,
+ "paragraphs": 1291,
+ "words": 89136,
+ "eligible": 3949,
+ "eligible_in_text": 612,
+ "chosen": 26,
+ "kept": 24,
+ "skipped_for_overlap": 330,
+ "banned_forms": 261371,
+ "files": {
+  "fresh_teach.jsonl": "c4f3d8960d863476e81cea4c7ac39d4195571aa4fc9b3649780d3abc9388733b",
+  "T_items.jsonl": "db5c5b943cf02a03af7ccb3ae228ff6c04c46e7e0a579baa2a4a5b925bbae728"
+ },
+ "builder_sha256": "c1cffbba19b41ebf2427117c1a3c112803bf73f6f4655fec14cb3e49531e4627"
+}
