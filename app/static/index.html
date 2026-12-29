@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plastic Ex Machina</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%231C2629%22/%3E%3Crect x=%223%22 y=%2210%22 width=%2210%22 height=%221.5%22 fill=%22%232B3F8C%22/%3E%3Crect x=%223%22 y=%2213%22 width=%226%22 height=%221.5%22 fill=%22%239A6B16%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDF0EC; --sheet:#F7F8F5; --ink:#1C2629; --soft:#4F5B5E; --rule:#BCC6C1;
+  --faithful:#2B3F8C; --retro:#9A6B16; --prosp:#2E7462; --abst:#858B88; --taught:#5B3E8F; --warn:#9B2D20;
+  --serif:'Spectral',Georgia,'Times New Roman',serif; --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{font-size:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--faithful);outline-offset:2px}
+header.top{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:baseline;padding:1rem 1.5rem .5rem;border-bottom:1px solid var(--rule)}
+header.top h1{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin:0;letter-spacing:.01em}
+header.top .estate{color:var(--soft);font-size:.875rem}
+header.top .estate b{color:var(--ink);font-weight:600}
+nav.panes{display:flex;gap:0;overflow-x:auto;border-bottom:1px solid var(--rule);padding:0 1rem;background:var(--paper);position:sticky;top:0;z-index:5}
+nav.panes button{background:none;border:0;border-bottom:3px solid transparent;padding:.7rem .9rem .55rem;cursor:pointer;color:var(--soft);white-space:nowrap}
+nav.panes button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+nav.panes .count[hidden]{display:none}
+nav.panes .count{display:inline-block;min-width:1.3rem;margin-left:.35rem;padding:0 .35rem;border-radius:.65rem;background:var(--taught);color:#fff;font-size:.75rem;text-align:center}
+main{max-width:58rem;margin:0 auto;padding:1.25rem 1.5rem 4rem}
+section.pane[hidden]{display:none}
+h2{font-family:var(--serif);font-weight:500;font-size:1.35rem;margin:0 0 .25rem}
+p.lead{margin:.1rem 0 1rem;color:var(--soft);max-width:44rem}
+h3{font-size:1rem;font-weight:600;margin:1.5rem 0 .4rem}
+label{display:block;font-size:.875rem;color:var(--soft);margin:.6rem 0 .2rem}
+input[type=text],input[type=password],select,textarea{width:100%;background:var(--sheet);border:1px solid var(--rule);border-radius:3px;padding:.55rem .65rem}
+textarea{min-height:7rem;font-family:var(--serif);font-size:1.05rem;line-height:1.55;resize:vertical}
+.row{display:flex;gap:.75rem;flex-wrap:wrap}.row>*{flex:1 1 12rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}
+button.go{background:var(--ink);color:var(--sheet);border:0;border-radius:3px;padding:.55rem 1rem;cursor:pointer;font-weight:500}
+button.plain{background:none;border:1px solid var(--rule);border-radius:3px;padding:.45rem .8rem;cursor:pointer}
+.modes{display:flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:3px;overflow:hidden;width:fit-content;margin:.25rem 0 .75rem}
+.modes button{background:var(--sheet);border:0;border-right:1px solid var(--rule);padding:.45rem .9rem;cursor:pointer}
+.modes button:last-child{border-right:0}
+.modes button[aria-pressed=true]{background:var(--ink);color:var(--sheet)}
+/* the kind of every output is its left margin rule */
+.out{border-left:3px solid var(--abst);padding:.15rem 0 .15rem 1rem;margin:1rem 0}
+.out.faithful{border-color:var(--faithful)}.out.retrospective{border-color:var(--retro)}.out.prospective{border-color:var(--prosp)}.out.abstained{border-color:var(--abst)}
+.kind{font-size:.8rem;font-weight:600}
+.kind.faithful{color:var(--faithful)}.kind.retrospective{color:var(--retro)}.kind.prospective{color:var(--prosp)}.kind.abstained{color:var(--abst)}
+.literal{font-family:var(--serif);font-size:1.08rem;line-height:1.6;white-space:pre-wrap;margin:.3rem 0}
+.meta{font-size:.82rem;color:var(--soft)}
+.hash{font-family:var(--mono);font-size:.78rem;color:var(--soft);word-break:break-all}
+details{margin:.35rem 0}summary{cursor:pointer;color:var(--soft);font-size:.875rem}
+table{border-collapse:collapse;width:100%;font-size:.875rem;margin:.4rem 0}
+th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--soft)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+/* interlinear thread: the literal word over its two symbols and its prospective surprise */
+.thread{display:flex;flex-wrap:wrap;gap:.9rem .55rem;margin:.6rem 0 .3rem;padding:.75rem;background:var(--sheet);border:1px solid var(--rule);border-radius:3px}
+.tok{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.tok .w{font-family:var(--serif);font-size:1.12rem;line-height:1.2}
+.tok .t{font-size:.7rem;color:var(--faithful);line-height:1.25}
+.tok .o{font-size:.7rem;color:var(--retro);line-height:1.25}
+.tok .s{height:3px;background:var(--prosp);margin-top:.2rem;border-radius:1px}
+.tok.unmatched .w{color:var(--abst)}
+.tok.taught .w{color:var(--taught);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;cursor:pointer}
+.tok.new .w{box-shadow:inset 0 -.35em 0 #E3DCEF}
+.tok.changed .t{background:#F2E7CF}
+.legend{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;font-size:.78rem;color:var(--soft)}
+.legend i{display:inline-block;width:.8rem;height:.25rem;margin-right:.35rem;vertical-align:middle}
+.defn{border-left:2px solid var(--taught);padding:.25rem .75rem;margin:.4rem 0;background:#F1EEF6}
+.defn.superseded{opacity:.7;border-left-style:dashed;background:transparent}
+.q{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:1px solid var(--rule);padding:.5rem 0}
+.q .form{font-family:var(--serif);font-size:1.15rem;color:var(--taught)}
+.external{border:1px dashed var(--warn);padding:1rem;border-radius:3px;margin-top:1rem}
+.external .flag{color:var(--warn);font-weight:600;font-size:.875rem}
+.bad{color:var(--warn)}.good{color:var(--prosp)}
+.toast{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--sheet);padding:.55rem 1rem;border-radius:3px;font-size:.9rem;opacity:0;transition:opacity .2s}
+.toast.on{opacity:1}
+@media (max-width:640px){main{padding:1rem}header.top{padding:.8rem 1rem .4rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Plastic Ex Machina</h1>
+  <span class="estate" id="estate">Opening the estates…</span>
+</header>
+<nav class="panes" role="tablist" aria-label="Panes">
+  <button role="tab" data-pane="feed" aria-selected="true">Feed</button>
+  <button role="tab" data-pane="converse" aria-selected="false">Converse</button>
+  <button role="tab" data-pane="teach" aria-selected="false">Teach<span class="count" id="qcount" hidden></span></button>
+  <button role="tab" data-pane="associate" aria-selected="false">Associate</button>
+  <button role="tab" data-pane="reinterpret" aria-selected="false">Reinterpret</button>
+  <button role="tab" data-pane="library" aria-selected="false">Library</button>
+  <button role="tab" data-pane="external" aria-selected="false">External</button>
+</nav>
+<main>
+
+<section class="pane" id="feed">
+  <h2>Feed</h2>
+  <p class="lead">Give the machine a passage. It conserves the literal exactly, certifies each new unit, classifies every word, counts what it saw and asks about words it has never met.</p>
+  <label for="feed-title">Title (optional)</label><input type="text" id="feed-title">
+  <label for="feed-text">Passage</label><textarea id="feed-text" placeholder="Paste or type a passage."></textarea>
+  <div class="actions"><button class="go" id="feed-go">Ingest passage</button></div>
+  <div id="feed-out"></div>
+</section>
+
+<section class="pane" id="converse" hidden>
+  <h2>Converse</h2>
+  <p class="lead">Native modes only. Recall returns conserved passages, Ask reports what the machine holds about a word, Repair fills a gap marked ___ from symbolic context.</p>
+  <div class="modes" role="group" aria-label="Mode">
+    <button data-mode="recall" aria-pressed="true">Recall</button><button data-mode="ask" aria-pressed="false">Ask</button><button data-mode="repair" aria-pressed="false">Repair</button>
+  </div>
+  <label for="conv-text" id="conv-label">What should it recall?</label><input type="text" id="conv-text">
+  <div class="actions"><button class="go" id="conv-go">Send</button></div>
+  <div id="conv-out"></div>
+</section>
+
+<section class="pane" id="teach" hidden>
+  <h2>Teach</h2>
+  <p class="lead">Teach a word by definition, by class, or both. The definition is conserved as its own literal and linked to every place the word occurs; earlier passages are re-read with the new meaning and nothing they say is changed.</p>
+  <h3>The machine is asking</h3>
+  <div id="questions"><p class="meta">No open questions.</p></div>
+  <h3 id="teach-heading">Teach a word</h3>
+  <div class="modes" role="group" aria-label="Teach or correct">
+    <button data-tmode="teach" aria-pressed="true">Teach</button><button data-tmode="correct" aria-pressed="false">Correct an instruction</button>
+  </div>
+  <div class="row">
+    <div><label for="t-word">Word</label><input type="text" id="t-word" autocomplete="off"></div>
+    <div><label for="t-symbol">Class (semantic/syntactic, optional)</label><input type="text" id="t-symbol" list="symbols" placeholder="e.g. noun.animal/NN"><datalist id="symbols"></datalist></div>
+  </div>
+  <label for="t-def">Definition (optional)</label><textarea id="t-def" placeholder="a large wading bird with long legs"></textarea>
+  <div class="row">
+    <div><label for="t-source">Source</label><input type="text" id="t-source" value="operator"></div>
+    <div><label for="t-auth">Authorised by</label><input type="text" id="t-auth" value="operator"></div>
+  </div>
+  <label><input type="checkbox" id="t-genus"> Without a class, take the class of the definition's head noun</label>
+  <div class="actions"><button class="go" id="teach-go">Teach word</button></div>
+  <div id="teach-out"></div>
+</section>
+
+<section class="pane" id="associate" hidden>
+  <h2>Associate</h2>
+  <p class="lead">A word's neighbours by symbolic context and by literal context, with the contexts behind them, and whatever the machine was taught about it.</p>
+  <label for="a-word">Word</label><input type="text" id="a-word">
+  <div class="actions"><button class="go" id="assoc-go">Show neighbours</button></div>
+  <div id="assoc-out"></div>
+</section>
+
+<section class="pane" id="reinterpret" hidden>
+  <h2>Reinterpret</h2>
+  <p class="lead">How the machine has read a passage over time. Each reading is a version of its symbol thread; the literal beneath stays byte for byte the same.</p>
+  <div class="actions"><button class="plain" id="ri-run">Apply the inference rule now</button></div>
+  <label for="ri-pick">Personal passage</label><select id="ri-pick"></select>
+  <div id="ri-out"></div>
+</section>
+
+<section class="pane" id="library" hidden>
+  <h2>Library and estate</h2>
+  <p class="lead">Every conserved passage with its provenance, the units and certificates beneath it, and the estate's size, integrity and backups.</p>
+  <div class="row">
+    <div><label for="lib-estate">Estate</label><select id="lib-estate"><option value="personal">Personal</option><option value="education">Education (frozen)</option></select></div>
+    <div><label for="lib-q">Filter by title or source</label><input type="text" id="lib-q"></div>
+  </div>
+  <div id="lib-list"></div><div id="lib-view"></div>
+  <h3>Unit and certificate</h3>
+  <div class="row"><div><label for="u-form">Word form</label><input type="text" id="u-form"></div></div>
+  <div class="actions"><button class="plain" id="u-go">Show certificate</button></div><div id="u-out"></div>
+  <h3>Estate</h3>
+  <div class="actions"><button class="plain" id="cap-go">Show capacity</button><button class="plain" id="ver-go">Verify personal estate</button></div>
+  <label for="exp-pass">Passphrase for an encrypted backup</label><input type="password" id="exp-pass" autocomplete="new-password">
+  <div class="actions"><button class="plain" id="exp-go">Export personal estate</button></div>
+  <div id="est-out"></div>
+</section>
+
+<section class="pane" id="external" hidden>
+  <h2>External comparison</h2>
+  <p class="lead">Set another system's answer beside the machine's. It is recorded under the other system's name and is never ingested, counted or used in any measure.</p>
+  <label><input type="checkbox" id="ext-on"> Turn on external comparison for this session</label>
+  <div class="external" id="ext-box" hidden>
+    <p class="flag">Not the machine. Nothing here becomes part of the estate's knowledge.</p>
+    <label for="ext-model">System name</label><input type="text" id="ext-model" placeholder="e.g. chas">
+    <label for="ext-prompt">Prompt</label><input type="text" id="ext-prompt">
+    <label for="ext-resp">Its response</label><textarea id="ext-resp"></textarea>
+    <div class="actions"><button class="go" id="ext-go">Record comparison</button></div>
+    <div id="ext-out"></div>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KIND = {faithful:'Faithful: a conserved literal or record', retrospective:'Retrospective: uses known context', prospective:'Prospective: type symbols only, recorded at the time', abstained:'Abstained'};
+async function api(path, body){ const r = await fetch(path, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {}); return r.json(); }
+function toast(t){ const e=$('#toast'); e.textContent=t; e.classList.add('on'); setTimeout(()=>e.classList.remove('on'),2200); }
+function kindHead(k, extra=''){ return `<div class="kind ${k}">${esc(KIND[k]||k)}${extra}</div>`; }
+function block(k, html){ return `<div class="out ${k}">${kindHead(k)}${html}</div>`; }
+function prov(p){ return `<div class="meta">${esc(p.title||p.source||'operator')}${p.author? ', '+esc(p.author):''}, ${esc(p.estate)} estate${p.licence? ', '+esc(p.licence):''}${p.provenance&&p.provenance.kind&&p.provenance.kind!=='passage'? ', '+esc(p.provenance.kind):''}</div><div class="hash">sha256 ${esc(p.literal_sha256)}</div>`; }
+
+// panes
+$$('nav.panes button').forEach(b => b.onclick = () => { $$('nav.panes button').forEach(x => x.setAttribute('aria-selected', x===b)); $$('section.pane').forEach(s => s.hidden = s.id !== b.dataset.pane); if(b.dataset.pane==='teach') loadQuestions(); if(b.dataset.pane==='reinterpret') loadPersonal(); if(b.dataset.pane==='library') loadLibrary(); });
+async function status(){ const s = await api('/api/status'); $('#estate').innerHTML = `Education <b>${esc(s.education.generation)}</b>, ${s.education.passages} passages, frozen. Personal <b>${s.personal.passages}</b> passages, ${(s.personal.bytes/1e6).toFixed(2)} of ${(s.personal.budget/1e6).toFixed(0)} MB. Model ${esc(s.model)}, weights unchanged since freezing.`; const q=$('#qcount'); q.hidden=!s.questions_open; q.textContent=s.questions_open; }
+
+// interlinear thread
+function thread(v, opts={}){
+  const sur = opts.surprise || []; const max = Math.max(1, ...sur.map(x=>x.bits||0));
+  let k = 0;
+  const toks = v.thread.map((t,i) => {
+    const sy = t.symbols[0]; const taught = (t.definitions||[]).length; const isnew = (opts.newForms||new Set()).has(t.literal.toLowerCase());
+    let bar = ''; if(sy && sur[k] && sur[k].bits!=null) { bar = `<span class="s" style="width:${Math.max(4, 38*sur[k].bits/max)}px" title="${sur[k].bits} bits, prospective"></span>`; } if(sy) k += t.symbols.filter(x=>!/^punct\//.test(x.type_symbol)).length;
+    return `<span class="tok ${sy?'':'unmatched'} ${taught?'taught':''} ${isnew?'new':''}" ${taught?`data-occ="${i}"`:''}><span class="w">${esc(t.literal)}</span>${sy?`<span class="t">${esc(sy.type_symbol)}</span><span class="o">${esc(sy.occurrence_symbol)}</span>`:'<span class="t">&nbsp;</span>'}${bar}</span>`;
+  }).join('');
+  return `<div class="legend"><span><i style="background:var(--faithful)"></i>type symbol, from the word alone</span><span><i style="background:var(--retro)"></i>occurrence symbol, retrospective</span><span><i style="background:var(--prosp)"></i>prospective surprise at ingestion</span><span><i style="background:var(--taught)"></i>taught word, tap for its definitions</span></div><div class="thread">${toks}</div>`;
+}
+function defs(list){ return list.map(d => `<div class="defn ${d.status}"><div class="literal">${esc(d.text||'(class only, no definition)')}</div><div class="meta">${d.status==='current'?'Current':'Superseded'} ${esc(d.kind)}${d.symbol? ', class '+esc(d.symbol):''}, from ${esc(d.source)}, authorised by ${esc(d.authorised_by)}, ${esc(d.at)}</div></div>`).join(''); }
+function bindTaught(container, v){ container.querySelectorAll('.tok.taught').forEach(e => e.onclick = () => { const t = v.thread[+e.dataset.occ]; const box = container.querySelector('.expansion'); box.innerHTML = `<h3>${esc(t.literal)} as taught</h3>${defs(t.definitions)}<p class="meta">The passage itself is unchanged; this is the linked definition beside it.</p>`; }); }
+
+// Feed
+$('#feed-go').onclick = async () => {
+  const text = $('#feed-text').value; const r = await api('/api/feed', {text, title:$('#feed-title').value});
+  if(r.kind==='abstained'){ $('#feed-out').innerHTML = block('abstained', `<p>${esc(r.reason)}</p>`); return; }
+  if(!r.passage){ $('#feed-out').innerHTML = block('faithful', `<p>${esc(r.note)}</p>`); return; }
+  const rp = r.report; const newForms = new Set(r.units.filter(u=>u.kind==='word').map(u=>u.form.toLowerCase()));
+  const units = r.units.filter(u=>u.kind==='word');
+  $('#feed-out').innerHTML =
+    block('faithful', `<p>Conserved ${rp.words} words, checksum ${r.passage.checksum_verified?'<span class="good">verified</span>':'<span class="bad">failed</span>'}, aligned ${Math.round(rp.aligned_share*100)}%. ${rp.literal_units_new} new units certified.</p>${prov(r.passage.provenance)}
+      ${thread(r.passage, {surprise:r.prospective.per_token, newForms})}<div class="expansion"></div>
+      <details><summary>New units and their certificates (${units.length})</summary><table><tr><th>Form</th><th>Certificate</th><th class="num">Bytes</th><th>Round trip</th></tr>${units.map(u=>`<tr><td>${esc(u.form)}</td><td class="hash">${esc(u.certificate)}</td><td class="num">${u.bytes}</td><td>${u.round_trip?'<span class="good">exact</span>':'<span class="bad">failed</span>'}</td></tr>`).join('')}</table></details>
+      <details><summary>Counts, configurations and queue</summary><p class="meta">Novel left configurations ${Math.round(rp.novel_configurations.share*100)}% of ${rp.novel_configurations.positions} positions. Uncertain: ${esc(JSON.stringify(rp.uncertain))}. Queued: ${rp.queued.length? esc(rp.queued.map(q=>q[0]+' ('+q[1]+')').join('; ')) : 'no'}. Weights changed: no.</p></details>`) +
+    block('prospective', `<p>Mean surprise ${r.prospective.mean_bits} bits per symbol, from ${esc(r.prospective.model)}. ${esc(r.prospective.note)}</p>`) +
+    (r.questions.length ? block('abstained', `<p>The machine does not know ${r.questions.map(q=>`<b>${esc(q.form)}</b>`).join(', ')} and has asked about ${r.questions.length===1?'it':'them'} in Teach.</p>`) : '');
+  bindTaught($('#feed-out'), r.passage); status();
+};
+
+// Converse
+let MODE='recall'; const PROMPTS={recall:'What should it recall?', ask:'Which word?', repair:'Text with the missing word as ___'};
+$$('[data-mode]').forEach(b => b.onclick = () => { MODE=b.dataset.mode; $$('[data-mode]').forEach(x=>x.setAttribute('aria-pressed', x===b)); $('#conv-label').textContent = PROMPTS[MODE]; });
+function feedbackRow(turn){ return `<div class="actions"><button class="plain" data-fb="${turn}" data-v="1">Accurate</button><button class="plain" data-fb="${turn}" data-v="0">Inaccurate</button><button class="plain" data-des="${turn}">Conserve this turn</button></div>`; }
+function bindFeedback(c){ c.querySelectorAll('[data-fb]').forEach(b=>b.onclick=async()=>{ await api('/api/feedback',{turn:b.dataset.fb, accurate:+b.dataset.v}); toast('Feedback recorded'); }); c.querySelectorAll('[data-des]').forEach(b=>b.onclick=async()=>{ await api('/api/feedback',{turn:b.dataset.des, designate:'conserve'}); toast('Turn designated for conservation'); }); }
+function renderTurn(r){
+  if(r.kind==='abstained') return block('abstained', `<p>${esc(r.reason)}</p>`) + feedbackRow(r.turn);
+  if(r.results) return r.results.map(x => block('faithful', `<div class="literal">${esc(x.excerpt)}</div>${prov(x.provenance)}<details><summary>Why this passage</summary><p class="meta">Matched ${esc(Object.entries(x.matched).map(([w,n])=>w+' ×'+n).join(', '))}; score ${x.score}; ${esc(r.method)}; checksum ${x.checksum_verified?'verified':'failed'}.</p></details>`)).join('') + feedbackRow(r.turn);
+  if(r.lookup){ const L=r.lookup, e=r.entry; const syms = ['education','personal'].map(k=>`<tr><td>${k}</td><td class="num">${L[k].counted_occurrences}</td><td>${esc(Object.entries(L[k].symbols).slice(0,6).map(([s,n])=>s+' '+n).join(', '))}</td><td class="hash">${L[k].unit? esc(L[k].unit.certificate.slice(0,24))+'…':'none'}</td></tr>`).join('');
+    return block('faithful', `<p><b class="literal">${esc(L.lexeme)}</b> ${L.type_symbol? 'has the education type symbol '+esc(L.type_symbol.join('/')) : 'has no education type symbol'}${e.current? '; taught as '+esc(e.current[0]+'/'+e.current[1])+' ('+esc(e.current[2])+')':''}.</p><table><tr><th>Estate</th><th class="num">Counted</th><th>Symbols</th><th>Certificate</th></tr>${syms}</table>${e.definitions.length? '<h3>Taught</h3>'+defs(e.definitions):''}${r.passages.length? `<details><summary>Passages holding it (${r.passages.length})</summary><table>${r.passages.map(p=>`<tr><td>${esc(p.estate)}</td><td>${esc(p.source)}</td><td class="num">${p.occurrences}</td></tr>`).join('')}</table></details>`:''}`) + feedbackRow(r.turn); }
+  if(r.candidates) return block('retrospective', `<p>Likely symbols: ${esc(r.symbols.map(s=>s.symbol+' '+Math.round(s.p*100)+'%').join(', '))}.</p><table><tr><th>Word</th><th class="num">p</th></tr>${r.candidates.map(c=>`<tr><td class="literal">${esc(c.word)}</td><td class="num">${c.p}</td></tr>`).join('')}</table><p class="meta">Composed from neighbouring symbol pairs and triples over education and personal counts. Retrospective: it uses the words on both sides.</p>`) + feedbackRow(r.turn);
+  return block(r.kind, `<pre>${esc(JSON.stringify(r,null,1))}</pre>`);
+}
+$('#conv-go').onclick = async () => { const r = await api('/api/converse', {mode:MODE, text:$('#conv-text').value}); $('#conv-out').innerHTML = renderTurn(r) + $('#conv-out').innerHTML; bindFeedback($('#conv-out')); };
+$('#conv-text').onkeydown = e => { if(e.key==='Enter') $('#conv-go').click(); };
+
+// Teach
+let TMODE='teach';
+$$('[data-tmode]').forEach(b => b.onclick = () => { TMODE=b.dataset.tmode; $$('[data-tmode]').forEach(x=>x.setAttribute('aria-pressed', x===b)); $('#teach-go').textContent = TMODE==='teach'?'Teach word':'Correct instruction'; $('#teach-heading').textContent = TMODE==='teach'?'Teach a word':'Correct an instruction'; });
+async function loadQuestions(){ const r = await api('/api/questions'); $('#questions').innerHTML = r.questions.length ? r.questions.map(q=>`<div class="q"><div><span class="form">${esc(q.form)}</span> <span class="meta">${esc(q.text)} Seen ${q.addresses.length} ${q.addresses.length===1?'time':'times'}, first asked ${esc(q.asked)}.</span></div><button class="plain" data-answer="${esc(q.form)}">Answer</button></div>`).join('') : '<p class="meta">No open questions. The machine asks when it meets a word it does not know.</p>'; $$('[data-answer]').forEach(b=>b.onclick=()=>{ $('#t-word').value=b.dataset.answer; $('#t-def').focus(); }); }
+$('#teach-go').onclick = async () => {
+  const r = await api('/api/converse', {mode:TMODE, word:$('#t-word').value, definition:$('#t-def').value, symbol:$('#t-symbol').value, source:$('#t-source').value, authorised_by:$('#t-auth').value, apply_genus:$('#t-genus').checked});
+  if(r.kind==='abstained'){ $('#teach-out').innerHTML = block('abstained', `<p>${esc(r.reason)}</p>`); return; }
+  const rp = r.report, e = r.entry; const a = rp.assimilated;
+  $('#teach-out').innerHTML = block('faithful', `<p>${TMODE==='teach'?'Taught':'Corrected'} <b class="literal">${esc(rp.form)}</b>. ${rp.definition? 'Definition conserved as its own literal. ':''}Linked to ${rp.linked} new ${rp.linked===1?'occurrence':'occurrences'}. ${a.applied? `Class ${esc(a.applied)} (${esc(a.basis)}) applied; ${a.threads_rederived} ${a.threads_rederived===1?'thread':'threads'} re-read, earlier readings kept.`:'No class applied, so earlier readings are unchanged.'}${rp.genus? ' Head noun of the definition: '+esc(rp.genus.genus)+', implying '+esc(rp.genus.symbol)+'.':''}</p>
+    <h3>Dictionary entry</h3><table><tr><th>Class</th><th>Basis</th><th>Weight</th><th>Recorded</th><th>Superseded</th></tr>${e.components.map(c=>`<tr><td>${esc(c.sem? c.sem+'/'+c.syn : 'none')}</td><td>${esc(c.basis)}</td><td class="num">${c.weight}</td><td>${esc(c.at)}</td><td>${esc(c.superseded_at||'')}</td></tr>`).join('')}</table>
+    <p class="meta">Instructional count: ${esc(JSON.stringify(e.instruction_counts))}, kept apart from counts of experience.</p>${defs(e.definitions)}`);
+  loadQuestions(); status();
+};
+api('/api/symbols').then(r => { $('#symbols').innerHTML = r.symbols.map(s=>`<option value="${esc(s.symbol)}">`).join(''); });
+
+// Associate
+$('#assoc-go').onclick = async () => {
+  const r = await api('/api/associate?word='+encodeURIComponent($('#a-word').value)); const n = r.neighbours;
+  const col = (name, label) => { const x = n[name]; if(x.kind==='abstained') return block('abstained', `<p>${esc(label)}: ${esc(x.reason)}</p>`); return block('retrospective', `<h3>${esc(label)}</h3><p class="meta">${esc(x.method)}</p><table><tr><th>Neighbour</th><th class="num">Cosine</th></tr>${x.neighbours.map(v=>`<tr><td class="literal">${esc(v.word)}</td><td class="num">${v.cosine}</td></tr>`).join('')}</table><details><summary>Strongest contexts</summary><p class="meta">${esc(x.strongest_contexts.map(c=>c.context+' '+c.ppmi).join('; '))}</p></details>`); };
+  const acq = r.acquired.instructed ? block('faithful', `<p>Taught (${esc(r.acquired.basis.join(', '))}).</p>${defs(r.entry.definitions)}`) : (r.acquired.inferred ? block('retrospective', '<p>Its class was inferred from context, not taught.</p>') : '');
+  $('#assoc-out').innerHTML = acq + col('vssm', 'By symbolic context') + col('literal', 'By literal context');
+};
+
+// Reinterpret
+async function loadPersonal(){ const r = await api('/api/passages?estate=personal'); $('#ri-pick').innerHTML = '<option value="">Choose a passage</option>' + r.passages.filter(p=>p.kind!=='definition').map(p=>`<option value="${esc(p.passage)}">${esc(p.title||p.passage.slice(0,8))} (${p.words} words)</option>`).join(''); }
+$('#ri-pick').onchange = async () => { const pid = $('#ri-pick').value; if(!pid) return; const h = await api('/api/history/'+pid);
+  if(h.kind==='abstained'){ $('#ri-out').innerHTML = block('abstained', `<p>${esc(h.reason)}</p>`); return; }
+  const ch = new Set(h.changed_positions); const vs = [...h.versions.map(v=>({label:'Earlier reading, replaced '+v.at+' by '+v.reason, symbols:v.symbols})), {label:'Current reading', symbols:h.current}];
+  $('#ri-out').innerHTML = block('faithful', `<div class="literal">${esc(h.literal)}</div><p class="meta">Literal ${h.literal_proof.rebuilt_from_units_matches?'<span class="good">rebuilt from its units and matches its checksum</span>':'<span class="bad">does not match</span>'}. ${esc(h.literal_proof.note)}</p><div class="hash">sha256 ${esc(h.literal_proof.sha256)}</div>`) +
+    vs.map(v => block('retrospective', `<p class="meta">${esc(v.label)}</p><div class="thread">${h.tokens.map((t,i)=> t==='</p>'?'':`<span class="tok ${ch.has(i)?'changed':''}"><span class="w">${esc(t)}</span><span class="t">${esc(v.symbols[i])}</span></span>`).join('')}</div>`)).join('') +
+    (h.versions.length ? '' : '<p class="meta">This passage has only ever had one reading.</p>'); };
+$('#ri-run').onclick = async () => { const r = await api('/api/reinterpret', {}); toast(Object.keys(r.result.reinterpreted||{}).length ? 'Re-read '+r.result.threads_rederived+' threads' : 'Nothing to reinterpret'); loadPersonal(); };
+
+// Library
+async function loadLibrary(){ const r = await api(`/api/passages?estate=${$('#lib-estate').value}&q=${encodeURIComponent($('#lib-q').value)}`); $('#lib-list').innerHTML = `<p class="meta">${r.total} passages${r.total>200?', showing the latest 200':''}.</p><table><tr><th>Title</th><th>Kind</th><th class="num">Words</th></tr>${r.passages.map(p=>`<tr><td><a href="#" data-pid="${esc(p.passage)}">${esc(p.title||p.passage.slice(0,8))}</a></td><td>${esc(p.kind)}</td><td class="num">${p.words}</td></tr>`).join('')}</table>`; $$('[data-pid]').forEach(a=>a.onclick=async ev=>{ ev.preventDefault(); const v = await api('/api/passage/'+a.dataset.pid); $('#lib-view').innerHTML = block('faithful', `${prov(v.provenance)}<p class="meta">Checksum ${v.checksum_verified?'verified':'failed'}; aligned ${Math.round(v.aligned_share*100)}%.</p>${thread(v)}<div class="expansion"></div><div class="literal">${esc(v.literal)}</div>`); bindTaught($('#lib-view'), v); $('#lib-view').scrollIntoView({block:'start'}); }); }
+$('#lib-estate').onchange = loadLibrary; $('#lib-q').oninput = () => { clearTimeout(window._lq); window._lq = setTimeout(loadLibrary, 250); };
+$('#u-go').onclick = async () => { const r = await api('/api/unit?form='+encodeURIComponent($('#u-form').value)); $('#u-out').innerHTML = r.kind==='abstained' ? block('abstained', `<p>${esc(r.reason)}</p>`) : block('faithful', r.units.map(u=>`<p><b class="literal">${esc(u.form)}</b> in the ${esc(u.estate)} estate, unit ${u.unit}: ${u.bytes}-byte iterator certificate, round trip ${u.round_trip?'<span class="good">exact</span>':'<span class="bad">failed</span>'}.</p><div class="hash">${esc(u.certificate)}</div>`).join('')); };
+$('#cap-go').onclick = async () => { const r = await api('/api/capacity'); $('#est-out').innerHTML = block('faithful', `<table><tr><th>Estate</th><th class="num">Bytes</th><th class="num">Budget</th><th class="num">Passages</th><th class="num">Units</th><th class="num">Bytes per word</th></tr>${['education','personal'].map(k=>`<tr><td>${k}</td><td class="num">${r[k].bytes.toLocaleString()}</td><td class="num">${(r[k].budget||0).toLocaleString()}</td><td class="num">${r[k].passages}</td><td class="num">${r[k].units}</td><td class="num">${r[k].bytes_per_word??''}</td></tr>`).join('')}</table>`); };
+$('#ver-go').onclick = async () => { const r = await api('/api/verify'); $('#est-out').innerHTML = block('faithful', `<p>Fingerprint</p><div class="hash">${esc(JSON.stringify(r.fingerprint))}</div><details><summary>Verification</summary><pre class="hash">${esc(JSON.stringify(r.personal,null,1))}</pre></details>`); };
+$('#exp-go').onclick = async () => { const r = await api('/api/export', {passphrase:$('#exp-pass').value}); $('#exp-pass').value=''; $('#est-out').innerHTML = block('faithful', `<p>Exported to ${esc(r.path)}${r.path.endsWith('.pex')?', encrypted':''}.</p><div class="hash">${esc(JSON.stringify(r.fingerprint))}</div>`); };
+
+// External comparison
+$('#ext-on').onchange = () => { $('#ext-box').hidden = !$('#ext-on').checked; };
+$('#ext-go').onclick = async () => { const r = await api('/api/external', {model:$('#ext-model').value, prompt:$('#ext-prompt').value, response:$('#ext-resp').value}); $('#ext-out').innerHTML = `<p class="meta">Recorded as ${esc(r.speaker)}. Ingested: no. Counted: no.</p>`; };
+
+status();
+</script>
+</body>
+</html>
