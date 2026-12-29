@@ -1,0 +1,637 @@
+{
+ "results": {
+  "A1": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.1778,
+    "lo": 0.1657,
+    "hi": 0.1909,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.2055,
+    "lo": 0.192,
+    "hi": 0.2204,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.4448,
+    "lo": 0.4284,
+    "hi": 0.4628,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.4347,
+    "lo": 0.4177,
+    "hi": 0.4524,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 3.911678867036898,
+   "ece": 0.145683775190264,
+   "noun_verb_semantic": {
+    "mean": 0.1376,
+    "lo": 0.1235,
+    "hi": 0.1522,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.17,
+     "semantic": 0.2075,
+     "noun_verb_semantic": 0.14523121387283236
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.1655,
+     "semantic": 0.1945,
+     "noun_verb_semantic": 0.12582345191040845
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.198,
+     "semantic": 0.2145,
+     "noun_verb_semantic": 0.14285714285714285
+    }
+   }
+  },
+  "A2": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.1623,
+    "lo": 0.1515,
+    "hi": 0.1737,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.1862,
+    "lo": 0.1749,
+    "hi": 0.1976,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.3887,
+    "lo": 0.3717,
+    "hi": 0.4072,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.3905,
+    "lo": 0.3731,
+    "hi": 0.4092,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 4.3099779331432115,
+   "ece": 0.1405735841780326,
+   "noun_verb_semantic": {
+    "mean": 0.1033,
+    "lo": 0.0933,
+    "hi": 0.1132,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.132,
+     "semantic": 0.163,
+     "noun_verb_semantic": 0.08742774566473989
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.145,
+     "semantic": 0.167,
+     "noun_verb_semantic": 0.08761528326745718
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.21,
+     "semantic": 0.2285,
+     "noun_verb_semantic": 0.13636363636363635
+    }
+   }
+  },
+  "A3": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.1925,
+    "lo": 0.18,
+    "hi": 0.2058,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.2185,
+    "lo": 0.2049,
+    "hi": 0.233,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.4342,
+    "lo": 0.4167,
+    "hi": 0.4531,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.4533,
+    "lo": 0.4351,
+    "hi": 0.4722,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 3.817147309336455,
+   "ece": 0.11131884567455892,
+   "noun_verb_semantic": {
+    "mean": 0.1378,
+    "lo": 0.1249,
+    "hi": 0.151,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.167,
+     "semantic": 0.204,
+     "noun_verb_semantic": 0.12933526011560695
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.1815,
+     "semantic": 0.2045,
+     "noun_verb_semantic": 0.12187088274044795
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.229,
+     "semantic": 0.247,
+     "noun_verb_semantic": 0.16378066378066378
+    }
+   }
+  },
+  "B1": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.1605,
+    "lo": 0.1489,
+    "hi": 0.1735,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.1827,
+    "lo": 0.1693,
+    "hi": 0.1969,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.3725,
+    "lo": 0.3567,
+    "hi": 0.3899,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.3783,
+    "lo": 0.3617,
+    "hi": 0.397,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 4.888965461462158,
+   "ece": 0.24846134705838216,
+   "noun_verb_semantic": {
+    "mean": 0.1052,
+    "lo": 0.0922,
+    "hi": 0.1193,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.131,
+     "semantic": 0.1545,
+     "noun_verb_semantic": 0.0838150289017341
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.141,
+     "semantic": 0.1635,
+     "noun_verb_semantic": 0.09090909090909091
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.2095,
+     "semantic": 0.23,
+     "noun_verb_semantic": 0.14213564213564214
+    }
+   }
+  },
+  "B2": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.2228,
+    "lo": 0.2086,
+    "hi": 0.2381,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.2497,
+    "lo": 0.2347,
+    "hi": 0.2657,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.4858,
+    "lo": 0.468,
+    "hi": 0.5045,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.4587,
+    "lo": 0.4425,
+    "hi": 0.4762,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 3.4728749293892984,
+   "ece": 0.02696210786576071,
+   "noun_verb_semantic": {
+    "mean": 0.1325,
+    "lo": 0.1198,
+    "hi": 0.145,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.1745,
+     "semantic": 0.2075,
+     "noun_verb_semantic": 0.09754335260115607
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.199,
+     "semantic": 0.2265,
+     "noun_verb_semantic": 0.12055335968379446
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.295,
+     "semantic": 0.315,
+     "noun_verb_semantic": 0.18037518037518038
+    }
+   }
+  },
+  "C2": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.1368,
+    "lo": 0.1265,
+    "hi": 0.1477,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.1585,
+    "lo": 0.1471,
+    "hi": 0.1705,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.2218,
+    "lo": 0.2072,
+    "hi": 0.2374,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.3702,
+    "lo": 0.3526,
+    "hi": 0.3882,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 3.9506336578758114,
+   "ece": 0.011154976138845083,
+   "noun_verb_semantic": {
+    "mean": 0.0378,
+    "lo": 0.0273,
+    "hi": 0.0487,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.141,
+     "semantic": 0.1715,
+     "noun_verb_semantic": 0.05057803468208093
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.1165,
+     "semantic": 0.1335,
+     "noun_verb_semantic": 0.034255599472990776
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.153,
+     "semantic": 0.1705,
+     "noun_verb_semantic": 0.02886002886002886
+    }
+   }
+  },
+  "M": {
+   "n": 6000,
+   "symbol": {
+    "mean": 0.1342,
+    "lo": 0.1227,
+    "hi": 0.1457,
+    "n": 6000,
+    "clusters": 63
+   },
+   "semantic": {
+    "mean": 0.151,
+    "lo": 0.1387,
+    "hi": 0.1635,
+    "n": 6000,
+    "clusters": 63
+   },
+   "syntactic": {
+    "mean": 0.16,
+    "lo": 0.1481,
+    "hi": 0.1724,
+    "n": 6000,
+    "clusters": 63
+   },
+   "top5": {
+    "mean": 0.2797,
+    "lo": 0.2602,
+    "hi": 0.2999,
+    "n": 6000,
+    "clusters": 63
+   },
+   "logloss": 4.278274757536375,
+   "ece": 0.008563578512378933,
+   "noun_verb_semantic": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 4288,
+    "clusters": 63
+   },
+   "by_band": {
+    "A": {
+     "n": 2000,
+     "symbol": 0.112,
+     "semantic": 0.134,
+     "noun_verb_semantic": 0.0
+    },
+    "B": {
+     "n": 2000,
+     "symbol": 0.117,
+     "semantic": 0.1295,
+     "noun_verb_semantic": 0.0
+    },
+    "C": {
+     "n": 2000,
+     "symbol": 0.1735,
+     "semantic": 0.1895,
+     "noun_verb_semantic": 0.0
+    }
+   }
+  },
+  "C1": {
+   "syntactic": {
+    "mean": 0.4412,
+    "lo": 0.4226,
+    "hi": 0.459,
+    "n": 6000,
+    "clusters": 63
+   },
+   "note": "syntactic only (G-D5)"
+  }
+ },
+ "paired": {
+  "A1 - B1": {
+   "symbol": {
+    "mean": 0.0173,
+    "lo": 0.0057,
+    "hi": 0.0292,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.0324,
+    "lo": 0.0187,
+    "hi": 0.046,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A1 - B2": {
+   "symbol": {
+    "mean": -0.045,
+    "lo": -0.059,
+    "hi": -0.0314,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.0051,
+    "lo": -0.0079,
+    "hi": 0.0173,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A1 - C2": {
+   "symbol": {
+    "mean": 0.041,
+    "lo": 0.0275,
+    "hi": 0.0547,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.0998,
+    "lo": 0.0849,
+    "hi": 0.1149,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A1 - M": {
+   "symbol": {
+    "mean": 0.0437,
+    "lo": 0.0296,
+    "hi": 0.0587,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.1376,
+    "lo": 0.1235,
+    "hi": 0.1522,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A2 - B1": {
+   "symbol": {
+    "mean": 0.0018,
+    "lo": -0.0099,
+    "hi": 0.0131,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": -0.0019,
+    "lo": -0.0172,
+    "hi": 0.0129,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A2 - B2": {
+   "symbol": {
+    "mean": -0.0605,
+    "lo": -0.0731,
+    "hi": -0.0482,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": -0.0292,
+    "lo": -0.0418,
+    "hi": -0.0167,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A2 - C2": {
+   "symbol": {
+    "mean": 0.0255,
+    "lo": 0.0146,
+    "hi": 0.0363,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.0655,
+    "lo": 0.053,
+    "hi": 0.0781,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A2 - M": {
+   "symbol": {
+    "mean": 0.0282,
+    "lo": 0.0174,
+    "hi": 0.0387,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.1033,
+    "lo": 0.0933,
+    "hi": 0.1132,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A3 - B1": {
+   "symbol": {
+    "mean": 0.032,
+    "lo": 0.0197,
+    "hi": 0.044,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.0326,
+    "lo": 0.0178,
+    "hi": 0.0467,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A3 - B2": {
+   "symbol": {
+    "mean": -0.0303,
+    "lo": -0.0431,
+    "hi": -0.0178,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.0054,
+    "lo": -0.0074,
+    "hi": 0.0176,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A3 - C2": {
+   "symbol": {
+    "mean": 0.0557,
+    "lo": 0.0427,
+    "hi": 0.0688,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.1,
+    "lo": 0.0867,
+    "hi": 0.1139,
+    "n": 4288,
+    "clusters": 63
+   }
+  },
+  "A3 - M": {
+   "symbol": {
+    "mean": 0.0583,
+    "lo": 0.0454,
+    "hi": 0.0713,
+    "n": 6000,
+    "clusters": 63
+   },
+   "noun_verb_semantic": {
+    "mean": 0.1378,
+    "lo": 0.1249,
+    "hi": 0.151,
+    "n": 4288,
+    "clusters": 63
+   }
+  }
+ },
+ "occurrence_symbol_agreement": {
+  "A1": 0.182,
+  "A2": 0.16466666666666666,
+  "A3": 0.1945,
+  "B1": 0.16083333333333333,
+  "B2": 0.22466666666666665,
+  "C2": 0.13266666666666665,
+  "M": 0.12983333333333333
+ }
+}

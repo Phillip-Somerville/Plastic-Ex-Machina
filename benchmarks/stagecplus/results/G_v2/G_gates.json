@@ -1,0 +1,48 @@
+{
+ "G2_before": {
+  "spr_type_s0_n3000.safetensors": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+  "control_type_s1_n3000.safetensors": "a0541e9121db860dd23e99640f1e4c14d7d2d884da1f0db77555130b71d58b7c",
+  "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+ },
+ "G4_before": {
+  "associative.sqlite": true,
+  "literal.sqlite": true,
+  "neural/control_type_s1_n3000.json": true,
+  "neural/control_type_s1_n3000.maps.json": true,
+  "neural/control_type_s1_n3000.safetensors": true,
+  "neural/spr_type_s0_n3000.json": true,
+  "neural/spr_type_s0_n3000.maps.json": true,
+  "neural/spr_type_s0_n3000.probe.json": true,
+  "neural/spr_type_s0_n3000.safetensors": true
+ },
+ "G1": {
+  "A1_positions": 15600,
+  "C2_input_contains_target": 1,
+  "ok": false,
+  "spelling_features": "none in any arm (by construction)"
+ },
+ "G2_after": {
+  "spr_type_s0_n3000.safetensors": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+  "control_type_s1_n3000.safetensors": "a0541e9121db860dd23e99640f1e4c14d7d2d884da1f0db77555130b71d58b7c",
+  "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+ },
+ "G4_after": {
+  "associative.sqlite": true,
+  "literal.sqlite": true,
+  "neural/control_type_s1_n3000.json": true,
+  "neural/control_type_s1_n3000.maps.json": true,
+  "neural/control_type_s1_n3000.safetensors": true,
+  "neural/spr_type_s0_n3000.json": true,
+  "neural/spr_type_s0_n3000.maps.json": true,
+  "neural/spr_type_s0_n3000.probe.json": true,
+  "neural/spr_type_s0_n3000.safetensors": true
+ },
+ "G5": {
+  "sealed_sha_unchanged": true,
+  "opened_by_phase1_code": false
+ },
+ "G3": "0 shared 12-word shingles (registration)",
+ "G2_ok": true,
+ "G4_ok": true,
+ "all_ok": false
+}

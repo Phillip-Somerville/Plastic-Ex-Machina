@@ -1,0 +1,58 @@
+{
+ "B_star": "B2",
+ "E1": {
+  "success": false,
+  "A1_minus_Bstar": {
+   "mean": -0.045,
+   "lo": -0.059,
+   "hi": -0.0314,
+   "n": 6000,
+   "clusters": 63
+  }
+ },
+ "E2": {
+  "success": false,
+  "A1_minus_Bstar_k8": {
+   "mean": -0.1111,
+   "lo": -0.1578,
+   "hi": -0.0644,
+   "n": 450,
+   "clusters": 450
+  },
+  "A1_gain_k8_minus_k1": {
+   "mean": 0.1511,
+   "lo": 0.1088,
+   "hi": 0.1978,
+   "n": 450,
+   "clusters": 450
+  }
+ },
+ "E3": {
+  "success": false,
+  "A1_minus_Bstar": {
+   "mean": 0.0051,
+   "lo": -0.0079,
+   "hi": 0.0173,
+   "n": 4288,
+   "clusters": 63
+  }
+ },
+ "U": {
+  "met": false,
+  "A1_k8_noun_verb_semantic": {
+   "mean": 0.2988,
+   "lo": 0.2485,
+   "hi": 0.3521,
+   "n": 338,
+   "clusters": 338
+  },
+  "majority_class_rate": 0.07396449704142012
+ },
+ "verdicts": {
+  "absolute_capacity": "not met",
+  "comparative_advantage": "E1 fails, E2 fails, E3 fails",
+  "phase2": "closed: endogenous classification closes"
+ },
+ "gates_ok": false,
+ "runtime_s": 4451
+}

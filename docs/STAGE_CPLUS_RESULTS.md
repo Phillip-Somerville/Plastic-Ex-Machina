@@ -114,3 +114,48 @@ The leak can only have helped the arms that saw the target, and A1 saw the most.
 - A first Track G run was killed by an out-of-memory event when Track T was started beside it. It had produced dev choices only.
 - Track G was re-run alone with checkpoints. Every dev value both runs printed (the B1 choice and the B2 grid accuracies) was identical. The second run chose R = 1, w = 0.5 and B\* = B2.
 - Track T then ran once.
+
+
+## Track G, corrected run (v2): closed, on every registered endpoint
+
+Run once with the two faults corrected and nothing else changed (`run_g_v2.py`, results in `results/G_v2`):
+
+- withholding covers the target's word family: the lexeme, its regular plurals and possessives, and -ies for -y;
+- pooling over occurrences is restricted to each arm's own candidate set.
+
+The registration, thresholds, sets and dev grids are unchanged. The dev choices came out identical: R = 1, w = 0.5, B\* = B2. Both versions are preserved.
+
+**Gates.**
+
+- G2 (weights), G4 (education estate) and G5 (seal) pass.
+- G1 records 1 flag: a dev position for the target "formula", where the check's case-insensitive pattern matched the placeholder token `<FORMULA>`, which stands for an equation.
+- No arm's input on the test sets contains any form of a withheld word, and the model's, literal and tagger inputs record 0 on dev and test.
+- The flag is a false positive of the check, reported as recorded. It changes no verdict below.
+
+| Endpoint | Result | Threshold | Outcome |
+| --- | --- | --- | --- |
+| E1, K1 symbol, A1 − B2 | −4.5 points [−5.9, −3.1] | ≥ +3, interval > 0 | Fails (wrong direction) |
+| E2, K2 symbol at k = 8, A1 − B2 | −11.1 [−15.8, −6.4] | ≥ +5, interval > 0 | Fails (wrong direction) |
+| E2, A1 gain, k = 8 − k = 1 | +15.1 [+10.9, +19.8] | interval > 0 | Holds, but E2 fails |
+| E3, K1 noun and verb semantic, A1 − B2 | +0.5 [−0.8, +1.7] | ≥ +3, interval > 0 | Fails |
+| U, K2 noun and verb semantic at k = 8, A1 | 29.9% [24.9, 35.2] | ≥ 40%, lower bound ≥ 30%, ≥ 2 × 7.4% | Not met |
+
+**Verdicts.**
+
+- Absolute classification capacity: not met.
+- Comparative advantage: none (E1, E2 and E3 all fail).
+- Phase 2 stays closed, and endogenous classification closes, as registered.
+
+**Accumulation, symbol accuracy at k = 1, 2, 4, 8:**
+
+| Arm | k = 1 | k = 2 | k = 4 | k = 8 |
+| --- | --- | --- | --- | --- |
+| A1, model | 16.2% | 21.6% | 25.6% | 31.3% |
+| A3, model with counts | 17.3% | 25.3% | 33.8% | 37.6% |
+| B2, matched literal regression | 20.4% | 27.3% | 32.9% | 42.4% |
+| B1, naive Bayes | 14.2% | 20.0% | 27.1% | 32.4% |
+
+- Noun and verb semantic accuracy at k = 8: B2 38.8%, A1 29.9%.
+- Evidence accumulates for every matched arm. The frozen symbolic model accumulates less than the literal regression.
+
+**What the leak did.** K1 single-occurrence results moved by at most 0.04 points: A1 17.82% became 17.78%. The withdrawn E2 "success" came entirely from the pooling defect.
