@@ -1,0 +1,49 @@
+{
+ "G1_stagea_reproduction": {
+  "targets": 157321,
+  "word_bits_invocab": 8.108506679450901,
+  "published": 8.108506664759362,
+  "within_0005": true,
+  "recomputed_resolver_max_abs_diff": 0.0
+ },
+ "G2_alignment_test": {
+  "symbols_equal": true,
+  "literals_equal": true,
+  "targets": 157321
+ },
+ "G2_alignment_validation": {
+  "symbols_equal": true,
+  "literals_equal": true,
+  "targets": 158556
+ },
+ "G3_no_oracle": {
+  "positions": 2000,
+  "queries_changed_by_target": 0,
+  "ok": true
+ },
+ "G4_normalisation": {
+  "positions": 12,
+  "worst_class_sum_error": 1.8429702208777599e-13,
+  "worst_word_sum_error": 1.1102230246251565e-16,
+  "lift_min": 2.0922957276415518e-13,
+  "lift_sum_error": 1.1102230246251565e-16,
+  "spelling_total_mass_first_20000_lengths": 0.9999999999999858,
+  "ok": true
+ },
+ "G5_cursors": {
+  "test_passages": 126,
+  "unrelated_pool_passages": 115,
+  "unrelated_pool_tokens": 140182,
+  "relevant_tokens_final": 155928,
+  "unrelated_never_exceeds": true,
+  "max_volume_shortfall_tokens": 15746,
+  "pool_exhausted": true
+ },
+ "G6_explorer_equivalence": {
+  "contexts_checked": 750,
+  "mismatches": 0,
+  "skipped_grammar": 0,
+  "ok": true
+ },
+ "all_gates_pass": true
+}
