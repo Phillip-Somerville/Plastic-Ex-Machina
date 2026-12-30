@@ -16,15 +16,16 @@ The interface shows the machine working rather than a chat window. Every output 
 
 ```
 pip install flask
-python3 app/server.py --education ESTATES/education-gen1 --personal ESTATES/personal --nltk NLTK_DATA --port 8080
+python3 app/server.py --education operational --personal ESTATES/personal --nltk NLTK_DATA --port 8080
 ```
 
 The personal estate is created if it does not exist. No route changes a model weight.
 
 The generator is the education generation's designated operational generator: `GENERATION.json` names it for a
 successor generation such as `education-gen2` (Arm A, word-blind), and `education-gen1` resolves to its frozen inherited
-SPR model. The checkpoint is verified against its recorded SHA-256 at start-up. Rolling back is starting the server on
-the earlier generation; personal experience and recorded scores are kept, and each switch is recorded as an append-only
+SPR model. `--education operational` reads the current entry of the append-only designation record
+(`ESTATES/OPERATIONAL.json`). The checkpoint is verified against its recorded SHA-256 at start-up. Rolling back is appending a designation of
+the earlier generation (`generation.designate`) or starting the server on it by path; personal experience and recorded scores are kept, and each switch is recorded as an append-only
 `bind` event in the personal estate.
 
 ## Acceptance tests

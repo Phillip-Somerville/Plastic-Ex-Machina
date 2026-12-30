@@ -19,6 +19,8 @@ from seqmodel import FrozenModel
 import teach as T, store, iterator as I, estate_io as IO, classifier as C, reinterpret as RI, generation as GEN
 from store import unpack_ints
 
+if A.education == 'operational': A.education, DESIGNATION = GEN.designated()   # the append-only operational designation
+else: DESIGNATION = None
 if not os.path.exists(os.path.join(A.personal, 'literal.sqlite')): Machine.create_personal(A.personal, A.education, owner='operator')
 OPERATIONAL, _GEN = GEN.load_operational(A.education)          # the generation's designated generator, checksum-verified
 M = Machine(A.education, A.personal, A.nltk, model=OPERATIONAL); Q = Query(M); T.ensure(M)
@@ -150,7 +152,7 @@ def status():
         meta = M.per.meta('literal', 'estate'); edu = M.edu.meta('literal', 'estate')
         gname = M.generation['generation'] if M.generation['record'] == 'GENERATION.json' else edu.get('generation')   # legacy gen1 shows its frozen name
         return ok(education=dict(generation=gname, internal_generation=edu.get('generation'), generation_record=M.generation['record'], frozen=edu.get('frozen'),
-                                 passages=cap['education']['passages'], bytes=cap['education']['bytes']), generator=M.model.identity(),
+                                 passages=cap['education']['passages'], bytes=cap['education']['bytes']), generator=M.model.identity(), designation=DESIGNATION,
                   personal=dict(meta, passages=cap['personal']['passages'], bytes=cap['personal']['bytes'], budget=cap['personal']['budget'], queue=cap['personal']['queue']),
                   weights=w, model=M.model.name, schema=M.schema_checksum[:16], questions_open=len(T.questions(M)))
 

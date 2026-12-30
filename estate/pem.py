@@ -17,6 +17,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 def machine(personal=None):
     from ingest import Machine
     model = None
+    if os.environ.get('PEM_EDUCATION') == 'operational':   # the append-only operational designation names the generation
+        import generation; os.environ['PEM_EDUCATION'] = generation.designated()[0]; os.environ.setdefault('PEM_MODEL', 'operational')
     if os.environ.get('PEM_MODEL') == 'operational':   # the education generation's designated generator (checksum-verified)
         import generation; model, _ = generation.load_operational(os.environ['PEM_EDUCATION'])
     elif os.environ.get('PEM_MODEL'):

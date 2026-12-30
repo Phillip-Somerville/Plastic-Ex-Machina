@@ -7,9 +7,9 @@ from ingest import Machine
 from seqmodel import FrozenModel
 import teach as T, store, reinterpret as RI
 from store import unpack_ints
-FM = FrozenModel(EDU + '/neural/spr_type_s0_n3000'); res = {}
+import generation as GEN; FM, _G = GEN.load_operational(EDU); res = {}   # the generation's operational generator (gen1: SPR, as before)
 def sha(f): return hashlib.sha256(open(f, 'rb').read()).hexdigest()
-w0 = sha(EDU + '/neural/spr_type_s0_n3000.safetensors'); e0 = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')}
+FM_PATH = _G['operational_generator'] + '.safetensors'; w0 = sha(FM_PATH); e0 = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')}
 Machine.create_personal(ROOT, EDU); m = Machine(EDU, ROOT, NL, model=FM)
 p1 = m.ingest('The blorvex stood by the river, and a second blorvex waited beyond it.')['passage']; a1 = T.after_ingest(m, p1)
 qs = T.questions(m)
@@ -46,7 +46,7 @@ r_s = T.teach(m, 'zintar', definition='zintar: a stipulated condition', symbol='
 sid = {z: i for z, i in m.per._sym.items()}; lid = m.per._lex.get('zintar')
 cnt = m.per.get_posting(store.KIND['S'], store.ctx_key('S', [sid[('noun.communication', 'NN')]])).get(lid, 0) if lid else 0
 res['short_definition_classified_and_counted'] = cnt == 1
-res['weights_unchanged'] = sha(EDU + '/neural/spr_type_s0_n3000.safetensors') == w0
+res['weights_unchanged'] = sha(FM_PATH) == w0
 res['education_estate_unchanged'] = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')} == e0
 res['all_pass'] = all(res.values())
 print(json.dumps(res, indent=1)); json.dump(res, open(os.path.join(HERE, 'results_teach.json'), 'w'), indent=1)

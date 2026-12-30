@@ -43,3 +43,23 @@ def load_operational(education_root, verify=True):
     if verify and g['generator_sha256'] and m.sha256 != g['generator_sha256']:
         raise RuntimeError(f"operational generator checksum mismatch: {m.sha256} != {g['generator_sha256']}")
     m.generation = g['generation']; return m, g
+
+# ---------------------------------------------------------------- operational designation (append-only)
+DESIGNATION = os.environ.get('PEM_DESIGNATION', '/home/claude/estates/OPERATIONAL.json')
+def designated(path=DESIGNATION):
+    """The education generation the operational machine runs on: the last entry of the append-only designation
+    record. Its generator checksum must equal the generation's own record."""
+    rec = json.load(open(path)); cur = rec['designations'][-1]; root = os.path.join(os.path.dirname(os.path.abspath(path)), cur['education'])
+    g = resolve(root)
+    if cur.get('generator_sha256') and cur['generator_sha256'] != g['generator_sha256']: raise RuntimeError('designation and generation disagree on the generator')
+    return root, cur
+def designate(education, reason, path=DESIGNATION):
+    """Append a designation; earlier entries are never edited. Rollback is a new designation of an earlier generation."""
+    import time
+    rec = json.load(open(path)) if os.path.exists(path) else dict(note='Append-only record of the education generation the operational machine runs on. The last entry is current.', designations=[])
+    root = os.path.join(os.path.dirname(os.path.abspath(path)), education); g = resolve(root)
+    m_sha = sha256(g['operational_generator'] + '.safetensors')
+    if g['generator_sha256'] and m_sha != g['generator_sha256']: raise RuntimeError('generator checkpoint does not match its record')
+    rec['designations'].append(dict(at=time.strftime('%Y-%m-%dT%H:%M:%S%z'), education=education, generation=g['generation'], generation_record=g['record'],
+                                    generator=os.path.basename(g['operational_generator']), generator_sha256=m_sha, reason=reason))
+    tmp = path + '.tmp'; json.dump(rec, open(tmp, 'w'), indent=1); os.replace(tmp, path); return rec['designations'][-1]

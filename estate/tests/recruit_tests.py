@@ -7,7 +7,7 @@ import numpy as np
 from ingest import Machine
 import teach as T, recruit as R
 def sha(f): return hashlib.sha256(open(f, 'rb').read()).hexdigest()
-w0 = sha(EDU + '/neural/spr_type_s0_n3000.safetensors'); e0 = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')}; res = {}; t0 = time.time()
+WSHA = lambda: {f: sha(os.path.join(EDU, 'neural', f)) for f in sorted(os.listdir(os.path.join(EDU, 'neural'))) if f.endswith('.safetensors')}; w0 = WSHA(); e0 = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')}; res = {}; t0 = time.time()
 Machine.create_personal(ROOT, EDU); m = Machine(EDU, ROOT, NL)
 pids = [m.ingest(t)['passage'] for t in ('The quorvel waded slowly through the shallow water near the reeds.', 'At dawn a quorvel stood in the marsh, its long legs still.')]
 for p in pids: T.after_ingest(m, p)
@@ -30,7 +30,7 @@ s = r.score_position(lit_ctx, sym_ctx); res['nonce_scored_by_recruitment'] = boo
 sc = r.retrieve('quorvel'); res['retrieval_scores_paragraphs'] = len(sc) == len(r.edu_paras) and sc.max() > 0
 res['storage'] = r.storage()
 res['literals_unchanged'] = all(m.per.literal(p) == lit_before[p] for p in pids)
-res['weights_unchanged'] = sha(EDU + '/neural/spr_type_s0_n3000.safetensors') == w0
+res['weights_unchanged'] = WSHA() == w0
 res['education_estate_unchanged'] = {f: sha(os.path.join(EDU, f)) for f in ('literal.sqlite', 'associative.sqlite')} == e0
 res['all_pass'] = all(v for k, v in res.items() if k not in ('storage', 'build_seconds'))
 res = {k: (bool(v) if isinstance(v, (bool, np.bool_)) else v) for k, v in res.items()}
