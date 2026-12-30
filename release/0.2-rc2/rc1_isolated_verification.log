@@ -1,0 +1,12 @@
+workspace visible inside: 0 entries; original estates reachable: no
+manifest: all 510 files verified
+PASS V1 environment {"estates": "/opt/pem-rc1/PlasticExMachina-0.2-rc1/ESTATES", "python": "3.13.18", "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39", "release": "PlasticExMachina-0.2-rc1", "code_commit": "23b31dbc7eb5cb41371acaaa91f24a19b9c23bac"}
+PASS V2 seals, designation and checkpoints {"seals": {"education-gen1": "f1ecb11982d0447d", "education-gen2": "3fbb68eca4a6742e"}, "designation_entries": 4, "current": {"education": "education-gen2", "anticipation": "substrate", "reciprocal": "on"}, "eligibility_policy": "pem-eligib
+PASS V3 conservation {"education-gen1": {"ok": true, "units": 53388, "passages": 1230, "postings_equal": true}, "education-gen2": {"ok": true, "units": 53388, "passages": 1230, "postings_equal": true}, "personal-2026-12-30-jabberwocky.pex": {"ok": true, "passag
+FAIL V4 eligibility {"identical_to_control": {"lookup": true, "passages": false, "anticipate": true, "words": true}, "machine_turn": {"status": "machine-derived", "route": "conserved machine turn", "policy": "pem-eligibility/e1", "note": "conserved exactly; no
+PASS V5 operation {"active": true, "designation_anticipation": "substrate", "anticipate": "prospective", "implementation": "substrate (pem-substrate/1) with Arm A through pem-faculty/1", "recall": 2, "ask": "faithful", "teach": "faithful", "feed": "faithful"
+PASS V6 interface {"passed": 25, "failed": [], "page_errors": []}
+PASS V7 nothing sealed changed during verification {"files": 22}
+FAILURES (226 s)
+exit 1
+manifest after (sealed and code files): checked

@@ -1,0 +1,16 @@
+{
+ "release": "PlasticExMachina-0.2-rc2",
+ "code_commit": "1efcc61c784b6860d36f8519d7db90ea69f453e7",
+ "seals": {
+  "education-gen1": "f1ecb11982d0447db311df74cb1443bdb029a4eb19d4df57082c36ed51c61f55",
+  "education-gen2": "3fbb68eca4a6742e1fe7da7002b27e1a42a14d31029fc49f756ee4d043e76c93"
+ },
+ "designation_sha256": "560fb738a571abf5bb1ee83f845940c28dd050b87842d7376bbe56ed3d15c046",
+ "checkpoints": {
+  "personal-2026-12-30-jabberwocky.pex": "4ae8b7bd32f60a29c9db2ffbd3e12f153bcb6ca61e1382bfac6418f23fcd4cee",
+  "personal-2026-12-31-humpty-dumpty.pex": "514dacfe60496a8f7da3935221c13da4bb1bd90e9c5d73e8fe76b7dc5ff41789"
+ },
+ "eligibility_policy": "pem-eligibility/e1",
+ "eligibility_rules_sha256": "c151ae2a1d68571e6f1eaa1609f7643eba5b95f192662e617bbdd5d9ccce4423",
+ "core_sha256": "1e14e387e8a09afec1974f037e5c8775dabdde8b5b36e53a10cfc79ec795d2a3"
+}
