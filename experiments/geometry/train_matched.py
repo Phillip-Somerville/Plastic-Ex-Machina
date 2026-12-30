@@ -11,7 +11,7 @@ AdamW 2e-3 (0.9, 0.98), weight decay 0.01, warm-up 100, cosine to 0.1, 3000 step
 the same seed see identical batches.
 Usage: python3 train_matched.py ARM SEED OUT_DIR
 """
-import json, math, os, sys, time
+import hashlib, json, math, os, sys, time
 import numpy as np, torch, torch.nn as nn, torch.nn.functional as Fn
 ARM, SEED, OUT = sys.argv[1], int(sys.argv[2]), sys.argv[3]; assert ARM in ('A', 'B', 'C')
 DATA = os.environ.get('GEO_DATA', '/home/claude/stageA/seq/data.npz')
@@ -53,15 +53,16 @@ size = dict(total=sum(parts.values()), input_embedding=parts.get('S.weight', 0) 
             output_head=parts.get('cout.weight', 0) + parts.get('cout.bias', 0) + parts.get('bias', 0) + (parts['E.weight'] if ARM == 'C' else 0),
             output_head_tied_to_input=ARM == 'C')
 body_flops = 2 * (12 * d * d + T * d); fwd = 2 * (body_flops + d * (K if ARM in ('A', 'B') else V))
+BH = hashlib.sha256()                                    # addendum A5: digest of every training-window start
 log = dict(arm=ARM, seed=SEED, steps=STEPS, batch=B, context=T, width=d, lr=LR, parameters=size, fwd_flops_per_token=fwd, curve=[]); t_train = 0.0
 for step in range(1, STEPS + 1):
-    t1 = time.time(); st = np.random.randint(0, N0 - T - 1, B); ii = st[:, None] + np.arange(T)[None]
+    t1 = time.time(); st = np.random.randint(0, N0 - T - 1, B); BH.update(st.astype(np.int64).tobytes()); ii = st[:, None] + np.arange(T)[None]
     bx = torch.tensor(X0[ii]); bz = torch.tensor(Z0[ii]); by = torch.tensor(X0[ii + 1]); byz = torch.tensor(Z0[ii + 1])
     lg = model(bx, bz); tgt = byz if ARM in ('A', 'B') else by
     loss = Fn.cross_entropy(lg.flatten(0, 1), tgt.flatten())
     opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sched.step(); t_train += time.time() - t1
     if step % 250 == 0 or step == STEPS: log['curve'].append(dict(step=step, loss=float(loss), train_s=round(t_train, 1))); print(json.dumps(log['curve'][-1]), flush=True)
-log['train_s'] = t_train; log['train_flops'] = 3 * fwd * STEPS * B * T
+log['batch_sha256'] = BH.hexdigest(); log['train_s'] = t_train; log['train_flops'] = 3 * fwd * STEPS * B * T
 os.makedirs(OUT, exist_ok=True); name = f'arm{ARM}_s{SEED}_n{STEPS}'
 from safetensors.torch import save_file
 save_file({k: v.contiguous() for k, v in model.state_dict().items()}, os.path.join(OUT, name + '.safetensors'), metadata={'arm': ARM, 'seed': str(SEED)})

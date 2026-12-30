@@ -71,12 +71,14 @@ def strata_permute(lab, ids, rng):
 def table_tests(Y, ids, label, nperm=NPERM):
     sem, syn = G.SEM[ids], G.SYN[ids]; rng = np.random.default_rng(7)
     r2, n_held = oos_r2(Y[ids], sem, syn, rng)
-    null = [oos_r2(Y[ids], strata_permute(sem, ids, np.random.default_rng(1000 + i)), strata_permute(syn, ids, np.random.default_rng(5000 + i)), np.random.default_rng(7))[0]
-            for i in range(nperm)]
+    nulls = [oos_r2(Y[ids], strata_permute(sem, ids, np.random.default_rng(1000 + i)), strata_permute(syn, ids, np.random.default_rng(5000 + i)), np.random.default_rng(7))
+             for i in range(nperm)]
+    null = [a for a, _ in nulls]; cover = [b for _, b in nulls]
     init = [oos_r2(np.random.default_rng(9000 + i).normal(0, .02, Y.shape)[ids], sem, syn, np.random.default_rng(7))[0] for i in range(NINIT)]
     return dict(table=label, symbols=len(ids), held_out=n_held, r2_oos=float(r2), null_p95=float(np.quantile(null, .95)),
                 null_mean=float(np.mean(null)), init_max=float(np.max(init)), init_mean=float(np.mean(init)),
-                excess_over_null95=float(r2 - np.quantile(null, .95)))
+                excess_over_null95=float(r2 - np.quantile(null, .95)),
+                null_held_out=dict(mean=float(np.mean(cover)), min=int(np.min(cover)), max=int(np.max(cover))))
 def subspaces(Y, ids, k=KSUB):
     mu, A, B = ridge_fit(Y[ids], G.SEM[ids], G.SYN[ids])
     Am = np.array(list(A.values())); Bm = np.array(list(B.values()))
@@ -171,10 +173,13 @@ def matched_random(Sigma, k, target, energy_of, rng, n=NRAND):
     for _ in range(30):
         p = (lo + hi) / 2; med = np.median([energy_of(draw(p)) for _ in range(40)])
         lo, hi = (p, hi) if med < target else (lo, p)
-    acc = []; tries = 0
+    acc = []; tries = 0; ratios = []
     while len(acc) < n and tries < 200 * n:
         P = draw(p); tries += 1
-        if abs(energy_of(P) - target) <= TOL * target: acc.append(P)
+        e = energy_of(P)
+        if abs(e - target) <= TOL * target: acc.append(P); ratios.append(e / target)
+    matched_random.last = dict(accepted=len(acc), tries=tries, acceptance_rate=len(acc) / max(tries, 1), energy_ratio_min=float(min(ratios)) if ratios else None,
+                               energy_ratio_max=float(max(ratios)) if ratios else None, energy_ratio_mean=float(np.mean(ratios)) if ratios else None, spectrum_power=p)
     return acc, p
 def eval_sub(m, residual, nwin, **kw):
     r = G.evaluate(m, 1 if CHECK else 2, nwin, residual=residual, **kw); return {k: float(r[k].mean()) for k in ('joint', 'syn', 'sem', 'sem_given_syn')}, r
@@ -193,7 +198,7 @@ def g2():
             rnd, p = matched_random(Sigma, U.shape[1], target, lambda Q: tr_energy(Q, Sigma), np.random.default_rng(11 if name == 'U_syn' else 12), nrand)
             reff = [eval_sub(m, False, nwin, s_proj=torch.tensor(Q, dtype=torch.float32))[0] for Q in rnd]
             delta = {k: eff[k] - base[k] for k in eff}; rd = {k: [r[k] - base[k] for r in reff] for k in eff}
-            res[name] = dict(energy_removed=target, random_accepted=len(rnd), random_spectrum_power=p, delta=delta,
+            res[name] = dict(energy_removed=target, random_accepted=len(rnd), random_spectrum_power=p, energy_matching=dict(matched_random.last), delta=delta,
                              random_median={k: float(np.median(v)) for k, v in rd.items()}, random_p95={k: float(np.quantile(v, .95)) for k, v in rd.items()})
         # shared versus independently identifiable directions
         Us, Uy = sp['U_sem'], sp['U_syn']; cos = angles(Us, Uy)
@@ -228,7 +233,8 @@ def stream_locus(m, nwin):
         eff, _ = eval_sub(m, False, nwin, stream_proj=(1, torch.tensor(P, dtype=torch.float32)))
         rnd, _ = matched_random(Sigma, KSUB, target, en, np.random.default_rng(21), 3 if CHECK else 10)
         reff = [eval_sub(m, False, nwin, stream_proj=(1, torch.tensor(Q, dtype=torch.float32)))[0] for Q in rnd]
-        out[name] = dict(delta={k: eff[k] - base[k] for k in eff}, random_median={k: float(np.median([r[k] - base[k] for r in reff])) for k in eff}, random_accepted=len(rnd))
+        out[name] = dict(delta={k: eff[k] - base[k] for k in eff}, random_median={k: float(np.median([r[k] - base[k] for r in reff])) for k in eff}, random_accepted=len(rnd),
+                         energy_matching=dict(matched_random.last))
     return out
 
 # ============================================================ G3 context width
@@ -245,10 +251,14 @@ def attn_stats(m, residual, nwin, fold):
                 d = acc.setdefault((l, h), dict(far=[], dist=[], ent=[])); d['far'].append(float(far[h])); d['dist'].append(float(md[h])); d['ent'].append(float(ent[h]))
     return {f'{l}.{h}': {k: float(np.mean(v)) for k, v in d.items()} for (l, h), d in acc.items()}
 def eff_rank(m, residual, band, nwin):
-    st = G.windows(2 if not CHECK else 1)[:nwin]; Hs = []
-    for i in range(0, len(st), 64):
-        x, z, y, _ = G.batch(st[i:i + 64]); Hs.append(m.forward(x, z, residual=residual, band=band)['h'][:, 32:].reshape(-1, G.D).numpy())
-    Hs = np.concatenate(Hs); s = np.linalg.svd(Hs - Hs.mean(0), compute_uv=False) ** 2
+    fold = 2 if not CHECK else 1
+    if band is None:
+        st = G.windows(fold)[:nwin]; Hs = []
+        for i in range(0, len(st), 64):
+            x, z, y, _ = G.batch(st[i:i + 64]); Hs.append(m.forward(x, z, residual=residual)['h'][:, 32:].reshape(-1, G.D).numpy())
+        Hs = np.concatenate(Hs)
+    else: Hs = G.evaluate_rf(m, fold, band, nwin, want_h=True, residual=residual)['h']
+    s = np.linalg.svd(Hs - Hs.mean(0), compute_uv=False) ** 2
     return float(s.sum() ** 2 / (s ** 2).sum())
 def g3():
     out = {}; nwin = 10 if CHECK else SUB
@@ -257,7 +267,7 @@ def g3():
         for residual in (False, True):
             tag = 'zeroed' if not residual else 'intact'; curve = {}
             full = G.evaluate(m, 1 if CHECK else 2, nwin if CHECK else None, residual=residual)
-            for k in BANDS: curve[k] = G.evaluate(m, 1 if CHECK else 2, nwin if CHECK else None, residual=residual, band=k)
+            for k in BANDS: curve[k] = G.evaluate_rf(m, 1 if CHECK else 2, k, nwin if CHECK else None, residual=residual)
             r = dict(bits={str(k): float(curve[k]['joint'].mean()) for k in BANDS} | dict(full=float(full['joint'].mean())))
             r['gain_2_to_full'] = G.cluster_ci(curve[2]['joint'] - full['joint'], full['passage'])
             r['effective_rank'] = {str(k): eff_rank(m, residual, k, 200 if not CHECK else 5) for k in BANDS} | dict(full=eff_rank(m, residual, None, 200 if not CHECK else 5))
@@ -265,13 +275,15 @@ def g3():
             heads = sorted(r['attention_calibration'], key=lambda h: -r['attention_calibration'][h]['far'])[:2]
             sel = {int(h.split('.')[0]): [] for h in heads}
             for h in heads: sel[int(h.split('.')[0])].append(int(h.split('.')[1]))
+            sub2 = G.evaluate_rf(m, 1 if CHECK else 2, 2, nwin, residual=residual); subf = G.evaluate(m, 1 if CHECK else 2, nwin, residual=residual)
+            curve_sub = {2: sub2['joint'].mean(), 'full': subf['joint'].mean()}
+            gate = G.cluster_ci(sub2['joint'] - subf['joint'], subf['passage'])
+            r['baseline_gain_subsample'] = gate; gate_ok = gate[1] > 0          # A3: positive baseline gain required
             def frac(ablate):
-                b2 = G.evaluate(m, 1 if CHECK else 2, nwin, residual=residual, band=2, ablate=ablate)['joint'].mean()
+                if not gate_ok: return None
+                b2 = G.evaluate_rf(m, 1 if CHECK else 2, 2, nwin, residual=residual, ablate=ablate)['joint'].mean()
                 bf = G.evaluate(m, 1 if CHECK else 2, nwin, residual=residual, ablate=ablate)['joint'].mean()
-                c2 = curve_sub[2]; cf = curve_sub['full']
-                return float(1 - (b2 - bf) / (c2 - cf))
-            curve_sub = {2: G.evaluate(m, 1 if CHECK else 2, nwin, residual=residual, band=2)['joint'].mean(),
-                         'full': G.evaluate(m, 1 if CHECK else 2, nwin, residual=residual)['joint'].mean()}
+                return float(1 - (b2 - bf) / (curve_sub[2] - curve_sub['full']))
             r['selected_heads'] = heads; r['fraction_removed_selected'] = frac(sel)
             allh = [f'{l}.{h}' for l in range(2) for h in range(G.H)]; others = []
             for i, a in enumerate(allh):
@@ -282,17 +294,21 @@ def g3():
                     others.append(frac(ab))
                     if CHECK and len(others) >= 2: break
                 if CHECK and len(others) >= 2: break
-            r['fraction_removed_other_pairs'] = dict(median=float(np.median(others)), max=float(np.max(others)), n=len(others))
+            others = [o for o in others if o is not None]
+            r['fraction_removed_other_pairs'] = dict(median=float(np.median(others)), max=float(np.max(others)), n=len(others)) if others else dict(median=None, max=None, n=0)
             # token-wise correspondence: model gain from 2 to 3 tokens of history vs count gain from symbol bigram to trigram
             if not residual and not CHECK:
-                b3 = G.evaluate(m, 2, None, residual=False, band=3); kn = KN(); kb, kt = kn.token_bits(2, b3['passage'] * 0, which=('bi', 'tri'))
+                b3 = G.evaluate_rf(m, 2, 3, None, residual=False); kn = KN(); kb, kt = kn.token_bits(2, b3['passage'] * 0, which=('bi', 'tri'))
                 from scipy.stats import spearmanr
                 r['gain_correspondence_spearman'] = float(spearmanr(curve[2]['joint'] - b3['joint'], kb - kt).statistic)
             res[tag] = r
         out[s] = res
     if not CHECK:
-        out['P3'] = {s: dict(fraction=out[s]['zeroed']['fraction_removed_selected'], other_median=out[s]['zeroed']['fraction_removed_other_pairs']['median'],
-                             met=out[s]['zeroed']['fraction_removed_selected'] >= 0.5 and out[s]['zeroed']['fraction_removed_selected'] >= 2 * out[s]['zeroed']['fraction_removed_other_pairs']['median']) for s in SEEDS}
+        def p3(z):
+            F, med = z['fraction_removed_selected'], z['fraction_removed_other_pairs']['median']
+            return dict(fraction=F, other_median=med, baseline_gain=z['baseline_gain_subsample'],
+                        met=F is not None and med is not None and F >= 0.5 and F >= 2 * med)
+        out['P3'] = {s: p3(out[s]['zeroed']) for s in SEEDS}
         out['P3']['met'] = all(out['P3'][s]['met'] for s in SEEDS)
     save('g3.json', out); return out
 
@@ -342,7 +358,7 @@ def g4():
     knb = np.array([-math.log2(kn.p3(*k)) for k in zip(a, b, c)])
     out = dict(novel_tokens=int(novel.sum()), matched_pairs=int(len(nov_idx)), unmatched_novel=int(novel.sum() - len(nov_idx)))
     for s in SEEDS:
-        m = G.load(G.FROZEN[s]); r = G.evaluate(m, fold, 20 if CHECK else None, residual=False, band=2)
+        m = G.load(G.FROZEN[s]); r = G.evaluate_rf(m, fold, 2, 20 if CHECK else None, residual=False)
         mb = r['joint']; pas = r['passage']; adv = knb - mb
         res = dict(novel_advantage=G.cluster_ci(adv[nov_idx], pas[nov_idx]), seen_advantage=G.cluster_ci(adv[seen_idx], pas[seen_idx]),
                    model_bits_novel=float(mb[nov_idx].mean()), kn_bits_novel=float(knb[nov_idx].mean()),
@@ -352,7 +368,7 @@ def g4():
         if g2 and os.path.exists(g2) and json.load(open(g2)).get('P2', {}).get('met'):
             sp = np.load(os.path.join(os.environ.get('G1_DIR', OUT), f'subspaces_{s}.npz')); res['under_ablation'] = {}
             for name in ('U_syn', 'U_sem'):
-                ra = G.evaluate(m, fold, None, residual=False, band=2, s_proj=torch.tensor(sp[name] @ sp[name].T, dtype=torch.float32))
+                ra = G.evaluate_rf(m, fold, 2, None, residual=False, s_proj=torch.tensor(sp[name] @ sp[name].T, dtype=torch.float32))
                 res['under_ablation'][name] = G.cluster_ci((knb - ra['joint'])[nov_idx], pas[nov_idx])
         out[s] = res
         if CHECK: out[s] = dict(lengths_ok=len(mb) == len(knb), pairs=len(nov_idx))

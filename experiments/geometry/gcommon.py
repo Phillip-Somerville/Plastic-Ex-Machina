@@ -26,7 +26,7 @@ class Model:
         self.name = os.path.basename(path_stem); self.w = load_file(path_stem + '.safetensors'); self.sha = sha(path_stem + '.safetensors')
         self.kind = kind or ('spr' if 'S.weight' in self.w else 'control')
         self.layers = len({k.split('.')[1] for k in self.w if k.startswith('blocks.')})
-    def embed(self, x, z, residual=True, s_proj=None):
+    def embed(self, x, z, residual=True, s_proj=None, pos_ids=None):
         """Input vectors. s_proj: (P) projection removed from the symbol table rows used (S' = S - S P)."""
         w = self.w; h = 0
         if 'S.weight' in w:
@@ -37,7 +37,7 @@ class Model:
             e = w['E.weight'][x]
             if self.kind == 'spr': e = e * (x != UNK).unsqueeze(-1)
             h = h + e
-        return h + w['pos.weight'][:x.shape[1]]
+        return h + (w['pos.weight'][pos_ids] if pos_ids is not None else w['pos.weight'][:x.shape[1]])
     def block(self, i, h, mask, ablate_heads=(), want_attn=False):
         w = self.w; p = f'blocks.{i}.'
         x = Fn.layer_norm(h, (D,), w[p + 'l1.weight'], w[p + 'l1.bias'])
@@ -53,14 +53,14 @@ class Model:
         y = Fn.layer_norm(h, (D,), w[p + 'l2.weight'], w[p + 'l2.bias'])
         y = Fn.gelu(y @ w[p + 'ff.0.weight'].T + w[p + 'ff.0.bias']) @ w[p + 'ff.2.weight'].T + w[p + 'ff.2.bias']
         return h + y, (a if want_attn else None)
-    def forward(self, x, z, residual=True, s_proj=None, band=None, ablate=None, stream_proj=None, want=()):
+    def forward(self, x, z, residual=True, s_proj=None, band=None, ablate=None, stream_proj=None, want=(), pos_ids=None):
         """Logits over symbols, final hidden h (the vector entering the output projection), optional attention and
         per-layer states. band: keys restricted to the last BAND positions (positions/embeddings unchanged).
         ablate: {layer: [heads]}. stream_proj: (layer_after, P) removes P from the residual stream after that layer."""
         L = x.shape[1]; i = torch.arange(L)
         mask = torch.where(i[None, :] <= i[:, None], 0.0, float('-inf'))
         if band is not None: mask = torch.where(i[:, None] - i[None, :] < band, mask, torch.tensor(float('-inf')))
-        h = self.embed(x, z, residual, s_proj); out = dict(states=[h] if 'states' in want else None, attn=[])
+        h = self.embed(x, z, residual, s_proj, pos_ids); out = dict(states=[h] if 'states' in want else None, attn=[])
         if stream_proj is not None and stream_proj[0] == 0: h = h - h @ stream_proj[1]
         for li in range(self.layers):
             h, a = self.block(li, h, mask, (ablate or {}).get(li, ()), 'attn' in want)
@@ -132,3 +132,27 @@ def cluster_ci(x, groups, alpha=0.05, B=4000, seed=0):
 
 def load(name): return Model(os.path.join(COPIES, name))
 FROZEN = dict(spr0='spr_type_s0_n3000', spr1='spr_type_s1_n3000', ctl0='control_type_s0_n3000', ctl1='control_type_s1_n3000')
+
+# ---------------------------------------------------------------- addendum A1: exact receptive field
+def evaluate_rf(model, fold, k, max_windows=None, want_h=False, **kw):
+    """Exact K-token receptive field with positional indices preserved (addendum A1). For every scored target
+    (window positions 32..63, the same targets and order as evaluate), the model reads ONLY the K tokens before
+    the target, placed at their original positions q-K+1..q, so no layer can reach an earlier token."""
+    st = windows(fold)
+    if max_windows: st = st[:max_windows]
+    acc = {kk: [] for kk in ('joint', 'syn', 'sem', 'sem_given_syn')}; pas = []; hs = []
+    q = np.arange(32, 64); off = np.arange(-k + 1, 1)
+    for i in range(0, len(st), 64):
+        f = st[i][0]; s0 = np.array([b for _, b in st[i:i + 64]])
+        rows = (s0[:, None, None] + q[None, :, None] + off[None, None, :]).reshape(-1, k)      # inputs
+        tgt = (s0[:, None] + q[None, :] + 1).reshape(-1)
+        ii = FOLD_IX[f][rows]; ti = FOLD_IX[f][tgt]
+        pid = torch.tensor(np.broadcast_to(q[None, :, None] + off[None, None, :], (len(s0), 32, k)).reshape(-1, k).copy())
+        o = model.forward(torch.tensor(X[ii]), torch.tensor(ZT[ii]), pos_ids=pid, **kw)
+        b = symbol_bits(o['logits'][:, -1], torch.tensor(ZT[ti]))
+        for kk in acc: acc[kk].append(b[kk].numpy())
+        pas.append(PASSAGE[ti])
+        if want_h: hs.append(o['h'][:, -1].numpy())
+    out = {kk: np.concatenate(v) for kk, v in acc.items()} | dict(passage=np.concatenate(pas))
+    if want_h: out['h'] = np.concatenate(hs)
+    return out
