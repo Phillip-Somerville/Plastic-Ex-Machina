@@ -1,0 +1,8 @@
+6db4d8c1d3c8cb3a4d4fb269d1f4d8d2dca993badcf2531ab940d75b61fb5790  ../../docs/EXTRACTIVE_PREREGISTRATION.md
+7dbd0754de31e10548344f51304834f3cc8f7e935b9ab1867b4c93515cbd569d  ../../docs/EXTRACTIVE_ADDENDUM_MEMORY.md
+a928aa8e5f37f4abbae9858769f12ae4011176d460bf321d8d5e36d1a02ac16d  extract.py
+100783fb05757dcc94f59e330828002191eaced922e3c321b47aa2b813b2fcb0  gates.py
+caf2cbb7cfb9378ee54428415b7b60f0d3da6ef96bba76a1a31be370d604464b  run_extract.sh
+2c908dc7b5414775d6f33aaf8f819e1f56705fa55f670975659753a412c6dbd1  ../geometry/gcommon.py
+7a096701e4f4e27deff517eef91992f21680f1e181623c34e4dd4cfcbf7392d8  ../../scripts/conservation_check.py
+cec2b920b2ad52328e27aa893e3ab11a875ae7a289cc5963308117594be8cfa8  ../../estate/explore.py

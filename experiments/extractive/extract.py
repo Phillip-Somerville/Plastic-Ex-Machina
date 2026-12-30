@@ -72,18 +72,26 @@ class Index:
             self.symof[lx[o]] = st[o]; self.spell.add(lx[o])
         self.tokens += len(lx); self.passages.append(i)
 class Agg:
-    """Aggregates of one ladder key over the combined evidence: c(w), per-symbol n and t (dense over the K symbols),
-    and totals N (fillers) and T (distinct fillers)."""
-    __slots__ = ('cb', 'ca', 'n', 't', 'N', 'T')
+    """Aggregates of one ladder key over the combined evidence: c(w), per-symbol n and t (sparse dicts keyed by symbol
+    index), and totals N (fillers) and T (distinct fillers). Dense vectors are built only on demand."""
+    __slots__ = ('cb', 'ca', 'n', 't', 'N', 'T', '_dn', '_dt')
     def get(self, w): return self.cb.get(w, 0) + (self.ca.get(w, 0) if self.ca else 0)
-def _dense(counter, symof):
-    n = np.zeros(G.K); t = np.zeros(G.K)
+    def dense(self):
+        if self._dn is None:
+            n = np.zeros(G.K); t = np.zeros(G.K)
+            for i, v in self.n.items(): n[i] = v
+            for i, v in self.t.items(): t[i] = v
+            self._dn, self._dt = n, t
+        return self._dn, self._dt
+def _sparse(counter, symof):
+    n = {}; t = {}
     for w, c in counter.items():
         i = SYM_IX.get(symof(w))
-        if i is not None: n[i] += c; t[i] += 1
+        if i is not None: n[i] = n.get(i, 0) + c; t[i] = t.get(i, 0) + 1
     return n, t
 class View:
-    """Combined evidence: the static training index plus an acquisition index as of a cursor."""
+    """Combined evidence: the static training index plus an acquisition index as of a cursor. The training part of
+    each key is cached as sparse per-symbol aggregates (memory amendment; identical arithmetic)."""
     _base_cache = {}
     def __init__(self, base, acq=None):
         self.base, self.acq = base, acq; self._agg = {}
@@ -97,17 +105,17 @@ class View:
         if k in self._agg: return self._agg[k]
         key = (id(self.base), k); bc = View._base_cache.get(key)
         if bc is None:
-            cb = self.base.c.get(k, {}); n, t = _dense(cb, self.base.symof.get); bc = (cb, n, t, sum(cb.values()), len(cb)); View._base_cache[key] = bc
-        a = Agg(); a.cb, a.n, a.t, a.N, a.T = bc[0], bc[1], bc[2], bc[3], bc[4]; a.ca = None
+            cb = self.base.c.get(k, {}); n, t = _sparse(cb, self.base.symof.get); bc = (cb, n, t, sum(cb.values()), len(cb)); View._base_cache[key] = bc
+        a = Agg(); a.cb, a.n, a.t, a.N, a.T = bc[0], bc[1], bc[2], bc[3], bc[4]; a.ca = None; a._dn = a._dt = None
         ca = self.acq.c.get(k) if self.acq is not None else None
         if ca:
-            a.ca = ca; a.n = a.n.copy(); a.t = a.t.copy(); a.N += sum(ca.values())
+            a.ca = ca; a.n = dict(a.n); a.t = dict(a.t); a.N += sum(ca.values())
             for w, c in ca.items():
                 i = SYM_IX.get(self.symof(w))
-                if i is not None: a.n[i] += c
+                if i is not None: a.n[i] = a.n.get(i, 0) + c
                 if w not in a.cb:
                     a.T += 1
-                    if i is not None: a.t[i] += 1
+                    if i is not None: a.t[i] = a.t.get(i, 0) + 1
         self._agg[k] = a; return a
 
 # ============================================================ probabilities
@@ -115,29 +123,30 @@ SPECIAL_MASK = np.array([special(z) for z in G.SYMS])
 def lit_prob(view, keys, w, z):
     """P(w | z, context) by interpolated absolute discounting down the ladder over a Witten-Bell class base."""
     if special(z): return 1.0
-    zi = SYM_IX[z]; a6 = view.agg(keys[5]); n, t = a6.n[zi], a6.t[zi]
+    zi = SYM_IX[z]; a6 = view.agg(keys[5]); n, t = a6.n.get(zi, 0), a6.t.get(zi, 0)
     p = a6.get(w) / (n + t) if n else 0.0
     for k in reversed(keys[:5]):
-        a = view.agg(k); n_, t_ = a.n[zi], a.t[zi]
+        a = view.agg(k); n_, t_ = a.n.get(zi, 0), a.t.get(zi, 0)
         if n_ == 0: continue
         p = max(a.get(w) - D_ABS, 0) / n_ + D_ABS * t_ / n_ * p
     return p
 def unk_mass(view, keys):
     """U(z): probability of an unknown literal under every symbol z (vector over the K symbols)."""
-    a6 = view.agg(keys[5]); n, t = a6.n, a6.t
+    n, t = view.agg(keys[5]).dense()
     with np.errstate(divide='ignore', invalid='ignore'): U = np.where(n > 0, t / (n + t), 1.0)
     for k in keys[:5]:
         a = view.agg(k)
-        with np.errstate(divide='ignore', invalid='ignore'): U = U * np.where(a.n > 0, D_ABS * a.t / a.n, 1.0)
+        for i, n_ in a.n.items():
+            if n_ > 0: U[i] = U[i] * (D_ABS * a.t[i] / n_)
     U[SPECIAL_MASK] = 0.0
     return U
 def sym_lift(view, keys):
     """p_E(z): the ladder over filler symbols; base = add-0.5 symbol distribution of the evidence (never zero)."""
-    p = view.agg(keys[5]).n + 0.5; p = p / p.sum()
+    p = view.agg(keys[5]).dense()[0] + 0.5; p = p / p.sum()
     for k in reversed(keys[:5]):
         a = view.agg(k)
         if a.N == 0: continue
-        m = a.n; Tn = float((m > 0).sum()); p = np.maximum(m - D_ABS, 0) / a.N + D_ABS * Tn / a.N * p
+        m = a.dense()[0]; Tn = float((m > 0).sum()); p = np.maximum(m - D_ABS, 0) / a.N + D_ABS * Tn / a.N * p
     return p / p.sum()
 def word_prob_only(view, keys, w):
     """Explorer-only P(w | context): word ladder over a Witten-Bell word base; unknown strings spelled."""
@@ -151,11 +160,11 @@ def word_prob_only(view, keys, w):
 def implied_symbol(view, keys, zi):
     """Explorer-only implied symbol mass: sum over the seen literals of class zi of P(w | context), in closed form
     (sum over class members of max(c - D, 0) = n - D t). Unknown-literal mass is left unattributed."""
-    a6 = view.agg(keys[5]); S = a6.n[zi] / (a6.N + a6.T)
+    a6 = view.agg(keys[5]); S = a6.n.get(zi, 0) / (a6.N + a6.T)
     for k in reversed(keys[:5]):
         a = view.agg(k)
         if a.N == 0: continue
-        S = (a.n[zi] - D_ABS * a.t[zi]) / a.N + D_ABS * a.T / a.N * S
+        S = (a.n.get(zi, 0) - D_ABS * a.t.get(zi, 0)) / a.N + D_ABS * a.T / a.N * S
     return S
 def total_bits(view, keys, w, logp_sym):
     """Word bits under log p(z): a literal seen in the evidence -> its unique class; an unseen string -> the marginal
@@ -261,8 +270,8 @@ def main():
         m = G.load(G.FROZEN[seed]); r = {}
         for residual in (True, False):
             tag = 'intact' if residual else 'zeroed'
-            lp = generator_logp(m, fold, residual, targets).astype(np.float64)
-            symb = -lp[np.arange(len(targets)), zt] / LN2
+            lp = generator_logp(m, fold, residual, targets)                    # float32 rows; promoted per use
+            symb = -lp[np.arange(len(targets)), zt].astype(np.float64) / LN2
             if residual:   # Stage A reproduction gate (separate from the all-string accounting)
                 resT = np.array([stagea.stagea_bits(int(g)) for g in gidx])
                 r['stagea_gate'] = dict(word_bits_invocab=float((symb + resT)[invocab].mean()), symbol_bits=float(symb.mean()),
@@ -280,7 +289,7 @@ def main():
                         unrel.add_passage(unrel_order[up]); up += 1
                     Vr = View(train, rel); Vu = View(train, unrel); cur_passage = i
                     ratio = unrel.tokens / rel.tokens if rel.tokens else 1.0
-                w, keys, lpz = words[r_i], keys_all[r_i], lp[r_i]; vol_ratio[r_i] = ratio
+                w, keys, lpz = words[r_i], keys_all[r_i], lp[r_i].astype(np.float64); vol_ratio[r_i] = ratio
                 # C0 all-string (Stage A resolver; same unknown treatment)
                 wid = int(G.X[gidx[r_i]]); g = int(gidx[r_i])
                 if nov[r_i] == 0 and wid != G.UNK and not w in ('<URL>',):
