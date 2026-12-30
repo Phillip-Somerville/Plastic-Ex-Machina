@@ -1,0 +1,194 @@
+{
+ "spr0_intact": {
+  "E2_invocab": [
+   -0.1203,
+   -0.1539,
+   -0.0898
+  ],
+  "E2s_invocab": [
+   -0.1161,
+   -0.1501,
+   -0.0841
+  ],
+  "E3_invocab": [
+   -0.0566,
+   -0.082,
+   -0.0338
+  ],
+  "C3_vs_C4b_invocab": [
+   -0.8458,
+   -0.8841,
+   -0.808
+  ],
+  "E1_invocab": [
+   0.2434,
+   0.2297,
+   0.256
+  ],
+  "acquired_C2_minus_C1": [
+   -55.0853,
+   -60.7531,
+   -49.9824
+  ],
+  "acquired_C2_minus_C2s": [
+   -52.2194,
+   -58.6841,
+   -46.2893
+  ],
+  "explorer_only_acquisition_C4b_minus_C4a": [
+   -0.5594,
+   -0.6966,
+   -0.4284
+  ],
+  "explorer_only_acq_invocab": [
+   -0.2271,
+   -0.2957,
+   -0.1662
+  ],
+  "share_of_E2_from_acquired_literals": 0.74
+ },
+ "spr0_zeroed": {
+  "E2_invocab": [
+   -0.1203,
+   -0.1539,
+   -0.0898
+  ],
+  "E2s_invocab": [
+   -0.1161,
+   -0.1501,
+   -0.0841
+  ],
+  "E3_invocab": [
+   -0.4071,
+   -0.4472,
+   -0.3719
+  ],
+  "C3_vs_C4b_invocab": [
+   -0.7594,
+   -0.7973,
+   -0.7205
+  ],
+  "E1_invocab": [
+   0.2434,
+   0.2297,
+   0.256
+  ],
+  "acquired_C2_minus_C1": [
+   -55.0899,
+   -60.6403,
+   -50.0882
+  ],
+  "acquired_C2_minus_C2s": [
+   -52.2304,
+   -58.6066,
+   -46.3578
+  ],
+  "explorer_only_acquisition_C4b_minus_C4a": [
+   -0.5594,
+   -0.6966,
+   -0.4284
+  ],
+  "explorer_only_acq_invocab": [
+   -0.2271,
+   -0.2957,
+   -0.1662
+  ],
+  "share_of_E2_from_acquired_literals": 0.74
+ },
+ "spr1_intact": {
+  "E2_invocab": [
+   -0.1203,
+   -0.1539,
+   -0.0898
+  ],
+  "E2s_invocab": [
+   -0.1161,
+   -0.1501,
+   -0.0841
+  ],
+  "E3_invocab": [
+   -0.0591,
+   -0.0837,
+   -0.0367
+  ],
+  "C3_vs_C4b_invocab": [
+   -0.8517,
+   -0.8899,
+   -0.8142
+  ],
+  "E1_invocab": [
+   0.2434,
+   0.2297,
+   0.256
+  ],
+  "acquired_C2_minus_C1": [
+   -54.8929,
+   -60.5899,
+   -49.7645
+  ],
+  "acquired_C2_minus_C2s": [
+   -52.0307,
+   -58.4665,
+   -46.0769
+  ],
+  "explorer_only_acquisition_C4b_minus_C4a": [
+   -0.5594,
+   -0.6966,
+   -0.4284
+  ],
+  "explorer_only_acq_invocab": [
+   -0.2271,
+   -0.2957,
+   -0.1662
+  ],
+  "share_of_E2_from_acquired_literals": 0.739
+ },
+ "spr1_zeroed": {
+  "E2_invocab": [
+   -0.1203,
+   -0.1539,
+   -0.0898
+  ],
+  "E2s_invocab": [
+   -0.1161,
+   -0.1501,
+   -0.0841
+  ],
+  "E3_invocab": [
+   -0.4161,
+   -0.4554,
+   -0.3815
+  ],
+  "C3_vs_C4b_invocab": [
+   -0.7477,
+   -0.7848,
+   -0.7091
+  ],
+  "E1_invocab": [
+   0.2434,
+   0.2298,
+   0.256
+  ],
+  "acquired_C2_minus_C1": [
+   -54.8619,
+   -60.4225,
+   -49.8514
+  ],
+  "acquired_C2_minus_C2s": [
+   -52.0088,
+   -58.3757,
+   -46.1405
+  ],
+  "explorer_only_acquisition_C4b_minus_C4a": [
+   -0.5594,
+   -0.6966,
+   -0.4284
+  ],
+  "explorer_only_acq_invocab": [
+   -0.2271,
+   -0.2957,
+   -0.1662
+  ],
+  "share_of_E2_from_acquired_literals": 0.739
+ }
+}
