@@ -71,7 +71,7 @@ def build(name, extra):
         uid = m.ingest('Flarn flarn flarn, said the zorblatt to the toves.', title='u1', source='dialogue:robot')['passage']
     m.ingest('A zorblatt was seen by the toves in the wabe at brillig.', title='e2')
     Q = Query(m); out = dict(lookup={w: (Q.lookup(w)['personal']['counted_occurrences'], Q.lookup(w)['personal']['symbols']) for w in ('toves', 'rath', 'zorblatt', 'quindles', 'flarn', 'the')},
-                             passages={w: [(h['passage'], h['occurrences']) for h in Q.passages_with(w)] for w in ('toves', 'zorblatt')},
+                             passages={w: [(m.per.lit.execute('SELECT literal_sha256 FROM passage WHERE id=?', (h['passage'],)).fetchone()[0], h['occurrences']) for h in Q.passages_with(w)] for w in ('toves', 'zorblatt')},   # by literal checksum: the two estates assign their own passage ids
                              anticipate={c: [(s['symbol'], round(s['generator'], 12), round(s['evidence'], 12), round(s['lifted'], 12), round(s['unseen_literal_conditional'], 12), [(l['literal'], round(l['conditional'], 12)) for l in s['literals']]) for s in AS.anticipate(m, c, require_active=False)['symbols']]
                                          for c in ('A zorblatt was seen by the', 'and the', 'The zorblatt')}, words=Q.capacity()['personal']['word_occurrences'])
     if extra: out['explicit'] = dict(label=Q.passage(mid).get('evidence'), undeclared=Q.passage(uid).get('evidence'), interrogable=Q.lookup('quindles', include_machine_derived=True)['not_evidence']['occurrences'],
