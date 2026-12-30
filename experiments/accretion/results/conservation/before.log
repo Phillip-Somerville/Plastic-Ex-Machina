@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "seconds": 87.3,
+ "checks": {
+  "frozen_estate_files_match_seal": true,
+  "frozen_estate_mismatches": [],
+  "frozen_estate_exact_reconstruction": {
+   "units": 53388,
+   "unit_failures": 0,
+   "passages": 1230,
+   "passage_failures": 0,
+   "postings_equal_recount": true,
+   "ok": true
+  },
+  "iterator_reference_unchanged": true,
+  "compare_baseline": "/home/claude/geometry/conservation/baseline.json",
+  "changed_since_baseline": [],
+  "missing_since_baseline": []
+ }
+}

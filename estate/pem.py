@@ -35,7 +35,10 @@ def main():
     ap.add_argument('--cursor', type=int)
     a = ap.parse_args(); out = None
     if a.cmd == 'anticipate':
-        import anticipate as AN; out = AN.anticipate(machine(), ' '.join(a.args), cursor=a.cursor)
+        import anticipate as AN
+        _on, _e = AN.active()
+        if _e and _e.get('anticipation') == 'substrate': import anticipate_substrate as AN
+        out = AN.anticipate(machine(), ' '.join(a.args), cursor=a.cursor)
     elif a.cmd == 'create-personal':
         from ingest import Machine; Machine.create_personal(a.args[0], os.environ['PEM_EDUCATION']); out = dict(created=a.args[0])
     elif a.cmd == 'ingest':

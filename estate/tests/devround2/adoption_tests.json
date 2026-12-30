@@ -1,0 +1,74 @@
+{
+ "G1 equivalence with Version 0.1 (no teaching)": {
+  "ok": true,
+  "comparisons": 46,
+  "outcomes": {
+   "tie-order only": 10,
+   "identical": 36
+  },
+  "failures": [],
+  "note": "identical includes anticipation ids, evidence revisions and every value; tie-order only is the approved exception 2"
+ },
+ "G2 historical cursor after teaching (approved exception 1)": {
+  "ok": true,
+  "adopted_at_cursor_before_teaching": [
+   "unknown",
+   "NN"
+  ],
+  "adopted_now": [
+   "noun.plant",
+   "NN"
+  ],
+  "version_0_1_at_the_same_cursor": [
+   "noun.plant",
+   "NN"
+  ],
+  "identical_to_v01_before_any_teaching": true,
+  "differs_from_v01_after_teaching": true,
+  "finding_v01_historical_cache": {
+   "cached_result": [
+    "unknown",
+    "NN"
+   ],
+   "uncached_result": [
+    "noun.plant",
+    "NN"
+   ],
+   "note": "Version 0.1 keys its historical cache without symbols, so the same query gives the pre-teaching or post-teaching symbols depending on what is cached"
+  }
+ },
+ "G3 historical reproducibility through teaching, eviction, export and restore": {
+  "ok": true,
+  "before_teaching_equals_after": true,
+  "after_eviction": true,
+  "after_export_and_restore_in_place": true,
+  "restored_elsewhere": {
+   "same_symbols_and_values": true,
+   "estate_identity_differs": true,
+   "note": "a restored copy at another path is a different estate identity by design; its values are identical"
+  },
+  "anticipation_id": "18a92f0a15651e2d"
+ },
+ "G2b current cursor after teaching: same evidence, symbol-bound revision": {
+  "ok": true,
+  "values_equal": true,
+  "revision_differs": true,
+  "note": "after a reassignment the adopted evidence revision binds the symbols, so the anticipation id records which symbols were used"
+ },
+ "G4 deterministic tie order (approved exception 2)": {
+  "ok": true,
+  "hash_seeds": [
+   1,
+   2,
+   3
+  ],
+  "identical": true,
+  "contexts": 8,
+  "top_literals": 40
+ },
+ "G5 nothing written; designation unchanged": {
+  "ok": true,
+  "operational_designation_unchanged": true
+ },
+ "all_pass": true
+}

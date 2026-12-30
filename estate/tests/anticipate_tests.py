@@ -7,7 +7,9 @@ WORK, OUTJ = sys.argv[1:3]; os.makedirs(WORK, exist_ok=False)
 NL = '/home/claude/stageA/nltk_data'; GEN1 = '/home/claude/estates/education-gen1'; GEN2 = '/home/claude/estates/education-gen2'; OPD = '/home/claude/estates/OPERATIONAL.json'
 import nltk; nltk.data.path.insert(0, NL)
 import numpy as np
-import generation as GEN, anticipate as AN, explore as EX, estate_io as IO
+import importlib, generation as GEN, explore as EX, estate_io as IO
+AN = importlib.import_module(os.environ.get('PEM_AN_MODULE', 'anticipate'))   # 'anticipate_substrate' for the adoption run
+IMPL = 'substrate' if AN.__name__ == 'anticipate_substrate' else None
 from ingest import Machine, start_conversation, record_turn, designate as conserve_turn
 R = {}
 def done(k, ok, **kw): R[k] = dict(ok=bool(ok), **kw); print(k, 'PASS' if ok else 'FAIL', json.dumps(kw, default=str)[:260], flush=True)
@@ -128,22 +130,22 @@ done('A9 provenance; machine output excluded; support never invented', all(k in 
 # ---------------------------------------------------------------- A10 activation and rollback drill (scratch designation only)
 D = f'{WORK}/DESIGNATION.json'; steps = []
 def st(name, res): steps.append((name, res['kind'], res.get('provenance', {}).get('anticipation_id', '')[:12]))
-GEN.designate(GEN2, 'drill: gen2, stage 5 off', path=D, reciprocal='off'); st('off', AN.anticipate(m, ctxs[2], designation=D))
-GEN.designate(GEN2, 'drill: stage 5 on', path=D, reciprocal='on'); on1 = AN.anticipate(m, ctxs[2], designation=D, cursor=e2); st('on', on1)
+GEN.designate(GEN2, 'drill: gen2, stage 5 off', path=D, anticipation=IMPL, reciprocal='off'); st('off', AN.anticipate(m, ctxs[2], designation=D))
+GEN.designate(GEN2, 'drill: stage 5 on', path=D, anticipation=IMPL, reciprocal='on'); on1 = AN.anticipate(m, ctxs[2], designation=D, cursor=e2); st('on', on1)
 m.ingest("At first light the herons rose over the marsh and flew towards the river.", title='p5'); st('on after ingest', AN.anticipate(m, ctxs[2], designation=D))
-GEN.designate(GEN2, 'drill: stage 5 off', path=D, reciprocal='off'); st('off again', AN.anticipate(m, ctxs[2], designation=D))
-GEN.designate(GEN2, 'drill: stage 5 on again', path=D, reciprocal='on'); on2 = AN.anticipate(m, ctxs[2], designation=D, cursor=e2); st('on again', on2)
-GEN.designate(GEN1, 'drill: rollback to gen1 (SPR)', path=D, reciprocal='on'); rb = AN.active(D)[0]; st('gen1 rollback', AN.anticipate(m, ctxs[2], designation=D))
+GEN.designate(GEN2, 'drill: stage 5 off', path=D, anticipation=IMPL, reciprocal='off'); st('off again', AN.anticipate(m, ctxs[2], designation=D))
+GEN.designate(GEN2, 'drill: stage 5 on again', path=D, anticipation=IMPL, reciprocal='on'); on2 = AN.anticipate(m, ctxs[2], designation=D, cursor=e2); st('on again', on2)
+GEN.designate(GEN1, 'drill: rollback to gen1 (SPR)', path=D, anticipation=IMPL, reciprocal='on'); rb = AN.active(D)[0]; st('gen1 rollback', AN.anticipate(m, ctxs[2], designation=D))
 entries = json.load(open(D))['designations']
 env = dict(os.environ, PEM_DESIGNATION=D, PEM_EDUCATION=GEN2, PEM_PERSONAL=S, PEM_NLTK=NL, PEM_MODEL='operational')
-GEN.designate(GEN2, 'drill: surfaces on', path=D, reciprocal='on')
+GEN.designate(GEN2, 'drill: surfaces on', path=D, anticipation=IMPL, reciprocal='on')
 cli_on = subprocess.run([sys.executable, os.path.join(EST, 'pem.py'), 'anticipate', ctxs[0]], env=env, capture_output=True, text=True, timeout=900)
 cli_off = subprocess.run([sys.executable, os.path.join(EST, 'pem.py'), 'anticipate', ctxs[0]], env=dict(env, PEM_DESIGNATION=OPD), capture_output=True, text=True, timeout=900)
 kind = lambda p: (json.loads(p.stdout[p.stdout.index('{'):]).get('kind') if '{' in p.stdout else p.stderr[-200:])
 done('A10 activation, rollback and surfaces (scratch designation)',
      [k for _, k, _ in steps] == ['abstained', 'prospective', 'prospective', 'abstained', 'prospective', 'abstained'] and B(on1) == B(on2) and not rb
-     and kind(cli_on) == 'prospective' and kind(cli_off) == 'abstained' and sha(OPD) == op0 and len(entries) == 5 and json.load(open(D))['designations'][:5] == entries and len(json.load(open(D))['designations']) == 6,
+     and kind(cli_on) == 'prospective' and kind(cli_off) == ('prospective' if AN.active(OPD)[0] else 'abstained') and sha(OPD) == op0 and len(entries) == 5 and json.load(open(D))['designations'][:5] == entries and len(json.load(open(D))['designations']) == 6,
      steps=steps, same_cursor_output_identical_after_off_on=B(on1) == B(on2), gen1_rollback_disables=not rb,
-     cli=dict(scratch_on=kind(cli_on), operational=kind(cli_off)), operational_designation_unchanged=sha(OPD) == op0, append_only_entries=dict(before_surfaces=len(entries), after=len(json.load(open(D))['designations']), earlier_unchanged=json.load(open(D))['designations'][:5] == entries))
+     cli=dict(scratch_on=kind(cli_on), operational=kind(cli_off), operational_designation_active=AN.active(OPD)[0]), operational_designation_unchanged=sha(OPD) == op0, append_only_entries=dict(before_surfaces=len(entries), after=len(json.load(open(D))['designations']), earlier_unchanged=json.load(open(D))['designations'][:5] == entries))
 R['all_pass'] = all(v['ok'] for v in R.values() if isinstance(v, dict) and 'ok' in v)
 json.dump(R, open(OUTJ, 'w'), indent=1, default=str); print('ALL PASS' if R['all_pass'] else 'FAILURES')

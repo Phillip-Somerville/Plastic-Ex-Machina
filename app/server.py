@@ -297,15 +297,22 @@ def turns():
         return ok(kind='faithful', turns=[dict(id=r[0], conversation=r[1], ordinal=r[2], speaker=r[3], mode=r[4], text=r[5][:400], abstained=bool(r[6]), at=r[7]) for r in rows])
 
 # ------------------------------------------------------------------ stage 5 anticipation (read-only; abstains unless the designation activates it)
-import anticipate as AN
+import anticipate as AN0
+def AN_impl():
+    """Anticipation implementation named by the current designation entry: 'substrate' selects the adopted path
+    (estate/anticipate_substrate.py); absent means Version 0.1 (estate/anticipate.py), unchanged."""
+    on, entry = AN0.active()
+    if entry and entry.get('anticipation') == 'substrate':
+        import anticipate_substrate as A; return A
+    return AN0
 @app.get('/api/anticipate/status')
 def anticipate_status():
-    on, entry = AN.active(); return ok(active=on, designation=entry, configuration_sha256=AN.CONFIG_HASH, label=AN.LABEL)
+    AN = AN_impl(); on, entry = AN.active(); return ok(active=on, designation=entry, configuration_sha256=AN.CONFIG_HASH, label=AN.LABEL)
 @app.post('/api/anticipate')
 def anticipate_route():
     d = request.get_json() or {}
     with LOCK:
-        return ok(**AN.anticipate(M, d.get('context', ''), top_symbols=int(d.get('top_symbols', 5)), top_literals=int(d.get('top_literals', 8)), cursor=d.get('cursor')))
+        return ok(**AN_impl().anticipate(M, d.get('context', ''), top_symbols=int(d.get('top_symbols', 5)), top_literals=int(d.get('top_literals', 8)), cursor=d.get('cursor')))
 
 @app.post('/api/external')
 def external():

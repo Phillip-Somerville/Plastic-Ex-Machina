@@ -1,0 +1,38 @@
+{
+ "get_routes": {
+  "/": true,
+  "/api/status": true,
+  "/api/questions": true,
+  "/api/symbols": true,
+  "/api/associate?word=toves": true,
+  "/api/associate?word=rath": true,
+  "/api/passages?estate=personal": true,
+  "/api/passages?estate=education&q=heron": true,
+  "/api/passage/a05a05d3-3ad7-4601-b352-6f977142f2af": true,
+  "/api/history/a05a05d3-3ad7-4601-b352-6f977142f2af": true,
+  "/api/unit?form=toves": true,
+  "/api/capacity": true,
+  "/api/verify": true,
+  "/api/turns": true,
+  "/api/anticipate/status": true
+ },
+ "all_get_routes_identical": true,
+ "anticipate": {
+  "\u2019Twas brillig, and the slithy": {
+   "bytes_identical": false,
+   "identical_excluding_state": false
+  },
+  "A rath is a sort of green": {
+   "bytes_identical": false,
+   "identical_excluding_state": false
+  },
+  "The farmer fed the green": {
+   "bytes_identical": false,
+   "identical_excluding_state": false
+  },
+  "Beware the": {
+   "bytes_identical": false,
+   "identical_excluding_state": false
+  }
+ }
+}

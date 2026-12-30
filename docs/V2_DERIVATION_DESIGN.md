@@ -83,3 +83,50 @@ v2 applies the corpus formula detector to personal text too, so both rules deriv
 - Quote tokens excluded from ladder contexts by default.
 - The elision list.
 - Whether v2 adopts the formula detector now (A5), or later.
+
+## Implementation and engineering results (isolated)
+
+`estate/derive_v2.py` writes `derived_v2.sqlite` beside an estate (tables `derivation`, `token`, `posting_v2`) and refuses to overwrite.
+
+**Tokenisation.** The literal is tokenised directly, with exact spans (start, end) into the literal. Each token carries `exact`, `form` (v1-style surface) and `norm` as separate fields.
+
+**Quote resolution.** Every resolved quote gets a certainty (certain, probable, ambiguous, unmatched) and a reason.
+- An opening quote must not be attached to a preceding token.
+- A quote attached to a mark closes an open quote, and is otherwise unmatched.
+- A word-final quote closes an open quote. This is ambiguous if the word ends in s.
+- Otherwise a word-final quote is a plural possessive after s (probable) or an elision after -in (ambiguous). Anything else is an unmatched close.
+- Opening quotes that are never closed are marked unmatched.
+
+**Other rules.**
+- Elision list: twas, tis, twere, twould, twill, em, gainst, neath, tween, til, cause.
+- Quote tokens become punctuation symbols and are left out of ladder contexts by default.
+- Normalised identity is lexical only. Nothing in v2 asserts semantic equivalence.
+
+### Seven acceptance tests
+
+All pass (`estate/tests/devround2/derive_v2_tests.json`).
+
+| Test | Result |
+|---|---|
+| T1: fixtures | 13 pass: ambiguous straight apostrophes, unmatched and nested quotes, contractions, elisions, singular and plural possessives. The contraction expectation was corrected to v1's own split (do + n't) |
+| T2: Humpty Dumpty correction | Explained words become plain lexemes (brillig, slithy, toves, borogove, rath, …) with no stray quote lexemes. v1 still holds `brillig'` etc., unchanged. Closing quotes: 49 certain, 3 ambiguous. No claim is made beyond this passage |
+| T3: span alignment, full education estate | 1,527,747 tokens, 0 span mismatches. Untokenised material is dashes, brackets, digits and text inside skipped notes |
+| T4: v1 untouched | v1 files byte-identical in the personal estate and the education copy, and equal to the gen2 seal |
+| T5: v1 behaviour | Substrate and Arm A anticipation unchanged |
+| T6: separate populations | Counted separately: v1 personal 742 tokens and v2 742 (108 quote tokens excluded); training v1 1,117,924 and v2 1,197,712. No double counting |
+| T7: rebuild | `derived_v2` rebuilds identically and equals a recount |
+
+The education copy's `derived_v2.sqlite` is 281.6 MB.
+
+### Proposed gen3 migration (not built)
+
+- **Contents:** gen2's files copied byte for byte, plus `derived_v2.sqlite`.
+- **Seal:** gen3 has its own seal. It records the derivation and classifier versions and the literal-store sha.
+- **Arm A** stays on v1 only.
+- **Designating gen3** needs separate acceptance.
+
+### Open decisions
+
+- The formula detector (A5).
+- Whether to extend the elision list.
+- Whether quote tokens should ever enter ladder contexts.

@@ -1,0 +1,135 @@
+{
+ "T1 quotation fixtures": {
+  "ok": true,
+  "cases": 13,
+  "failed": []
+ },
+ "T2 Humpty Dumpty quotation correction": {
+  "ok": true,
+  "explained_words_as_plain_lexemes": {
+   "brillig": 2,
+   "slithy": 3,
+   "lithe": 2,
+   "toves": 3,
+   "gyre": 3,
+   "gimble": 3,
+   "wabe": 3,
+   "mimsy": 2,
+   "borogove": 1,
+   "rath": 1,
+   "mome": 3,
+   "outgrabe": 2,
+   "outgrabing": 1,
+   "miserable": 1
+  },
+  "stray_quote_lexemes": [],
+  "v1_unchanged_still_has": [
+   "borogove'",
+   "brillig'",
+   "gimble'",
+   "gyre'",
+   "lithe'",
+   "mimsy'",
+   "miserable'",
+   "mome'",
+   "outgrabe'",
+   "outgrabing'",
+   "rath'",
+   "slithy'",
+   "toves'",
+   "wabe'"
+  ],
+  "explained_words_shared_with_the_poem": {
+   "v1": [
+    "brillig",
+    "gimble",
+    "gyre",
+    "mimsy",
+    "mome",
+    "outgrabe",
+    "slithy",
+    "toves",
+    "wabe"
+   ],
+   "v2": [
+    "brillig",
+    "gimble",
+    "gyre",
+    "mimsy",
+    "mome",
+    "outgrabe",
+    "slithy",
+    "toves",
+    "wabe"
+   ]
+  },
+  "closing_quote_certainty": {
+   "certain": 49,
+   "ambiguous": 3
+  },
+  "note": "lexical identity only: a shared lexeme is not semantic generalisation, and none is claimed"
+ },
+ "T3 exact alignment with conserved literal spans": {
+  "ok": true,
+  "tokens": 1527747,
+  "span_mismatches": 0,
+  "untokenised_non_whitespace_by_class": {
+   "dash": 20581,
+   "bracket": 21120,
+   "other": 57005,
+   "digit": 785,
+   "letter": 4253
+  },
+  "note": "every token reproduces its exact form from the conserved literal, in order; characters not tokenised (dashes, brackets, skipped notes, other symbols) are reported, not hidden"
+ },
+ "T4 v1 stores byte-identical before and after v2": {
+  "ok": true,
+  "personal": {
+   "literal.sqlite": "f1ff893012f813030c6dfef98e37ff9c2bf53bc980cc2c8f0194910d27052779",
+   "associative.sqlite": "3dbc2bd4ddd1cf48d37d0c361458c41492f2e8edb7e10c18241923cb550298f7"
+  },
+  "education_copy": {
+   "literal.sqlite": "9ec70b386a140411fe08bc58196fb1e14d51f9ec276f1863779e47cd00349f7b",
+   "associative.sqlite": "d8396f4d476af440981ff1e715bb1e409d60d2b9021dde89c55e573df8fa5ac4"
+  },
+  "gen2_reference": {
+   "literal.sqlite": "9ec70b386a140411fe08bc58196fb1e14d51f9ec276f1863779e47cd00349f7b",
+   "associative.sqlite": "d8396f4d476af440981ff1e715bb1e409d60d2b9021dde89c55e573df8fa5ac4"
+  }
+ },
+ "T5 v1 substrate and Arm A anticipation unchanged by v2": {
+  "ok": true,
+  "contexts": 3,
+  "note": "the sealed-array reproduction (gate A1) is rerun in the operational adoption suite on the final code"
+ },
+ "T6 independent v1 and v2 evidence populations": {
+  "ok": true,
+  "v1_personal_tokens": 742,
+  "v2_personal_tokens": 742,
+  "v2_quote_tokens_excluded_from_contexts": 108,
+  "v1_training_tokens": 1117924,
+  "v2_training_tokens": 1197712,
+  "v1_query_reproducible": true,
+  "rath_seen": {
+   "v1": false,
+   "v2": true
+  },
+  "note": "v1 and v2 indices are built from different files and never merged; each derivation is named in its record"
+ },
+ "T7 derived_v2 rebuilds exactly from the literal layer": {
+  "ok": true,
+  "tokens": 841,
+  "postings": 858,
+  "tables_identical": true,
+  "postings_equal_recount": true,
+  "education_copy": {
+   "passages": 1230,
+   "file": "/home/claude/devB/v2/education-copy/derived_v2.sqlite"
+  },
+  "personal": {
+   "passages": 2,
+   "file": "/home/claude/devB/v2/personal/derived_v2.sqlite"
+  }
+ },
+ "all_pass": true
+}

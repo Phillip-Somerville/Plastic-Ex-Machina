@@ -1,0 +1,38 @@
+{
+ "\u2019Twas brillig, and the slithy": {
+  "provenance_fields_differing": [
+   "anticipation_id",
+   "evidence",
+   "evidence.estate_identity"
+  ],
+  "identical_apart_from_estate_identity_and_id": false,
+  "symbols_tie_order_or_identical": true
+ },
+ "A rath is a sort of green": {
+  "provenance_fields_differing": [
+   "anticipation_id",
+   "evidence",
+   "evidence.estate_identity"
+  ],
+  "identical_apart_from_estate_identity_and_id": true,
+  "symbols_tie_order_or_identical": true
+ },
+ "The farmer fed the green": {
+  "provenance_fields_differing": [
+   "anticipation_id",
+   "evidence",
+   "evidence.estate_identity"
+  ],
+  "identical_apart_from_estate_identity_and_id": true,
+  "symbols_tie_order_or_identical": true
+ },
+ "Beware the": {
+  "provenance_fields_differing": [
+   "anticipation_id",
+   "evidence",
+   "evidence.estate_identity"
+  ],
+  "identical_apart_from_estate_identity_and_id": true,
+  "symbols_tie_order_or_identical": true
+ }
+}
