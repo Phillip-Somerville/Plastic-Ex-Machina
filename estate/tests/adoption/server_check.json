@@ -1,0 +1,31 @@
+{
+ "status": null,
+ "status_state": null,
+ "anticipate_kind": "prospective",
+ "implementation": "substrate (pem-substrate/1) with Arm A through pem-faculty/1",
+ "top": [
+  [
+   "noun.artifact/NNS",
+   0.1165
+  ],
+  [
+   "noun.animal/NN",
+   0.3624
+  ],
+  [
+   "noun.object/NN",
+   0.104
+  ]
+ ],
+ "value_field": "evidence",
+ "evidence": {
+  "cursor": 6,
+  "education_training_passages": 956,
+  "estate_identity": "336ad367db7d2a2231847104c572898986c1e126a0cac124302c0173182b3169",
+  "evidence_revision": "8fad694276c1648482ac959213990f0e786c7a6aed600d019f12990b23e63a3a",
+  "machine_derived_excluded": 0,
+  "passages": 2
+ },
+ "recall_results": 2,
+ "verify": null
+}

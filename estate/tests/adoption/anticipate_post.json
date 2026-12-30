@@ -1,0 +1,157 @@
+{
+ "A1 code identity with the sealed resolver and lift": {
+  "ok": true,
+  "core_text_identical_after_listed_substitutions": true,
+  "constants": {
+   "alphabet": true,
+   "symbols": true,
+   "LQ": true,
+   "NCP": true,
+   "D": true,
+   "lam": true
+  },
+  "max_abs_difference_vs_sealed": {
+   "C1": 0.0,
+   "C2": 0.0,
+   "C2s": 0.0,
+   "C3": 0.0,
+   "sym_C3": 0.0
+  },
+  "training_passages": 956,
+  "core_sha256": "1e14e387e8a09afec1974f037e5c8775dabdde8b5b36e53a10cfc79ec795d2a3"
+ },
+ "A2 boundary-complete availability (?w) through the explorer": {
+  "ok": true,
+  "literals": 28,
+  "cases": [
+   {
+    "form": "brennick",
+    "occurrences": 2,
+    "constrained_slot": 2,
+    "previous_probe": 2,
+    "case": "mid-paragraph"
+   },
+   {
+    "form": "mellowfane",
+    "occurrences": 1,
+    "constrained_slot": 1,
+    "previous_probe": 0,
+    "case": "passage-final"
+   },
+   {
+    "form": "quillmarsh",
+    "occurrences": 1,
+    "constrained_slot": 1,
+    "previous_probe": 1,
+    "case": "paragraph-initial (passage-initial)"
+   },
+   {
+    "form": "tavrolin",
+    "occurrences": 1,
+    "constrained_slot": 1,
+    "previous_probe": 0,
+    "case": "paragraph-final"
+   },
+   {
+    "form": "zorvanth",
+    "occurrences": 1,
+    "constrained_slot": 1,
+    "previous_probe": 0,
+    "case": "single-token paragraph"
+   }
+  ],
+  "previous_probe_misses": 3
+ },
+ "A3 immediate evidential update to extraction": {
+  "ok": true,
+  "delta_equals_passage_contributions": true,
+  "earlier_counts_unchanged": true,
+  "incremental_equals_rebuild": true,
+  "index": "incremental"
+ },
+ "A4 immediate update to the symbolic lift": {
+  "ok": true,
+  "equals_rebuild_after": true,
+  "equals_rebuild_before": true,
+  "contexts_changed_by_ingest": 3
+ },
+ "A5 historical cursor integrity": {
+  "ok": true,
+  "identical_after_later_ingests": true,
+  "admitted": 1,
+  "cursor": 4,
+  "anticipation_id": "6159380e24551a95"
+ },
+ "A6 cache invalidation and estate identity": {
+  "ok": true,
+  "no_cross_estate_contamination": true,
+  "restored_older_revision_at_same_path_rebuilt": true,
+  "restored_passages": 1,
+  "seal_keyed_base": true,
+  "revision_after_new_ingest_differs": true
+ },
+ "A7 anticipation writes nothing": {
+  "ok": true,
+  "estates_unchanged": true,
+  "seals_unchanged": true,
+  "designation_unchanged": true
+ },
+ "A9 provenance; machine output excluded; support never invented": {
+  "ok": true,
+  "machine_turn_conserved_as_passage": true,
+  "fields": true,
+  "machine_turn_excluded": 1,
+  "literals_checked": 1353,
+  "smoothed_marked": 67,
+  "attested_counts_true": true
+ },
+ "A10 activation, rollback and surfaces (scratch designation)": {
+  "ok": true,
+  "steps": [
+   [
+    "off",
+    "abstained",
+    ""
+   ],
+   [
+    "on",
+    "prospective",
+    "aae4cbd8edc2"
+   ],
+   [
+    "on after ingest",
+    "prospective",
+    "28e798fa596a"
+   ],
+   [
+    "off again",
+    "abstained",
+    ""
+   ],
+   [
+    "on again",
+    "prospective",
+    "aae4cbd8edc2"
+   ],
+   [
+    "gen1 rollback",
+    "abstained",
+    ""
+   ]
+  ],
+  "same_cursor_output_identical_after_off_on": true,
+  "gen1_rollback_disables": true,
+  "cli": {
+   "scratch_on": "prospective",
+   "operational": "prospective",
+   "operational_designation_active": true
+  },
+  "operational_designation_unchanged": true,
+  "append_only_entries": {
+   "before_surfaces": 5,
+   "after": 6,
+   "earlier_unchanged": true
+  }
+ },
+ "all_pass": true
+}

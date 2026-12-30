@@ -1,0 +1,1009 @@
+{
+ "kind": "prospective",
+ "symbols": [
+  {
+   "symbol": "noun.artifact/NNS",
+   "generator": 0.016974871178561106,
+   "evidence": 0.11653928861550175,
+   "lifted": 0.0868286322725597,
+   "unseen_literal_conditional": 0.0009873852502513825,
+   "literals": [
+    {
+     "literal": "gables",
+     "conditional": 0.9145987127480582,
+     "overall": 0.0794133553061576,
+     "attested": [
+      {
+       "level": 2,
+       "context": [
+        "of",
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 3,
+       "context": [
+        [
+         "fn.role",
+         "IN"
+        ],
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 7,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 7,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "plants",
+     "conditional": 0.04668193755589692,
+     "overall": 0.004053328789811568,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 6,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 9,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "cells",
+     "conditional": 0.0025197898995458364,
+     "overall": 0.00021878991059177556,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 46,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "walls",
+     "conditional": 0.00249894446529273,
+     "overall": 0.00021697993004645078,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 6,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "ways",
+     "conditional": 0.0023483918507071345,
+     "overall": 0.0002039076524369257,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 49,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "gloves",
+     "conditional": 0.002321226541707866,
+     "overall": 0.00020154892581125778,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 3,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "filters",
+     "conditional": 0.002220514642138494,
+     "overall": 0.0001928042493180778,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 1,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "pieces",
+     "conditional": 0.0015275441833752163,
+     "overall": 0.00013263457217837417,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 30,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    }
+   ]
+  },
+  {
+   "symbol": "noun.animal/NN",
+   "generator": 0.005097786852761535,
+   "evidence": 0.36244806386815714,
+   "lifted": 0.08391454878381269,
+   "unseen_literal_conditional": 0.0033174928643588323,
+   "literals": [
+    {
+     "literal": "pig",
+     "conditional": 0.4228375511742515,
+     "overall": 0.03548222231563962,
+     "attested": [
+      {
+       "level": 1,
+       "context": [
+        "sort",
+        "of",
+        "green"
+       ],
+       "education_training": 0,
+       "personal": 1
+      },
+      {
+       "level": 2,
+       "context": [
+        "of",
+        "green"
+       ],
+       "education_training": 0,
+       "personal": 1
+      },
+      {
+       "level": 3,
+       "context": [
+        [
+         "fn.role",
+         "IN"
+        ],
+        "green"
+       ],
+       "education_training": 0,
+       "personal": 1
+      },
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 0,
+       "personal": 1
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 1,
+       "personal": 1
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "algae",
+     "conditional": 0.3389749949084869,
+     "overall": 0.028444933746740883,
+     "attested": [
+      {
+       "level": 2,
+       "context": [
+        "of",
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 3,
+       "context": [
+        [
+         "fn.role",
+         "IN"
+        ],
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 6,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 12,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "alga",
+     "conditional": 0.07390987262252564,
+     "overall": 0.00620211361178831,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 3,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 3,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "chrysalis",
+     "conditional": 0.04107763373638028,
+     "overall": 0.0034470111000950727,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 2,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "queen",
+     "conditional": 0.008560103096818534,
+     "overall": 0.0007183171889124449,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 21,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "flycatcher",
+     "conditional": 0.008213393311350424,
+     "overall": 0.000689223193705956,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 1,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "bird",
+     "conditional": 0.007554126346926193,
+     "overall": 0.0006339011038582228,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 19,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "horse",
+     "conditional": 0.007362117113619252,
+     "overall": 0.000617788735682945,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 19,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    }
+   ]
+  },
+  {
+   "symbol": "noun.object/NN",
+   "generator": 0.008757114589801133,
+   "evidence": 0.10404948072328621,
+   "lifted": 0.05892831323425806,
+   "unseen_literal_conditional": 0.0003154512888372327,
+   "literals": [
+    {
+     "literal": "turf",
+     "conditional": 0.8888055985710528,
+     "overall": 0.05237581471695723,
+     "attested": [
+      {
+       "level": 2,
+       "context": [
+        "of",
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 3,
+       "context": [
+        [
+         "fn.role",
+         "IN"
+        ],
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 2,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "sea",
+     "conditional": 0.033652280218877034,
+     "overall": 0.0019830721097850125,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 41,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "world",
+     "conditional": 0.010292069116060136,
+     "overall": 0.0006064942726998252,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 96,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "hole",
+     "conditional": 0.0073052829248647245,
+     "overall": 0.0004304880004613054,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 72,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "hill",
+     "conditional": 0.006787834392779649,
+     "overall": 0.000399995631279989,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 9,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "promontory",
+     "conditional": 0.0059870612258119404,
+     "overall": 0.00035280741926732703,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 2,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "land",
+     "conditional": 0.003418556091832433,
+     "overall": 0.00020144974418838266,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 32,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "ground",
+     "conditional": 0.0028502207166395278,
+     "overall": 0.0001679586991769056,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 25,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    }
+   ]
+  },
+  {
+   "symbol": "noun.substance/NN",
+   "generator": 0.029164914599374196,
+   "evidence": 0.025479665414549112,
+   "lifted": 0.05321704431115097,
+   "unseen_literal_conditional": 0.002996909078064394,
+   "literals": [
+    {
+     "literal": "marble",
+     "conditional": 0.4662694568482417,
+     "overall": 0.024813482346029175,
+     "attested": [
+      {
+       "level": 2,
+       "context": [
+        "of",
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 3,
+       "context": [
+        [
+         "fn.role",
+         "IN"
+        ],
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 2,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "water",
+     "conditional": 0.09207858932744167,
+     "overall": 0.004900150368346737,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 127,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "gas",
+     "conditional": 0.039986278433904524,
+     "overall": 0.0021279515512551174,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 24,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "pigment",
+     "conditional": 0.02923118563681003,
+     "overall": 0.0015555973013015993,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 3,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "coal",
+     "conditional": 0.028990785462789416,
+     "overall": 0.0015428039145883358,
+     "attested": [
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 1,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 2,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "air",
+     "conditional": 0.019954797875770768,
+     "overall": 0.0010619353627749541,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 40,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "acid",
+     "conditional": 0.017762061159689275,
+     "overall": 0.0009452443957925577,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 37,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    },
+    {
+     "literal": "material",
+     "conditional": 0.016904403981472277,
+     "overall": 0.0008996024157356071,
+     "attested": [
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 35,
+       "personal": 0
+      }
+     ],
+     "support": "attested in this context"
+    }
+   ]
+  },
+  {
+   "symbol": "punct/.",
+   "generator": 0.006550071558031191,
+   "evidence": 0.10827556524357194,
+   "lifted": 0.051989038701676746,
+   "unseen_literal_conditional": 0.0,
+   "literals": [
+    {
+     "literal": ".",
+     "conditional": 1.0,
+     "overall": 0.051989038701676746,
+     "attested": [
+      {
+       "level": 2,
+       "context": [
+        "of",
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 3,
+       "context": [
+        [
+         "fn.role",
+         "IN"
+        ],
+        "green"
+       ],
+       "education_training": 2,
+       "personal": 0
+      },
+      {
+       "level": 4,
+       "context": [
+        "green"
+       ],
+       "education_training": 8,
+       "personal": 0
+      },
+      {
+       "level": 5,
+       "context": [
+        [
+         "adj.all",
+         "JJ"
+        ]
+       ],
+       "education_training": 2635,
+       "personal": 1
+      }
+     ],
+     "support": "attested in this context"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "label": "prospective, derived (not recall); live route productive, equivalence to admission not established",
+  "generation": "education-gen2",
+  "generation_seal_sha256": "3fbb68eca4a6742e1fe7da7002b27e1a42a14d31029fc49f756ee4d043e76c93",
+  "generator": "sym_type_s0_n3000",
+  "generator_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+  "configuration_sha256": "c92f118b483706374a898bfdb26636caf45e12c7f86f75796846a07584355481",
+  "context_tokens": [
+   "a",
+   "rath",
+   "is",
+   "a",
+   "sort",
+   "of",
+   "green"
+  ],
+  "evidence": {
+   "education_training_passages": 956,
+   "estate_identity": "e32ba5a70f9ebda41d0201a34b8acabc854e715cd7c7c5262caf1d6b0c2ca482",
+   "evidence_revision": "8fad694276c1648482ac959213990f0e786c7a6aed600d019f12990b23e63a3a",
+   "passages": 2,
+   "machine_derived_excluded": 0,
+   "cursor": 6
+  },
+  "anticipation_id": "42985f5855e7e483056515987257595c3b62877d09591b94816d9f4531f19c3d"
+ },
+ "state": {
+  "designation": {
+   "at": "2026-12-30T23:13:48+0000",
+   "reciprocal": "on"
+  },
+  "index": "rebuilt",
+  "estate_revision_now": "a3281346d4f38214ca4831b4f11a065bcd94bb9040334ac2382242165bfe2322",
+  "implementation": "substrate (pem-substrate/1) with Arm A through pem-faculty/1"
+ },
+ "note": "conditional = P(literal | symbol, context); overall = P(symbol) x conditional; attested = conserved counts at each context level (education training, personal before the cursor). A literal without attested support in this context is a smoothed inference, not an occurrence."
+}
