@@ -1,0 +1,206 @@
+{
+ "rule": "Registered selection of fresh material for live-ingestion Part II (deterministic; selection only, no scoring).\nRule: Project Gutenberg English Text items, LoCC PR or PS, subject containing 'Fiction', a single named author;\nexcluding every PEM source and every author of one (corpus/register.json), and every work and author among the\nmorphic study's 130 candidates (read once, only to exclude them, preserving that study's independence); one work per\nauthor; ordered by sha256('pem-live-2026-12-30:' + id). Candidates are taken in that order (spares replace fetch or\nlength failures, in order): the first 6 usable works are RELEVANT, the next 6 UNRELATED, the next 2 DRY-RUN (used only\nby the engineering checks).\nUsage: python3 select_fresh.py CATALOG_CSV PEM_REGISTER MORPHIC_CANDIDATES OUT_JSON",
+ "eligible": 6543,
+ "candidates": [
+  {
+   "id": 55979,
+   "author": "Jackson, William H.",
+   "title": "Life and Confession of Sophia Hamilton Who was Tried, Condemned and Sentenced to be Hung, at Montreal, L. C. on the 4th of August, 1845, for the Perpetration of the Most Shocking Murders and Daring Robberies Perhaps Recorded in the Annals of Crime"
+  },
+  {
+   "id": 60664,
+   "author": "Leiber, Fritz, 1910-1992",
+   "title": "Pipe Dream"
+  },
+  {
+   "id": 73709,
+   "author": "Pick, Harry",
+   "title": "Next year"
+  },
+  {
+   "id": 18489,
+   "author": "Richmond, Grace S. (Grace Smith), 1866-1959",
+   "title": "A Court of Inquiry"
+  },
+  {
+   "id": 70023,
+   "author": "Stephens, Ann S. (Ann Sophia), 1810-1886",
+   "title": "The reigning belle"
+  },
+  {
+   "id": 41790,
+   "author": "Jackson, Charles Ross, 1867-1915",
+   "title": "Quintus Oakes: A Detective Story"
+  },
+  {
+   "id": 77420,
+   "author": "Huth, Alfred Henry, 1850-1910",
+   "title": "A true relation of the travels and perilous adventures of Mathew Dudgeon, gentleman"
+  },
+  {
+   "id": 18894,
+   "author": "Evans, Larry, -1925",
+   "title": "Then I'll Come Back to You"
+  },
+  {
+   "id": 61246,
+   "author": "Beresford, J. D. (John Davys), 1873-1947",
+   "title": "The Prisoners of Hartling"
+  },
+  {
+   "id": 37250,
+   "author": "Hopper, James, 1876-1956",
+   "title": "Caybigan"
+  },
+  {
+   "id": 5274,
+   "author": "Yonge, Charlotte M. (Charlotte Mary), 1823-1901",
+   "title": "The Chaplet of Pearls"
+  },
+  {
+   "id": 12607,
+   "author": "Hobart, George V. (George Vere), 1867-1926",
+   "title": "You Can Search Me"
+  },
+  {
+   "id": 42581,
+   "author": "Dale, Horace C., 1854-1907",
+   "title": "The Deacon: An Original Comedy Drama in Five Acts"
+  },
+  {
+   "id": 79095,
+   "author": "MacKnight, James Arthur, 1855-1923",
+   "title": "Hagar"
+  },
+  {
+   "id": 5759,
+   "author": "McCutcheon, George Barr, 1866-1928",
+   "title": "The Day of the Dog"
+  },
+  {
+   "id": 42109,
+   "author": "Sedgwick, Anne Douglas, 1873-1935",
+   "title": "The Dull Miss Archinard"
+  },
+  {
+   "id": 2595,
+   "author": "Tarkington, Booth, 1869-1946",
+   "title": "Ramsey Milholland"
+  },
+  {
+   "id": 59199,
+   "author": "Hull, E. M. (Edith Maude), 1880-1947",
+   "title": "The Desert Healer"
+  },
+  {
+   "id": 73376,
+   "author": "Shanks, Edward, 1892-1953",
+   "title": "The people of the ruins"
+  },
+  {
+   "id": 62244,
+   "author": "Kubilius, Walter, 1918-1993",
+   "title": "Galactic Ghost"
+  },
+  {
+   "id": 47098,
+   "author": "Besant, Walter, 1836-1901",
+   "title": "All Sorts and Conditions of Men: An Impossible Story"
+  },
+  {
+   "id": 74690,
+   "author": "Hankins, Arthur Preston, 1880-1932",
+   "title": "Cole of Spyglass Mountain"
+  },
+  {
+   "id": 13071,
+   "author": "Ward, Humphry, Mrs., 1851-1920",
+   "title": "Helena"
+  },
+  {
+   "id": 4463,
+   "author": "Meredith, George, 1828-1909",
+   "title": "The Tragic Comedians: A Study in a Well-known Story \u2014 Volume 3"
+  },
+  {
+   "id": 71313,
+   "author": "Latour, Kenneth",
+   "title": "The last crash"
+  },
+  {
+   "id": 69310,
+   "author": "LM (Leslie Moore), 1888-1978",
+   "title": "The wiser folly"
+  },
+  {
+   "id": 40347,
+   "author": "Marsh, Richard, 1857-1915",
+   "title": "The Coward Behind the Curtain"
+  },
+  {
+   "id": 63935,
+   "author": "Mirrlees, Hope, 1887-1978",
+   "title": "The Counterplot"
+  },
+  {
+   "id": 67965,
+   "author": "Dixie, Florence, Lady, 1855-1905",
+   "title": "Aniwee; or, the Warrior Queen A tale of the Araucanian Indians and the mythical Trauco people"
+  },
+  {
+   "id": 27522,
+   "author": "Chase, Mary Ellen, 1887-1973",
+   "title": "Virginia of Elk Creek Valley"
+  },
+  {
+   "id": 41652,
+   "author": "Wren, Percival Christopher, 1885-1941",
+   "title": "The Wages of Virtue"
+  },
+  {
+   "id": 1442,
+   "author": "Oppenheim, E. Phillips (Edward Phillips), 1866-1946",
+   "title": "The Kingdom of the Blind"
+  },
+  {
+   "id": 55340,
+   "author": "Day, Holman, 1865-1935",
+   "title": "Squire Phin"
+  },
+  {
+   "id": 28651,
+   "author": "Carey, Rosa Nouchette, 1840-1909",
+   "title": "Our Bessie"
+  },
+  {
+   "id": 6236,
+   "author": "Parker, Gilbert, 1862-1932",
+   "title": "The Battle of the Strong: A Romance of Two Kingdoms \u2014 Complete"
+  },
+  {
+   "id": 17028,
+   "author": "Doctorow, Cory, 1971-",
+   "title": "Eastern Standard Tribe"
+  },
+  {
+   "id": 17981,
+   "author": "Gregory, Jackson, 1882-1943",
+   "title": "Under Handicap A Novel"
+  },
+  {
+   "id": 32831,
+   "author": "Quick, Dorothy, 1896-1962",
+   "title": "The Lost Door"
+  },
+  {
+   "id": 33762,
+   "author": "Von Arnim, Elizabeth, 1866-1941",
+   "title": "The Adventures of Elizabeth in R\u00fcgen"
+  },
+  {
+   "id": 59806,
+   "author": "Sackville-West, V. (Victoria), 1892-1962",
+   "title": "The Dragon in Shallow Waters"
+  }
+ ]
+}

@@ -23,7 +23,9 @@ def machine(personal=None):
         import generation; model, _ = generation.load_operational(os.environ['PEM_EDUCATION'])
     elif os.environ.get('PEM_MODEL'):
         from seqmodel import FrozenModel; model = FrozenModel(os.environ['PEM_MODEL'])
-    return Machine(os.environ['PEM_EDUCATION'], personal or os.environ['PEM_PERSONAL'], os.environ['PEM_NLTK'], model=model)
+    m = Machine(os.environ['PEM_EDUCATION'], personal or os.environ['PEM_PERSONAL'], os.environ['PEM_NLTK'], model=model)
+    if m.experimental: sys.exit('refused: this is a designated experimental estate (validation only), not an operational personal estate')
+    return m
 def sym(s): sem, syn = s.split('/'); return (sem, syn)
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

@@ -1,0 +1,59 @@
+diff --git a/estate/ingest.py b/estate/ingest.py
+index 37c68c0..2f7eff4 100644
+--- a/estate/ingest.py
++++ b/estate/ingest.py
+@@ -27,7 +27,7 @@ class Machine:
+         self.clf.name = set(rules['names']); self.clf.name_kind = rules['name_kinds']
+         self.edu_lex = self.edu._lex; self.edu_sym = self.edu._sym
+         self.ttag = {f: t for f, t in self.edu.asc.execute('SELECT l.form, t.tag FROM type_tag t JOIN lexeme l ON l.id = t.lexeme')}
+-        self.model = model; self.generation = GEN.resolve(education_root)
++        self.model = model; self.generation = GEN.resolve(education_root); self.experimental = self.per.meta('literal', 'experimental')
+         if model is not None and getattr(model, 'generation', None) is None: model.generation = self.generation['generation']
+         est = self.per.meta('literal', 'estate')
+         if est and est.get('schema_checksum') not in (None, self.schema_checksum): raise RuntimeError('personal estate grew on a different schema')
+@@ -43,6 +43,14 @@ class Machine:
+         P.lexeme('</p>'); P.symbol(('punct', '</p>')); P.log('create', education_generation=edu.get('generation'), education_generation_record=GEN.resolve(education_root)['generation']); P.lit.commit(); P.asc.commit()
+         return P
+ 
++    @staticmethod
++    def create_experimental(personal_root, education_root, registration):
++        """An experimental personal estate for a pre-registered validation. Only such an estate admits the logged
++        validation exception to the education duplicate guard; the operational server and command line refuse it."""
++        P = Machine.create_personal(personal_root, education_root, owner='experimental:' + registration)
++        P.meta('literal', 'experimental', dict(registration=registration, education_duplicate_exception=True, created=store.now()))
++        P.log('experimental_designation', registration=registration); P.lit.commit(); P.asc.commit(); return P
++
+     # ---------- provenance (append-only): the education generation and generator this estate is computed against
+     def provenance(self):
+         return dict(education_generation=self.generation['generation'], generation_record=self.generation['record'],
+@@ -109,13 +117,19 @@ class Machine:
+                 start = i + 1
+         return cnt
+ 
+-    def ingest(self, text, title=None, source=None, protected=False, kind='passage', corrects=None, at=None, extra=None):
++    def ingest(self, text, title=None, source=None, protected=False, kind='passage', corrects=None, at=None, extra=None, allow_education_duplicate=False):
+         t0 = time.time(); P = self.per
+         literal = text
+         sha = hashlib.sha256(literal.encode()).hexdigest()
+-        dup = (P.lit.execute('SELECT id FROM passage WHERE literal_sha256=?', (sha,)).fetchone() or
+-               self.edu.lit.execute('SELECT id FROM passage WHERE literal_sha256=?', (sha,)).fetchone())
++        if allow_education_duplicate and not (self.experimental or {}).get('education_duplicate_exception'):
++            raise PermissionError('the education duplicate exception is available only to designated experimental estates')
++        dup = P.lit.execute('SELECT id FROM passage WHERE literal_sha256=?', (sha,)).fetchone()          # personal guard: always
+         if dup: return dict(status='duplicate', duplicate_of=dup[0])
++        edup = self.edu.lit.execute('SELECT id FROM passage WHERE literal_sha256=?', (sha,)).fetchone()
++        exception = None
++        if edup:
++            if not allow_education_duplicate: return dict(status='duplicate', duplicate_of=edup[0])
++            exception = dict(registration=self.experimental['registration'], education_duplicate_of=edup[0])   # logged in the ingest event
+         self._bind(); pid = str(uuid.uuid4()); sid = source or 'operator'
+         src = dict(id=sid, family='personal', domain=None, author='operator', title=title, date=None, licence='private', url=None, role='personal')
+         # 1-2: conserve and certify (each new unit verified by exact round trip inside Estate.unit)
+@@ -149,6 +163,7 @@ class Machine:
+         report = dict(status='ingested', passage=pid, words=len(words), literal_units_new=info['new_units'], words_new_to_both_estates=info_new,
+                       tokens=len(flat), aligned_share=round(share, 4), uncertain=dict(uncertain), novel_configurations=novel_cfg, surprise=surprise,
+                       queued=reasons, seconds=round(time.time() - t0, 3), weights_changed=False, provenance=self.provenance())
++        if exception: report['education_duplicate_exception'] = exception
+         P.log('ingest', **{k: v for k, v in report.items() if k not in ('novel_configurations',)}); P.lit.commit(); P.asc.commit()
+         return report
+ 

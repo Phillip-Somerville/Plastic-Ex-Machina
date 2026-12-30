@@ -1,131 +1,166 @@
-# Live-ingestion validation: assessment and proposed pre-registration (draft for joint review)
+# Live-ingestion validation: pre-registration
 
-30 Dec 2026. **Not frozen. Nothing has been run.**
+**Frozen** on 30 Dec 2026 after joint design review. Endorsed: D1, D2, all margins and thresholds, and the nine requirements before freeze.
 
-Throughout, stage 5 stays inactive, no model is trained, and teaching, classification and resolver parameters stay fixed. The operational designation (`education-gen2`, Arm A) is not changed.
+**Nothing registered has yet been ingested or scored.** The engineering checks used only dry-run material outside both registered pools. Stage 5 stays inactive. No model is trained, and teaching, classification and resolver parameters stay fixed. `education-gen2` with Arm A stays the operational designation, unchanged.
 
 ## 1. Question
 
-Does genuinely new text entering through the operational ingestion faculty (`Machine.ingest`) produce the same evidential and predictive updates as the experimentally validated admission of conserved threads?
+Does genuinely new text entering through the operational ingestion faculty (`Machine.ingest`) produce the same evidential and predictive updates as the validated admission of conserved threads?
 
-## 2. Assessment: where the two routes can differ
+## 2. Where the two routes can differ
 
-The extractive and Arm A results rest on **admission**: conserved threads of held-out education passages, frozen at gen1's construction, enter an acquisition index at historical cursors. **Live ingestion** builds its threads at the moment of entry. Five differences matter, and each must be measured, not assumed:
+Each difference is measured here, not assumed:
 
-| # | Difference | Consequence if unmeasured |
+1. **Derivation.** Live text uses the personal rule; conserved threads used the corpus rule at freeze. The dry run already shows one systematic difference: the corpus rule replaced formulas with a `<FORMULA>` placeholder, and the personal rule tokenises the raw formula text.
+2. **Type symbols** are assigned on arrival (prospectively) for live text, but were fixed at freeze for conserved threads.
+3. **The cursor** is the ingestion event order, not the frozen passage order.
+4. **Availability** of a new literal at the next cursor.
+5. **The duplicate guard**, which refuses literals already in the education estate.
+
+## 3. The duplicate exception (D1; requirements 1–2)
+
+- **Who can use it.** It is available only in an estate created by `Machine.create_experimental(root, education, registration)`. That sets the estate's `experimental` metadata and logs an `experimental_designation` event.
+- **Everywhere else it is refused.** `Machine.ingest(..., allow_education_duplicate=True)` raises `PermissionError` on any other estate. The server and command line never pass the flag, and both refuse to open an experimental estate at all.
+- **The personal guard always applies.** A literal already in the personal estate is refused, with or without the exception.
+- **Every use is logged.** It appears in the ingest event as `education_duplicate_exception` (registration, education passage id).
+- **The pathway after the guard is the operational code, unchanged.** The guard was only split into its personal and education lookups.
+
+**Structural checks (all passed):**
+
+| Check | Result |
+|---|---|
+| S1a | An ordinary estate is refused the exception. |
+| S1b | An experimental estate still refuses an education duplicate by default. |
+| S1c | The exception ingests and is logged. |
+| S1d | The personal guard holds under the exception. |
+| S1e | The command line refuses an experimental estate. |
+| S1f | The server refuses an experimental estate. |
+| S2 | The same text ingested into a fresh ordinary estate and a fresh experimental estate gives identical threads (lexemes, occurrence and type symbols, alignment) and identical reports, including per-token surprise. |
+| S3 | Live type symbols do not depend on later tokens (every prefix gives the same symbols). |
+
+**Regression** after the change: the estate suite (gen2), the migration acceptance suite and the teaching suite all pass.
+
+## 4. Material and order
+
+**Part I** (lists `partI_test.json` `6a937913…` and `partI_unrel.json` `0d50da0c…`):
+- the 126 education test passages, in registered (rowid) order, each as its conserved literal;
+- the sealed unrelated-control pool: 115 validation passages from sources disjoint from the test sources, in registered order.
+
+Each set is ingested into its own experimental estate bound to `education-gen2`.
+
+**Part II** (`material.json` `8e1055a2…`; lists `partII_rel.json` `fb30cc6b…` and `partII_unrel.json` `1441415c…`):
+- **Selection** (`select_fresh.py`): Project Gutenberg English fiction (LoCC PR or PS), single named author. It excludes every PEM source and author, and every morphic-study candidate work and author, which were read only to exclude them. One work per author, ordered by sha256 of `'pem-live-2026-12-30:' + id`. 6,543 works were eligible.
+- **Preparation** (`prepare_fresh.py`): the text between the Gutenberg markers, `\r` removed. Front matter is skipped up to the first block of 40 or more words. Consecutive blocks are joined into passages of at least 1,000 words, up to 25,000 words per work.
+- **Relevant works** (142 passages): Pick, *Next year*; Richmond, *A Court of Inquiry*; Stephens, *The reigning belle*; Jackson, *Quintus Oakes*; Huth, *Mathew Dudgeon*; Evans, *Then I'll Come Back to You*.
+- **Unrelated works** (146 passages): Beresford, *The Prisoners of Hartling*; Hopper, *Caybigan*; Yonge, *The Chaplet of Pearls*; MacKnight, *Hagar*; Sedgwick, *The Dull Miss Archinard*; Tarkington, *Ramsey Milholland*.
+- **Dry-run works**, used only by the engineering checks: Hull, *The Desert Healer*; Shanks, *The people of the ruins*.
+
+**Ingestion** (`ingest_live.py`): through `Machine.ingest`, with the operational generator, Arm A (`a691f232…`). Each passage is paced at least 1.1 s after the previous commit.
+
+**Per-passage log.** After every ingest the log records:
+- the event id and timestamp;
+- the stored thread (lexeme forms and type symbols), which is the cursor snapshot;
+- whether the conserved literal is byte-identical to the source (L1);
+- immediate availability: for the three rarest literals first met in that passage, a fresh explorer over the personal estate must return exactly their occurrences at once.
+
+## 5. Scoring (`score_live.py`, once; Arm A seed 0; sealed machinery)
+
+**Evidence** (requirement 7):
+- **Training index:** the education training partition, 956 passages. It is asserted to hold no held-out passage.
+- **Acquisition at a cursor:** the live passages of the scored estate with an earlier ingest event id. Their threads are taken from the snapshots.
+- **Unrelated control:** live passages of the unrelated estate, admitted in order while their cumulative tokens stay at or below the relevant tokens (the sealed volume rule).
+- **The sealed education test passages are never evidence.** Their conserved threads are read only for the Part I comparison.
+
+**Cursors** (requirement 6):
+- The scoring uses each passage's thread as it was snapshotted at its ingestion.
+- The final estate threads are compared with those snapshots.
+- Any lexeme whose type symbol differs across passages is counted and reported.
+- If live acquisition ever changed an earlier assignment automatically, the cursor would still use the assignment available at that time, and the change would be reported.
+
+**Positions.** The Stage A window protocol (T 64, stride 32, first window in full) runs over the live stream, so every position after the first is scored exactly once.
+
+**Generator input.** Live type symbols, mapped exactly as `FrozenModel.ids` maps them. The symbol inventory is identical to the harness's (869).
+
+**Intervals.** Passage-clustered bootstrap 95% intervals, by the sealed procedure (`gcommon.cluster_ci`).
+
+**Token alignment** (requirement 3):
+- Per passage: exact equality of the lexeme-form sequences, or else `difflib.SequenceMatcher(autojunk=False)`.
+- **Comparison population:** the sealed targets whose conserved position aligns with a live position.
+- Every unmatched position and every non-equal alignment operation is reported. None is excluded silently.
+
+**Harness gate (passed, exactly).** The conserved threads through this harness reproduce every sealed Arm A per-target array (C1, C2, C2s, C3, C4a, C4b, symbol components, symbol bits, volume ratio) with maximum difference 0.0. The same gate fixes:
+- the L6 population at the 928 sealed acquired-literal tokens;
+- the sealed reference saving at −55.098 bits.
+
+## 6. Registered endpoints
+
+### Part I: equivalence with admission
+
+| | Statistic | Criterion |
 |---|---|---|
-| 1 | **Derivation.** Live text is derived under the personal rule (every paragraph with a word); conserved threads used the corpus rule of the freeze. | Token streams may differ, mostly at paragraph and heading boundaries. |
-| 2 | **Type symbols.** Live symbols are prospective: the classifier's type tag or suffix tag for each word. Conserved test-thread symbols were fixed at freeze. | Symbol-keyed evidence and the generator's input may differ. This is likeliest for the 928 literals first met in the test passages, the ones that carried most of the acquisition gain. |
-| 3 | **Cursor.** Admission uses passage order in the frozen stream. Live entry order is the personal event log, with one-second timestamps. | Passages ingested within the same second could be wrongly included or excluded under the explorer's conservative timestamp rule. |
-| 4 | **Availability.** Admission adds a whole passage to an in-memory index. Live entry writes literal, threads, lexemes, symbols and postings to sqlite. | It must be shown that a newly acquired literal is available to the resolver, lift and explorer at the next cursor, with nothing lost, delayed or cached stale. |
-| 5 | **The duplicate guard.** Ingestion refuses any literal already conserved in the education estate. | The sealed test passages cannot be ingested verbatim, so a like-for-like comparison with the validated admission needs a decision (D1). |
+| **L1** | Every ingested literal is byte-identical to its source; every experimental estate verifies (certificates, literals, postings) | exact |
+| **L2a** | Passages with identical lexeme sequences; every derivation difference itemised | reported |
+| **L2b** | Type-symbol agreement on matched tokens | reported |
+| **L3** | Per-passage evidential contributions, (ladder key, filler) multisets and symbol assignments, equal to the admitted ones; differences traced | exact where L2 is exact; otherwise traced |
+| **L4** | C2(live) − C2(admitted), on matched positions | 95% interval within ±0.01 bits |
+| **L5** | C3(live) − C3(admitted), on matched positions | 95% interval within ±0.01 bits |
+| **L6** | Live saving minus sealed Arm A saving (C2 − C1), on the fixed 928-token population (its matched part; the matched count is reported) | 95% interval within ±1 bit |
+| **L7** | Through the live route: acquisition C2 − C1, relevance C2 − C2s (with the 95%-volume robustness subset) and lift C3 − C2 | each ≤ −0.02, interval excluding 0; robustness must support |
 
-## 3. Design: two parts
-
-### Part I: equivalence with admission (the sealed material)
-
-The 126 education test passages are ingested live, in their registered order, into a fresh experimental personal estate bound to `education-gen2`. Separately, the 115 unrelated-control validation passages are ingested into a second experimental estate, in their registered order.
-
-Both estates are scored through the sealed extractive machinery with Arm A seed 0 as generator, with live threads in place of admitted ones:
-- **C2(live)** and **C3(live)** use the test-passage estate.
-- **C2s(live)** uses the unrelated-control estate.
-
-Each is compared, per target, with the sealed admitted arrays (`bits_armA_s0.npz`).
-
-**Decision D1, the duplicate guard.** Three options for review:
-- **(a) Recommended.** A validation-only argument, `allow_education_duplicate=True`, skips only the guard's education lookup. It is logged in each ingest event, unavailable to the server and command line, and covered by a test that the guard still refuses by default. Everything after the guard is the operational code, unchanged.
-- **(b)** Ingest a carrier variant of each passage (for example with a trailing newline). Then the literal itself is not identical, which weakens the conservation endpoint.
-- **(c)** Omit Part I and rely on Part II alone. There would then be no direct comparison with the validated route.
-
-### Part II: genuinely new text
-
-The material is new English text in no education generation. It comes from a fresh seeded rule-based draw: Project Gutenberg fiction, single named author, excluding every PEM source and author and the morphic study's works. The draw rule, seed and checksums are frozen before any ingestion.
-
-- **Relevant set:** N works, split into passages under the education build's passage rule, ingested in reading order into an experimental personal estate.
-- **Unrelated set:** works disjoint in author and title, ingested into a second estate and volume-matched at each cursor by the registered rule.
-
-The generator scores the live type-symbol stream under the Stage A window protocol (T 64, stride 32, first window scored in full).
-
-**Decision D2, the material.** A fresh draw is recommended. Reusing the morphic replication's material would cross the separation set for that study.
-
-### Historical cursors
-
-- **What a cursor is.** It is a personal-estate event id, never a timestamp.
-- **What it admits.** The acquisition view for a target in passage k admits exactly the passages whose ingest event id is earlier than passage k's.
-- **Pacing.** Ingestion is paced at least 1.1 s apart, so the explorer's conservative timestamp rule and the event-id rule must agree. Any same-second pair is reported.
-
-## 4. Registered endpoints (proposed margins for review)
-
-### Part I: equivalence
-
-| | Question | Statistic | Criterion |
-|---|---|---|---|
-| **L1** | Literal conservation | Each ingested literal is byte-identical to the source, its certificate reconstructs exactly, and the personal estate verifies | exact, all passages |
-| **L2a** | Thread equivalence: lexemes | Share of passages whose live lexeme sequence equals the conserved thread | reported; every difference itemised |
-| **L2b** | Thread equivalence: type symbols | Share of tokens whose live type symbol equals the conserved one; separately on the 928 acquired literals | reported; every difference classified by cause |
-| **L3** | Evidential equivalence | At every cursor, the live acquisition index and the admitted index hold identical counts in every ladder context | exact where L2 is exact; otherwise the differing keys are traced to L2 differences |
-| **L4** | Predictive equivalence of literal resolution | C2(live) − C2(admitted), all positions | 95% interval within ±0.01 bits |
-| **L5** | Predictive equivalence with symbolic lift | C3(live) − C3(admitted) | 95% interval within ±0.01 bits |
-| **L6** | Acquired-literal subset | Live saving on the 928 acquired-literal tokens, against the admitted saving (−55.1 bits) | interval of the difference within ±1 bit |
-| **L7** | The validated effects reproduce through the live route | Acquisition C2 − C1, relevance C2 − C2s and lift C3 − C2, all live | each ≤ −0.02 with the interval excluding 0, matching the sealed P3 criteria |
-
-**If L2 is not exact,** L4 and L5 still decide equivalence. The decomposition then says whether the residual difference lies in symbol prediction (differences 2 and 1) or in literal resolution.
+For L4 and L5, symbol prediction, conditional literal resolution and total word bits are each reported separately (requirement 4), as are the in-vocabulary positions.
 
 ### Part II: new text
 
-| | Question | Statistic | Criterion |
-|---|---|---|---|
-| **N1** | Acquisition on new text | C2 − C1 | ≤ −0.02, interval excludes 0 |
-| **N2** | Relevance | C2 − C2s (volume-matched) | ≤ −0.02, interval excludes 0 |
-| **N3** | Lift | C3 − C2 | ≤ −0.02, interval excludes 0 |
-| **N4** | Neural contribution | C3 − C4b | ≤ −0.10, interval excludes 0 |
+| | Statistic | Criterion |
+|---|---|---|
+| **N1** | Acquisition, C2 − C1 | ≤ −0.02, interval excludes 0 |
+| **N2** | Relevance, C2 − C2s (volume rule; 95% robustness subset reported) | ≤ −0.02, interval excludes 0 |
+| **N3** | Lift, C3 − C2 | ≤ −0.02, interval excludes 0 |
+| **N4** | Neural contribution, C3 − C4b | ≤ −0.10, interval excludes 0 |
 
-Every endpoint is reported on all positions, on in-vocabulary positions (words known to the education training split) and on newly acquired literals.
+Reported descriptively:
+- in-vocabulary and newly-acquired-literal strata;
+- per-work means;
+- leave-one-work-out: each statistic over the targets of the other five works, with evidence unchanged;
+- the decomposition;
+- the volume ratios.
 
-### Engineering gates (both parts; each must pass before any endpoint is scored)
+## 7. Gates (in `gates_results/`)
 
-1. **Cursor integrity.**
-   - Every admitted passage at every cursor has an earlier event id.
-   - No passage contributes to its own targets or to earlier ones.
-   - The historical view at cursor k, rebuilt from the estate after all ingestion has finished, equals the view captured incrementally at k, by hash.
-2. **Immediate availability.** After each `ingest` returns:
-   - the new lexemes, symbols and postings are present with counts equal to a recount;
-   - the explorer returns every occurrence of each newly acquired literal;
-   - at the next occurrence of a literal first acquired in passage k (in a later passage), the resolver treats it as a known string and not through the spelling model.
-3. **Prospective integrity.** No live type symbol depends on a later token: re-scoring every truncated prefix gives identical symbols.
-4. **Harness equality.** On admitted threads, the scoring path reproduces the sealed Arm A arrays exactly, as in gate G5.
-5. **Guard (Part I).** With the default argument, re-ingesting an education literal is still refused.
+| Gate | Result |
+|---|---|
+| Structural, S1–S3 | passed |
+| Harness equality | passed, exact |
+| Dry run of every path (`check.json`) | Literals exact. Availability exact for all 66 sampled literals. No thread changed after ingestion, and no lexeme changed symbol across passages. Distinct event seconds, increasing event ids, event order equal to ingestion order. Experimental estates verify. 0 out-of-inventory symbols. |
+| Conservation (engineering stage) | ok |
+| Seals and designation | both generation seals and `OPERATIONAL.json` match their values at freeze |
 
-### Conservation
+**Dry-run retries, disclosed.** These were scratch estates, moved aside and never deleted:
+- an explorer configuration needed an open slot;
+- pacing was moved to the commit time, so that event seconds are distinct;
+- S2 was moved to fresh estates of equal prior state;
+- the literal check was added.
 
-The conservation check runs:
-- before and after ingestion;
-- before and after scoring.
+## 8. Decision hierarchy (requirement 9)
 
-It also verifies that both generation seals and the designation record are unchanged.
-
-Any discrepancy is an immediate stop. The experimental personal estates are separate from any operator estate. They are kept after the run and never designated.
-
-## 5. Decision hierarchy
-
-1. **Any of L1, L3 (where applicable) or a gate fails.** The live route is not validated. Stop, and report the defect.
-2. **L4 and L5 met.** Live ingestion is equivalent to the validated admission on the sealed material.
-3. **N1–N3 also met.** Its effects extend to genuinely new text. This is the condition under which stage 5 may be proposed, by a separate joint decision.
-4. **L4 or L5 not met but L7 met.** The live route acquires usefully but not equivalently. Report the size of the difference and its source (L2).
+1. **Validation fails** if an engineering gate, conservation or L1 fails, or if L3 fails where L2 is exact. Stop, and report the defect.
+2. **Live ingestion is equivalent to admission** if L4, L5 and L6 are all met.
+3. **Stage 5 may be proposed, by a separate joint decision, only if all of the following hold:**
+   - the engineering gates;
+   - conservation;
+   - L1;
+   - L4–L6;
+   - L7 (with robustness support);
+   - N1–N4.
+4. **If the live route is productive but not equivalent** (L7 or N1–N3 met, but L4–L6 not), that distinction is kept. The operational ingestion machinery is not changed to reproduce the experimental route.
 
 Every endpoint is reported whatever the outcome.
 
-## 6. Not tested
+## 9. Run
 
-- Activation of stage 5.
-- Teaching or reinterpretation during ingestion.
-- Personal or operator text (all material here is public-domain literature).
-- Other generators: Arm A seed 0 only, as designated.
-- Ingestion at scale beyond about 300 passages per estate.
-- Throughput as an endpoint (timings are reported descriptively).
+`experiments/live/run_live.sh`:
+- `ingest`: four experimental estates, each verified, between conservation and seal checks. About 30 minutes.
+- `score`: once, between conservation and seal checks.
 
-## 7. Decisions requested
-
-- **D1:** how to handle the duplicate guard in Part I (recommended: a validation-only, logged flag).
-- **D2:** Part II material (recommended: a fresh seeded draw excluding PEM's and the morphic study's works). Also the number of works N; proposed 6 relevant and 6 unrelated, about 150,000 tokens each.
-- **Margins:** ±0.01 bits for L4 and L5, ±1 bit for L6, and the P3-matched criteria for L7 and N1–N4.
+Any discrepancy stops the run. The experimental estates are kept and never designated.

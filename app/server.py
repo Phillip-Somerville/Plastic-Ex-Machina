@@ -23,7 +23,9 @@ if A.education == 'operational': A.education, DESIGNATION = GEN.designated()   #
 else: DESIGNATION = None
 if not os.path.exists(os.path.join(A.personal, 'literal.sqlite')): Machine.create_personal(A.personal, A.education, owner='operator')
 OPERATIONAL, _GEN = GEN.load_operational(A.education)          # the generation's designated generator, checksum-verified
-M = Machine(A.education, A.personal, A.nltk, model=OPERATIONAL); Q = Query(M); T.ensure(M)
+M = Machine(A.education, A.personal, A.nltk, model=OPERATIONAL)
+if M.experimental: sys.exit('refused: this is a designated experimental estate (validation only), not an operational personal estate')
+Q = Query(M); T.ensure(M)
 LOCK = threading.Lock(); app = Flask(__name__, static_folder=os.path.join(HERE, 'static'))
 CONV = {'id': None}
 def conv():

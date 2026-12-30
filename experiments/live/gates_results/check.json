@@ -1,0 +1,1190 @@
+{
+ "partI": {
+  "L2": {
+   "passages_identical": 2,
+   "unmatched_conserved": 55,
+   "unmatched_live": 4349,
+   "opcodes": [
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "stretchy",
+      "false",
+      "ns"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "width",
+      "0.2",
+      "em"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "width",
+      "0.2",
+      "em"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "width",
+      "0.2",
+      "em"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "width",
+      "0.2",
+      "em"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "width",
+      "0.2",
+      "em"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "columnalign",
+      "left",
+      "ns"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "mi",
+      "d",
+      "ns",
+      "0",
+      ":",
+      "mi",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "5b8eee34-bc5d-5b33-b4af-9be3c9a083c6",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    }
+   ],
+   "type_symbol_agreement": 1.0,
+   "opcodes_total": 55
+  },
+  "L3": {
+   "passages_identical_contributions": 2,
+   "differing": [
+    {
+     "passage": "7c8f7a4a-eb8e-543b-8cd6-160400cf3c4d",
+     "key_filler_mass_difference": 6706,
+     "symbol_assignment_differences": 29
+    },
+    {
+     "passage": "f6873cff-a531-51f4-a1f5-d65142dd6667",
+     "key_filler_mass_difference": 5442,
+     "symbol_assignment_differences": 20
+    },
+    {
+     "passage": "5b8eee34-bc5d-5b33-b4af-9be3c9a083c6",
+     "key_filler_mass_difference": 552,
+     "symbol_assignment_differences": 10
+    },
+    {
+     "passage": "1aacbc02-c110-54d7-8a3c-464602e9cf68",
+     "key_filler_mass_difference": 14584,
+     "symbol_assignment_differences": 21
+    }
+   ]
+  },
+  "snapshots": {
+   "relevant": {
+    "passages": 6,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 18,
+    "availability_all_exact": true,
+    "literal_exact_all": true
+   },
+   "unrelated": {
+    "passages": 8,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 24,
+    "availability_all_exact": true,
+    "literal_exact_all": true
+   }
+  },
+  "n_live_targets": 9308
+ },
+ "partII": {
+  "snapshots": {
+   "relevant": {
+    "passages": 8,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 24,
+    "availability_all_exact": true,
+    "literal_exact_all": true
+   },
+   "unrelated": {
+    "passages": 8,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 24,
+    "availability_all_exact": true,
+    "literal_exact_all": true
+   }
+  },
+  "n_targets": 10536,
+  "out_of_inventory_symbol_tokens": 0
+ }
+}

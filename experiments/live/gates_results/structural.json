@@ -1,0 +1,44 @@
+{
+ "S1a ordinary estate cannot use the exception": {
+  "ok": true
+ },
+ "S1b experimental estate refuses education duplicates by default": {
+  "ok": true,
+  "result": {
+   "status": "duplicate",
+   "duplicate_of": "484c5201-9239-577c-96ea-62aa90c3b747"
+  }
+ },
+ "S1c the exception ingests and is logged in the event": {
+  "ok": true,
+  "logged": {
+   "registration": "live-ingestion-2026-12-30",
+   "education_duplicate_of": "484c5201-9239-577c-96ea-62aa90c3b747"
+  }
+ },
+ "S1d personal duplicate guard retained under the exception": {
+  "ok": true,
+  "result": {
+   "status": "duplicate",
+   "duplicate_of": "d52d1d2f-5ec8-4ff7-82a7-9322eda3254e"
+  }
+ },
+ "S1e command line refuses an experimental estate": {
+  "ok": true,
+  "tail": "refused: this is a designated experimental estate (validation only), not an operational personal estate\n"
+ },
+ "S1f server refuses an experimental estate": {
+  "ok": true,
+  "tail": "refused: this is a designated experimental estate (validation only), not an operational personal estate\n"
+ },
+ "S2 operational pathway unchanged after the guard": {
+  "ok": true,
+  "threads_identical": true,
+  "reports_identical": true
+ },
+ "S3 live type symbols do not depend on later tokens": {
+  "ok": true,
+  "tokens": 27
+ },
+ "all_pass": true
+}

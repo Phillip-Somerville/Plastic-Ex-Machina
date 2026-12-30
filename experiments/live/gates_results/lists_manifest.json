@@ -1,0 +1,30 @@
+{
+ "partI_test": {
+  "passages": 126,
+  "sha256": "6a9379131c8ffa8adaa640c5e8a246d0221474aacbeacd93862ee0bbafad49fe"
+ },
+ "partI_unrel": {
+  "passages": 115,
+  "sha256": "0d50da0cd1be622d3ec6ae2f4630fe8d92608c4e828ee6124fc3e6dda6ae74e3"
+ },
+ "partII_rel": {
+  "passages": 142,
+  "sha256": "fb30cc6bb5c2c87d012419be4a02a8b03f12de11eefe42b5d6e999ad6d886cd1"
+ },
+ "partII_unrel": {
+  "passages": 146,
+  "sha256": "1441415cca0a23d76f7d31f7a6a54f4774301571ff24cb841347db320ddc7921"
+ },
+ "dry_I": {
+  "passages": 6,
+  "sha256": "e2ddcea77f904e5dfaa61cd3462171e4ee24980bd61158e901412b9d3fae7c6e"
+ },
+ "dry_II_rel": {
+  "passages": 8,
+  "sha256": "34393e1a153940878a67467979396ec8fbcd33178c8de4a484273c5857dc1535"
+ },
+ "dry_II_unrel": {
+  "passages": 8,
+  "sha256": "3015e071b4037eb21e168208bbd07712790ea4cce265f11362f22b71fd28e726"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "max_abs_difference": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C2s": 0.0,
+  "C3": 0.0,
+  "C4a": 0.0,
+  "C4b": 0.0,
+  "sym_C3": 0.0,
+  "sym_C4a": 0.0,
+  "sym_C4b": 0.0,
+  "symbol_bits": 0.0,
+  "vol_ratio": 0.0
+ },
+ "exact": true,
+ "unrelated_pool": 115,
+ "L6_population": 928,
+ "L6_sealed_saving_armA": -55.098160641947466,
+ "train_passages": 956,
+ "heldout_in_training_index": 0,
+ "seconds": 84.6
+}
