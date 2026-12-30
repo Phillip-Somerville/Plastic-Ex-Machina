@@ -1,0 +1,52 @@
+{
+ "at": "2026-12-30T12:32:54+1100",
+ "checks": {
+  "frozen_estate_files_match_seal": true,
+  "frozen_estate_mismatches": [],
+  "frozen_estate_exact_reconstruction": {
+   "units": 53388,
+   "unit_failures": 0,
+   "passages": 1230,
+   "passage_failures": 0,
+   "postings_equal_recount": true,
+   "ok": true
+  },
+  "iterator_reference_unchanged": true,
+  "compare_baseline": "/home/claude/geometry/conservation/baseline.json",
+  "changed_since_baseline": [],
+  "missing_since_baseline": []
+ },
+ "checksums": {
+  "edu/associative.sqlite": "d8396f4d476af440981ff1e715bb1e409d60d2b9021dde89c55e573df8fa5ac4",
+  "edu/literal.sqlite": "9ec70b386a140411fe08bc58196fb1e14d51f9ec276f1863779e47cd00349f7b",
+  "edu/neural/control_type_s1_n3000.json": "48ffe311edab0d0f48732c732c29e4e1af7aaad5d419fdddb547a7295071b081",
+  "edu/neural/control_type_s1_n3000.maps.json": "f51321296be7d68605bfdfe7c13a86aa1d1dfc74db60a6381f1acbb5e7126eba",
+  "edu/neural/control_type_s1_n3000.safetensors": "a0541e9121db860dd23e99640f1e4c14d7d2d884da1f0db77555130b71d58b7c",
+  "edu/neural/spr_type_s0_n3000.json": "74cef0582767d251eec0218d0f339bc591a495abb11ef7fa27c16d8757d27f2e",
+  "edu/neural/spr_type_s0_n3000.maps.json": "f51321296be7d68605bfdfe7c13a86aa1d1dfc74db60a6381f1acbb5e7126eba",
+  "edu/neural/spr_type_s0_n3000.probe.json": "9a5ce26960dacde87b5d373ecbe13c222c1af5f50622a259d3b2b9bf4c20d833",
+  "edu/neural/spr_type_s0_n3000.safetensors": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+  "iterator/verify.py": "34c2ef112b4d90ed65fa34c2c0d6e9975d4e474eb4d643de671cb8ef851652ec",
+  "models/neural/control_type_s1_n3000.json": "48ffe311edab0d0f48732c732c29e4e1af7aaad5d419fdddb547a7295071b081",
+  "models/neural/control_type_s1_n3000.maps.json": "f51321296be7d68605bfdfe7c13a86aa1d1dfc74db60a6381f1acbb5e7126eba",
+  "models/neural/control_type_s1_n3000.safetensors": "a0541e9121db860dd23e99640f1e4c14d7d2d884da1f0db77555130b71d58b7c",
+  "models/neural/spr_type_s0_n3000.json": "74cef0582767d251eec0218d0f339bc591a495abb11ef7fa27c16d8757d27f2e",
+  "models/neural/spr_type_s0_n3000.maps.json": "f51321296be7d68605bfdfe7c13a86aa1d1dfc74db60a6381f1acbb5e7126eba",
+  "models/neural/spr_type_s0_n3000.probe.json": "9a5ce26960dacde87b5d373ecbe13c222c1af5f50622a259d3b2b9bf4c20d833",
+  "models/neural/spr_type_s0_n3000.safetensors": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+  "models/runs/control_type_s0_n3000.json": "8baa5c1132ce4fb3a0b0a4dd686da0bf0a06464e93e4f32990024eaae892a31d",
+  "models/runs/control_type_s0_n3000.safetensors": "5a73c605b8daff3739a86d399973773e58b4f242cbe2518727b9d43920decf5d",
+  "models/runs/control_type_s1_n3000.json": "48ffe311edab0d0f48732c732c29e4e1af7aaad5d419fdddb547a7295071b081",
+  "models/runs/control_type_s1_n3000.safetensors": "a0541e9121db860dd23e99640f1e4c14d7d2d884da1f0db77555130b71d58b7c",
+  "models/runs/spr_occ_s0_n3000.json": "350f6f21fb23a666c379fbf7ddd1dffa04a4a2da013ea14ad0e62f93b8644548",
+  "models/runs/spr_occ_s0_n3000.safetensors": "189af26303fafebff685037908ddb7c49ac04b844ed6ada0ddb66258de319e1e",
+  "models/runs/spr_occ_s1_n3000.json": "cc04f1d0246cdbdbdddb80824ba84e9427d41cc3c573311fb14c090ac5b12ef6",
+  "models/runs/spr_occ_s1_n3000.safetensors": "558ac09f2081a505d560a0c221e39a878e7937ab88c6688ea2e1c09df67312e0",
+  "models/runs/spr_type_s0_n3000.json": "74cef0582767d251eec0218d0f339bc591a495abb11ef7fa27c16d8757d27f2e",
+  "models/runs/spr_type_s0_n3000.safetensors": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+  "models/runs/spr_type_s1_n3000.json": "17842d17bee4533058da75340ac0bb4bb97522a7ef707e05cad786af826684d8",
+  "models/runs/spr_type_s1_n3000.safetensors": "e9ff1c466ed3899511c9376653b912744e1d5a81e2abdac02dca248f8f4762d6"
+ },
+ "ok": true,
+ "seconds": 127.3
+}
