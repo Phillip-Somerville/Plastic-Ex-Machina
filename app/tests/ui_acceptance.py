@@ -9,7 +9,8 @@ with sync_playwright() as p:
     pg = b.new_page(viewport={'width': 820, 'height': 1180}, device_scale_factor=1)
     pg.on('pageerror', lambda e: errors.append(str(e))); pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'fonts.g' not in m.text and 'ERR_' not in m.text else None)
     pg.goto(BASE, wait_until='domcontentloaded'); pg.wait_for_function("document.querySelector('#estate').textContent.includes('Education')")
-    check('status_shown', 'education-v1' in pg.inner_text('#estate'))
+    import urllib.request; reported = json.load(urllib.request.urlopen(BASE.rstrip('/') + '/api/status'))['education']['generation']   # was the literal 'education-v1' (gen1 only)
+    check('status_shown', reported in pg.inner_text('#estate') and bool(reported))
     # Feed: a passage with an unfamiliar word
     pg.fill('#feed-title', 'Shore notes'); pg.fill('#feed-text', 'The blorvex stood in the shallows of the river while the light failed.\n\nBy morning a second blorvex had joined it near the reeds.')
     pg.click('#feed-go'); pg.wait_for_selector('#feed-out .thread')

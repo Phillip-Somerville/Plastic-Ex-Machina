@@ -21,6 +21,12 @@ python3 app/server.py --education ESTATES/education-gen1 --personal ESTATES/pers
 
 The personal estate is created if it does not exist. No route changes a model weight.
 
+The generator is the education generation's designated operational generator: `GENERATION.json` names it for a
+successor generation such as `education-gen2` (Arm A, word-blind), and `education-gen1` resolves to its frozen inherited
+SPR model. The checkpoint is verified against its recorded SHA-256 at start-up. Rolling back is starting the server on
+the earlier generation; personal experience and recorded scores are kept, and each switch is recorded as an append-only
+`bind` event in the personal estate.
+
 ## Acceptance tests
 
 - `app/tests/ui_acceptance.py` drives every pane in headless Chrome at iPad width (820 × 1180). The result is in `app/tests/results_ui.json`.

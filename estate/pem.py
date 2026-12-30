@@ -9,7 +9,7 @@
   pem.py verify ESTATE                                exact checks: certificates, literals, counts
   pem.py export ESTATE OUT [--passphrase P]           versioned export (encrypted .pex with a passphrase)
   pem.py restore BUNDLE TARGET [--passphrase P]       exact restoration
-Environment: PEM_EDUCATION (education estate), PEM_PERSONAL (personal estate), PEM_NLTK (NLTK data), PEM_MODEL (model stem).
+Environment: PEM_EDUCATION (education estate), PEM_PERSONAL (personal estate), PEM_NLTK (NLTK data), PEM_MODEL (model stem, or 'operational' for the generation's designated generator).
 """
 import sys, os, json, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -17,7 +17,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 def machine(personal=None):
     from ingest import Machine
     model = None
-    if os.environ.get('PEM_MODEL'):
+    if os.environ.get('PEM_MODEL') == 'operational':   # the education generation's designated generator (checksum-verified)
+        import generation; model, _ = generation.load_operational(os.environ['PEM_EDUCATION'])
+    elif os.environ.get('PEM_MODEL'):
         from seqmodel import FrozenModel; model = FrozenModel(os.environ['PEM_MODEL'])
     return Machine(os.environ['PEM_EDUCATION'], personal or os.environ['PEM_PERSONAL'], os.environ['PEM_NLTK'], model=model)
 def sym(s): sem, syn = s.split('/'); return (sem, syn)

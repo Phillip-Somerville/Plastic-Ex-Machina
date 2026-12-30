@@ -13,7 +13,7 @@ Ingestion of one passage:
 """
 import os, sys, json, uuid, hashlib, collections, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import store, classifier as C, derive as DV
+import store, classifier as C, derive as DV, generation as GEN
 from store import Estate, pack_ints, unpack_ints, ctx_key, KIND
 
 class Machine:
@@ -27,7 +27,8 @@ class Machine:
         self.clf.name = set(rules['names']); self.clf.name_kind = rules['name_kinds']
         self.edu_lex = self.edu._lex; self.edu_sym = self.edu._sym
         self.ttag = {f: t for f, t in self.edu.asc.execute('SELECT l.form, t.tag FROM type_tag t JOIN lexeme l ON l.id = t.lexeme')}
-        self.model = model
+        self.model = model; self.generation = GEN.resolve(education_root)
+        if model is not None and getattr(model, 'generation', None) is None: model.generation = self.generation['generation']
         est = self.per.meta('literal', 'estate')
         if est and est.get('schema_checksum') not in (None, self.schema_checksum): raise RuntimeError('personal estate grew on a different schema')
 
@@ -39,8 +40,19 @@ class Machine:
         P.asc.execute('INSERT INTO schema VALUES(?,?,?)', ('v1', rules, ck))
         P.meta('literal', 'estate', dict(kind='personal', generation='personal-1', owner=owner, created=store.now(), education_generation=edu.get('generation'),
                                          schema_checksum=ck, iterator=edu.get('iterator')))
-        P.lexeme('</p>'); P.symbol(('punct', '</p>')); P.log('create', education_generation=edu.get('generation')); P.lit.commit(); P.asc.commit()
+        P.lexeme('</p>'); P.symbol(('punct', '</p>')); P.log('create', education_generation=edu.get('generation'), education_generation_record=GEN.resolve(education_root)['generation']); P.lit.commit(); P.asc.commit()
         return P
+
+    # ---------- provenance (append-only): the education generation and generator this estate is computed against
+    def provenance(self):
+        return dict(education_generation=self.generation['generation'], generation_record=self.generation['record'],
+                    generator=self.model.identity() if self.model is not None else None)
+    def _bind(self):
+        """Append a 'bind' event when the generation or generator differs from the last binding. Never rewrites
+        earlier events, creation metadata or scores; committed with the write that triggered it."""
+        cur = self.provenance(); row = self.per.lit.execute("SELECT details FROM event WHERE kind='bind' ORDER BY id DESC LIMIT 1").fetchone()
+        prev = json.loads(row[0]) if row else None
+        if prev is None or {k: prev.get(k) for k in cur} != cur: self.per.log('bind', **cur, previous={k: prev.get(k) for k in cur} if prev else None)
 
     # ---------- prospective interface: words in, type symbols derived from each word alone (no tagger look-ahead)
     def type_symbol(self, w):
@@ -104,7 +116,7 @@ class Machine:
         dup = (P.lit.execute('SELECT id FROM passage WHERE literal_sha256=?', (sha,)).fetchone() or
                self.edu.lit.execute('SELECT id FROM passage WHERE literal_sha256=?', (sha,)).fetchone())
         if dup: return dict(status='duplicate', duplicate_of=dup[0])
-        pid = str(uuid.uuid4()); sid = source or 'operator'
+        self._bind(); pid = str(uuid.uuid4()); sid = source or 'operator'
         src = dict(id=sid, family='personal', domain=None, author='operator', title=title, date=None, licence='private', url=None, role='personal')
         # 1-2: conserve and certify (each new unit verified by exact round trip inside Estate.unit)
         known = lambda k, f: (k, f) in P._units or (k, f) in self.edu._units
@@ -136,7 +148,7 @@ class Machine:
         for r, s in reasons: P.asc.execute('INSERT INTO queue VALUES(?,?,?,?)', (pid, r, s, store.now()))
         report = dict(status='ingested', passage=pid, words=len(words), literal_units_new=info['new_units'], words_new_to_both_estates=info_new,
                       tokens=len(flat), aligned_share=round(share, 4), uncertain=dict(uncertain), novel_configurations=novel_cfg, surprise=surprise,
-                      queued=reasons, seconds=round(time.time() - t0, 3), weights_changed=False)
+                      queued=reasons, seconds=round(time.time() - t0, 3), weights_changed=False, provenance=self.provenance())
         P.log('ingest', **{k: v for k, v in report.items() if k not in ('novel_configurations',)}); P.lit.commit(); P.asc.commit()
         return report
 
@@ -166,7 +178,8 @@ def start_conversation(m, generation=None):
 def record_turn(m, conversation, speaker, mode, text, basis=None, abstained=False):
     """speaker: 'operator', 'machine' or 'external:<model>'. External turns are recorded but never ingested or counted."""
     n = m.per.lit.execute('SELECT COUNT(*) FROM turn WHERE conversation=?', (conversation,)).fetchone()[0]
-    tid = _id(); versions = dict(schema=m.schema_checksum, model=getattr(m.model, 'name', None))
+    m._bind(); tid = _id(); versions = dict(schema=m.schema_checksum, model=getattr(m.model, 'name', None), model_sha256=getattr(m.model, 'sha256', None),
+                                       education_generation=m.generation['generation'])
     m.per.lit.execute('INSERT INTO turn VALUES(?,?,?,?,?,?,?,?,?,?)', (tid, conversation, n, speaker, mode, text, json.dumps(basis, ensure_ascii=False), int(abstained),
                                                                        json.dumps(versions), store.now()))
     m.per.lit.commit(); return tid

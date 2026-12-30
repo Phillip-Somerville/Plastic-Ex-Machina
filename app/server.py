@@ -16,12 +16,12 @@ from flask import Flask, jsonify, request, send_from_directory
 from ingest import Machine, start_conversation, record_turn, record_feedback, designate
 from query import Query
 from seqmodel import FrozenModel
-import teach as T, store, iterator as I, estate_io as IO, classifier as C, reinterpret as RI
+import teach as T, store, iterator as I, estate_io as IO, classifier as C, reinterpret as RI, generation as GEN
 from store import unpack_ints
 
 if not os.path.exists(os.path.join(A.personal, 'literal.sqlite')): Machine.create_personal(A.personal, A.education, owner='operator')
-MODEL = os.path.join(A.education, 'neural', 'spr_type_s0_n3000')
-M = Machine(A.education, A.personal, A.nltk, model=FrozenModel(MODEL)); Q = Query(M); T.ensure(M)
+OPERATIONAL, _GEN = GEN.load_operational(A.education)          # the generation's designated generator, checksum-verified
+M = Machine(A.education, A.personal, A.nltk, model=OPERATIONAL); Q = Query(M); T.ensure(M)
 LOCK = threading.Lock(); app = Flask(__name__, static_folder=os.path.join(HERE, 'static'))
 CONV = {'id': None}
 def conv():
@@ -148,7 +148,9 @@ def status():
         cap = Q.capacity()
         w = {f: hashlib.sha256(open(os.path.join(A.education, 'neural', f), 'rb').read()).hexdigest()[:16] for f in sorted(os.listdir(os.path.join(A.education, 'neural'))) if f.endswith('.safetensors')}
         meta = M.per.meta('literal', 'estate'); edu = M.edu.meta('literal', 'estate')
-        return ok(education=dict(generation=edu.get('generation'), frozen=edu.get('frozen'), passages=cap['education']['passages'], bytes=cap['education']['bytes']),
+        gname = M.generation['generation'] if M.generation['record'] == 'GENERATION.json' else edu.get('generation')   # legacy gen1 shows its frozen name
+        return ok(education=dict(generation=gname, internal_generation=edu.get('generation'), generation_record=M.generation['record'], frozen=edu.get('frozen'),
+                                 passages=cap['education']['passages'], bytes=cap['education']['bytes']), generator=M.model.identity(),
                   personal=dict(meta, passages=cap['personal']['passages'], bytes=cap['personal']['bytes'], budget=cap['personal']['budget'], queue=cap['personal']['queue']),
                   weights=w, model=M.model.name, schema=M.schema_checksum[:16], questions_open=len(T.questions(M)))
 

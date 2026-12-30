@@ -1,0 +1,338 @@
+{
+ "M1 generation": {
+  "ok": true,
+  "gen1_seal_mismatch": [],
+  "gen1_unsealed_files": [],
+  "gen2_seal_mismatch": [],
+  "gen2_unsealed_files": [],
+  "stores_byte_identical": true,
+  "gen2_files": 11,
+  "gen2_verification": {
+   "certificates": 53388,
+   "passages": 1230,
+   "postings_equal_recount": true
+  },
+  "gen1_resolves_to": {
+   "generation": "education-gen1",
+   "generator": "spr_type_s0_n3000",
+   "record": "legacy sqlite metadata"
+  },
+  "gen2_resolves_to": {
+   "generation": "education-gen2",
+   "generator": "sym_type_s0_n3000",
+   "parent": "education-gen1"
+  }
+ },
+ "M2a SPR path reproduces its frozen probe": {
+  "ok": true,
+  "gen1_max_deviation": 0.0,
+  "gen2_instrument_max_deviation": 0.0,
+  "tokens": 38,
+  "architecture": "spr"
+ },
+ "M2b both paths equal the sealed harness forward": {
+  "ok": true,
+  "windows": 200,
+  "spr": {
+   "max_logit_diff": 1.9073486328125e-05,
+   "max_bits_diff": 5.7220458984375e-06,
+   "mean_bits": [
+    5.034526348114014,
+    5.034526348114014
+   ]
+  },
+  "sym": {
+   "max_logit_diff": 1.71661376953125e-05,
+   "max_bits_diff": 7.62939453125e-06,
+   "mean_bits": [
+    5.010977268218994,
+    5.010977268218994
+   ]
+  },
+  "sym_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5"
+ },
+ "M2c Arm A probe reproduces": {
+  "ok": true,
+  "max_deviation": 0.0,
+  "probe_symbol_bits": {
+   "spr": 6.310730193790636,
+   "sym": 5.757528149767926
+  }
+ },
+ "M2d word-blindness in operation": {
+  "ok": true,
+  "words_substituted": 29,
+  "of": 39,
+  "sym_max_change": 0.0,
+  "spr_positive_control_max_change": 6.793363571166992
+ },
+ "M2e dispatch and checksum verification": {
+  "ok": true,
+  "unknown_head_refused": true,
+  "wrong_checksum_refused": true,
+  "gen2_operational": {
+   "model": "sym_type_s0_n3000",
+   "architecture": "sym",
+   "sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+   "generation": "education-gen2"
+  },
+  "gen1_operational": {
+   "model": "spr_type_s0_n3000",
+   "architecture": "spr",
+   "sha256": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+   "generation": "education-gen1"
+  }
+ },
+ "M3 provenance (append-only)": {
+  "ok": true,
+  "binds": [
+   {
+    "generation": "education-gen1",
+    "generator": "spr_type_s0_n3000",
+    "sha": "599b4af8bc4c"
+   },
+   {
+    "generation": "education-gen2",
+    "generator": "sym_type_s0_n3000",
+    "sha": "a691f2324199"
+   },
+   {
+    "generation": "education-gen1",
+    "generator": "spr_type_s0_n3000",
+    "sha": "599b4af8bc4c"
+   }
+  ],
+  "ingest_surprise": [
+   {
+    "model": "spr_type_s0_n3000",
+    "generation": "education-gen1",
+    "bits": 4.5376
+   },
+   {
+    "model": "sym_type_s0_n3000",
+    "generation": "education-gen2",
+    "bits": 5.1245
+   },
+   {
+    "model": "spr_type_s0_n3000",
+    "generation": "education-gen1",
+    "bits": 4.3205
+   }
+  ],
+  "turn_versions": {
+   "schema": "979fe05cb193e445693cc2a4ea512f77d8d56bc259c4239ab770d28a062f2ab1",
+   "model": "sym_type_s0_n3000",
+   "model_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+   "education_generation": "education-gen2"
+  },
+  "creation_metadata_unchanged": true
+ },
+ "M4 rollback drill": {
+  "ok": true,
+  "earlier_events_byte_identical": true,
+  "earlier_queue_unchanged": true,
+  "experience_retained": {
+   "passages": 3,
+   "reingest_after_rollback": "duplicate"
+  },
+  "scores_equal_direct_recomputation": {
+   "phase1_spr": 0.0,
+   "phase2_sym": 0.0,
+   "phase3_spr_after_rollback": 0.0
+  },
+  "personal_estate_verifies": true,
+  "spr_probe_after_rollback": "exact"
+ },
+ "M3b creation on gen2 names its generation": {
+  "ok": true,
+  "create_event": {
+   "education_generation": "education-v1",
+   "education_generation_record": "education-gen2"
+  }
+ },
+ "M5 threshold analysis": {
+  "ok": true,
+  "passages": 274,
+  "threshold": 6.0,
+  "queued_spr": 2,
+  "queued_sym": 0,
+  "queued_both": 0,
+  "queued_spr_only": 2,
+  "queued_sym_only": 0,
+  "mean_passage_bits": {
+   "spr": 5.005314269346,
+   "sym": 5.000896853631888
+  },
+  "median": {
+   "spr": 4.985225129878881,
+   "sym": 5.0046896837266
+  },
+  "quantiles_90": {
+   "spr": 5.431237891589743,
+   "sym": 5.292906080937985
+  },
+  "max": {
+   "spr": 6.390665758137642,
+   "sym": 5.808400831250257
+  },
+  "mean_shift_sym_minus_spr": -0.004417415714112054,
+  "shift_short_passages": 0.021794013016292826,
+  "shift_long_passages": -0.03062884444451693
+ },
+ "M5b_short_prefix_threshold": {
+  "12": {
+   "mean": {
+    "spr": 5.03167923851904,
+    "sym": 5.153982334066363
+   },
+   "shift": 0.12230309554732292,
+   "above_threshold": {
+    "spr": 54,
+    "sym": 53
+   },
+   "of": 274
+  },
+  "24": {
+   "mean": {
+    "spr": 4.942754079881844,
+    "sym": 5.037135155383829
+   },
+   "shift": 0.09438107550198577,
+   "above_threshold": {
+    "spr": 28,
+    "sym": 23
+   },
+   "of": 274
+  },
+  "48": {
+   "mean": {
+    "spr": 4.9295294221661585,
+    "sym": 4.969797373828722
+   },
+   "shift": 0.04026795166256354,
+   "above_threshold": {
+    "spr": 13,
+    "sym": 8
+   },
+   "of": 274
+  }
+ },
+ "M5_existing_personal_estates_counts_only": {
+  "explore-test-3": {
+   "passages": 5,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-3-snapshot-at-p1": {
+   "passages": 2,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-4": {
+   "passages": 5,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-4-snapshot-at-p1": {
+   "passages": 2,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-5": {
+   "passages": 5,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-5-snapshot-at-p1": {
+   "passages": 2,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-6": {
+   "passages": 5,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-6-snapshot-at-p1": {
+   "passages": 2,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-7": {
+   "passages": 5,
+   "queued_predictive_surprise": 0
+  },
+  "explore-test-7-snapshot-at-p1": {
+   "passages": 2,
+   "queued_predictive_surprise": 0
+  },
+  "p-cli": {
+   "passages": 1,
+   "queued_predictive_surprise": 0
+  },
+  "p-test": {
+   "passages": 1,
+   "queued_predictive_surprise": 0
+  },
+  "pem-ui-1": {
+   "passages": 4,
+   "queued_predictive_surprise": 3
+  },
+  "pem-ui-2": {
+   "passages": 4,
+   "queued_predictive_surprise": 3
+  },
+  "pem-ui-3": {
+   "passages": 4,
+   "queued_predictive_surprise": 3
+  },
+  "pem-ui-4": {
+   "passages": 4,
+   "queued_predictive_surprise": 3
+  },
+  "recruit-test-1": {
+   "passages": 4,
+   "queued_predictive_surprise": 0
+  },
+  "recruit-test-2": {
+   "passages": 4,
+   "queued_predictive_surprise": 0
+  },
+  "recruit-test-3": {
+   "passages": 4,
+   "queued_predictive_surprise": 0
+  },
+  "t-dumps2": {
+   "passages": 1230,
+   "queued_predictive_surprise": 0
+  },
+  "t-restore": {
+   "passages": 1230,
+   "queued_predictive_surprise": 0
+  },
+  "t-restore2": {
+   "passages": 1230,
+   "queued_predictive_surprise": 0
+  },
+  "teach-test-1": {
+   "passages": 2,
+   "queued_predictive_surprise": 1
+  },
+  "teach-test-2": {
+   "passages": 4,
+   "queued_predictive_surprise": 2
+  },
+  "teach-test-3": {
+   "passages": 4,
+   "queued_predictive_surprise": 2
+  },
+  "teach-test-4": {
+   "passages": 5,
+   "queued_predictive_surprise": 3
+  }
+ },
+ "M6 seals after all tests": {
+  "ok": true,
+  "gen1": {
+   "mismatch": [],
+   "unsealed": []
+  },
+  "gen2": {
+   "mismatch": [],
+   "unsealed": []
+  }
+ },
+ "all_pass": true
+}
