@@ -116,9 +116,7 @@ The wall times come from different runs on a shared machine and are not comparab
 
 1. **A word-blind symbolic generator can be educated.** At a matched budget it learns symbolic competence well beyond conserved symbol counts (−0.77 bits per token against N4).
 2. **With the sealed acquisition and lift, it matches the inherited architecture and here does better.** It beats the symbol-plus-residual system by about 0.09 bits per token overall. Acquisition, relevance and lift are all retained, and the lift contributes more to it than to SPR.
-3. **The word residual did not earn its 5.56 million parameters at this budget.** Removing it improved symbol prediction, most of all after novel words, where the residual is absent at the input. It improved symbol prediction on known words too.
-
-   A plausible account, not tested here: with 6.1 million training tokens, the residual table fits training-specific word detail that generalises worse than the symbol stream. It also leaves the model in a regime it rarely trains on (residual zero) whenever an unknown word appears. Whether a larger budget would change this is not tested and needs a fresh registration.
+3. **At this budget, within the existing symbolic interface, dedicated lexical neural parameters were unnecessary.** Removing the 5.56 million-parameter word residual, an 89.8% reduction in neural parameters, improved symbol prediction overall, on known words, and most of all after novel words. No mechanism is attributed to this, whether regularisation, overfitting or geometric simplification: none was tested. Whether a different budget would change it is also untested and would need a fresh registration.
 4. **The loop now runs without lexical weights.** Literal identity enters only through conserved evidence: extraction, acquisition at historical cursors, and the lift. It does not enter through learned word parameters. This bears directly on the aim of a machine that reasons with what it remembers rather than storing it in weights. It does not by itself show reasoning.
 
 **Limits.**
