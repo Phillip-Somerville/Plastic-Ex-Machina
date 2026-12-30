@@ -169,7 +169,7 @@ def assimilate(m, form):
 def after_ingest(m, pid):
     """Hook for every ingestion: ask about unfamiliar literals, link taught words' new occurrences, and apply their
     current symbol to the new thread."""
-    ensure(m); asked = ask(m, pid); taught = sorted({f for (f,) in m.per.lit.execute('SELECT form FROM instruction')})
+    ensure(m); asked = ask(m, pid) if pid in m.per.eligible() else []; taught = sorted({f for (f,) in m.per.lit.execute('SELECT form FROM instruction')})
     out = dict(asked=asked, linked=0, assimilated=[])
     th, = m.per.lit.execute('SELECT thread FROM passage WHERE id=?', (pid,)).fetchone(); xs = unpack_ints(th)
     forms = dict(m.per.lit.execute("SELECT id, form FROM unit WHERE kind='word'")); here = {forms[xs[i]].lower() for i in range(1, len(xs) - 1, 3)}

@@ -13,7 +13,7 @@ Ingestion of one passage:
 """
 import os, sys, json, uuid, hashlib, collections, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import store, classifier as C, derive as DV, generation as GEN
+import store, classifier as C, derive as DV, generation as GEN, eligibility as EL
 from store import Estate, pack_ints, unpack_ints, ctx_key, KIND
 
 class Machine:
@@ -104,6 +104,17 @@ class Machine:
             flat.append('</p>'); so.append(('punct', '</p>')); st.append(('punct', '</p>'))
         return flat, so, st, uncertain
 
+    def _eligible_units(self):
+        """Word units held by experiential personal passages, or None when every personal passage is experiential."""
+        P = self.per; ev = P.evidence(); el = {p for p, (st, _) in ev.items() if st == EL.EXPERIENTIAL}
+        if len(el) == len(ev): return None
+        key = (len(ev), len(el))
+        if getattr(self, '_eu', (None,))[0] != key:
+            ids = set()
+            for pid, th in P.lit.execute('SELECT id, thread FROM passage'):
+                if pid in el: xs = unpack_ints(th); ids.update(xs[i] for i in range(1, len(xs) - 1, 3))
+            self._eu = (key, ids)
+        return self._eu[1]
     def counts_of(self, flat, zs_ids, lex_ids, punct, offset):
         cnt = collections.defaultdict(collections.Counter); start = 0
         for i in range(len(flat) + 1):
@@ -133,11 +144,13 @@ class Machine:
         self._bind(); pid = str(uuid.uuid4()); sid = source or 'operator'
         src = dict(id=sid, family='personal', domain=None, author='operator', title=title, date=None, licence='private', url=None, role='personal')
         # 1-2: conserve and certify (each new unit verified by exact round trip inside Estate.unit)
-        known = lambda k, f: (k, f) in P._units or (k, f) in self.edu._units
+        eu = self._eligible_units()          # a unit counts as known only if experiential evidence holds it (I5)
+        known = lambda k, f: (k, f) in self.edu._units or ((k, f) in P._units and (eu is None or P._units[(k, f)] in eu))
         info_new = sum(1 for m in store.WORD.finditer(literal) if not known('word', store.case_code(m.group(0))[1]))
         rec = dict(id=pid, source=sid, item=title, split=None, role='personal', protected=protected, literal=literal, literal_sha256=sha,
                    kind=kind, corrects=corrects, family='personal', title=title, **(extra or {}))
         info = P.add_passage(rec, src)
+        status, route = P.evidence()[pid]; table = 'posting' if status == EL.EXPERIENTIAL else EL.DERIVED_TABLE
         # 4: classify (frozen schema v1)
         paras = self.tokens(literal); flat, so, st, uncertain = self.classify(paras)
         lex = [P.lexeme(self.clf.fold(w)) if w not in ('</p>',) else P.lexeme('</p>') for w in flat]
@@ -150,7 +163,7 @@ class Machine:
         novel_cfg = self.novel_configurations(flat, st)
         # 5: counts (both representations)
         punct = {P._sym[z] for z in P._sym if z[0] == 'punct' or z[1] == 'PH'}
-        P.add_counts(self.counts_of(flat, zt, lex, punct, 0)); P.add_counts(self.counts_of(flat, zo, lex, punct, 10))
+        P.add_counts(self.counts_of(flat, zt, lex, punct, 0), table); P.add_counts(self.counts_of(flat, zo, lex, punct, 10), table)
         # 6b: predictive surprise from the frozen sequence model
         surprise = self.prospective_surprise(flat)
         # 7: queue
@@ -159,11 +172,13 @@ class Machine:
         if uncertain['unseen in education']: reasons.append(('words unseen in education', uncertain['unseen in education']))
         if novel_cfg['share'] > 0.25: reasons.append(('novel configurations', round(novel_cfg['share'], 3)))
         if surprise and surprise['symbol_bits'] > 6.0: reasons.append(('predictive surprise', round(surprise['symbol_bits'], 3)))
+        if status != EL.EXPERIENTIAL: reasons = []       # conserved, not evidence: nothing is queued for learning from it
         for r, s in reasons: P.asc.execute('INSERT INTO queue VALUES(?,?,?,?)', (pid, r, s, store.now()))
         report = dict(status='ingested', passage=pid, words=len(words), literal_units_new=info['new_units'], words_new_to_both_estates=info_new,
                       tokens=len(flat), aligned_share=round(share, 4), uncertain=dict(uncertain), novel_configurations=novel_cfg, surprise=surprise,
                       queued=reasons, seconds=round(time.time() - t0, 3), weights_changed=False, provenance=self.provenance())
         if exception: report['education_duplicate_exception'] = exception
+        if status != EL.EXPERIENTIAL: report['evidence'] = dict(status=status, route=route, policy=EL.POLICY, counted_in=table)
         P.log('ingest', **{k: v for k, v in report.items() if k not in ('novel_configurations',)}); P.lit.commit(); P.asc.commit()
         return report
 

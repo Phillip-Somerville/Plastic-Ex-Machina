@@ -1,0 +1,119 @@
+{
+ "policy": "pem-eligibility/e1",
+ "rules_sha256": "c151ae2a1d68571e6f1eaa1609f7643eba5b95f192662e617bbdd5d9ccce4423",
+ "estates": 434,
+ "by_status": {
+  "experiential": 74683,
+  "machine-derived": 27,
+  "undeclared": 16
+ },
+ "needing_recount": {
+  "/home/claude/devB/a5-substrate-2/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/devB/a5-substrate/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/devB/a5-v01-3/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/devB/a5-v01/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/devC/scratch4": {
+   "experiential": 3,
+   "machine-derived": 1
+  },
+  "/home/claude/devD/elig2/T": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig2/T-dumps": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig2/T-restored": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig2/T-reversal": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig2/legacy": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/devD/elig3/T": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig3/T-dumps": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig3/T-restored": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig3/T-reversal": {
+   "experiential": 6,
+   "machine-derived": 2,
+   "undeclared": 2
+  },
+  "/home/claude/devD/elig3/legacy": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/stage5/gates-attempt1/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/stage5/gates-attempt2/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/stage5/gates-attempt3/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "/home/claude/stage5/gates/S": {
+   "experiential": 5,
+   "machine-derived": 1
+  }
+ },
+ "by_area": {
+  "accretion": 2,
+  "devA": 13,
+  "devB": 59,
+  "devC": 5,
+  "devD": 16,
+  "estates": 93,
+  "extract": 1,
+  "jabber": 2,
+  "live": 40,
+  "migration": 49,
+  "package": 5,
+  "package2": 8,
+  "stage5": 40,
+  "stagec": 62,
+  "stagecplus": 28,
+  "staged": 11
+ },
+ "named": {
+  "/home/claude/estates/education-gen1": false,
+  "/home/claude/estates/education-gen2": false,
+  "/home/claude/estates/personal": false
+ }
+}

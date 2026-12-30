@@ -1,8 +1,9 @@
 ```
 PLASTIC EX MACHINA: SUBSTRATE SPECIFICATION
-Clause: Recruitment Modes (revision 2)
-Status: endorsed in principle (Phill & Chas, 31 Dec 2026); revised per their
-five refinements. Architectural specification. No new implementation authorised.
+Clause: Recruitment Modes (revision 3)
+Status: revision 2 endorsed in principle (Phill & Chas, 31 Dec 2026); revision 3
+incorporates the accepted I5 correction (section 5, provenance 3.1, fail-closed
+eligibility). Full implementation conformance is not declared.
 
 1. PURPOSE
 The substrate may be recruited by a faculty in response to experience or in
@@ -36,6 +37,11 @@ Each recruitment SHALL expose its cue origin, operation, derivation status,
 recruiting faculty and version, estate generation, derivation version and the
 source addresses recruited. A RECOMBINATION product SHALL identify the joins it
 introduced. Machine-derived lineage SHALL be traceable to its first derived step.
+3.1 The provenance of retrieved source material and the derived status of a
+    product are separate attributes. Recruitment SHALL NOT alter the provenance
+    of the sources it retrieves, whatever its cue origin or operation. An
+    interpretation, hypothetical or recombined product carries its own
+    machine-derived status and cites its sources' unchanged provenance.
 
 4. SEPARATION OF WEIGHTS
 Five classes are distinguished and SHALL NOT be merged in storage:
@@ -55,16 +61,34 @@ Five classes are distinguished and SHALL NOT be merged in storage:
 4.3 Removing an optional ledger SHALL restore exactly the behaviour obtained
     without it, given the same faculty, configuration and estate.
 
-5. ADMISSION
-5.1 Admission is the only act that creates experiential occurrences. Education
-    and personal admission share the same obligations: exact literal
-    conservation, iterator certification, append-only record and provenance.
-5.2 Each admitted passage SHALL record, independently: admission route (e.g.
-    education build, live ingestion, operator-supplied definition, conservation
-    of a turn), derivation version, and evidence eligibility.
-5.3 Routes need not share a derivation procedure. Nothing here asserts their
+5. CONSERVATION AND EVIDENCE ADMISSION
+5.1 Literal conservation and admission into experiential evidence are distinct
+    acts. Conservation records a text exactly, with certificates, provenance
+    and an append-only record, and makes it recoverable and interrogable.
+    Admission into evidence additionally makes its occurrences count in (a) and
+    in every distribution derived from (a).
+5.2 Everything admitted into evidence is conserved. Not everything conserved
+    is admitted. Machine-derived material may be conserved; it SHALL NOT be
+    admitted into evidence.
+5.3 Each conserved passage SHALL record, independently: conservation route
+    (e.g. education build, live ingestion, operator-supplied definition,
+    conservation of a turn), derivation version, and evidence eligibility.
+    Eligibility SHALL be determined by one explicit, versioned policy over
+    conserved, immutable fields, applied identically by every faculty. The
+    policy SHALL fail closed: unknown or undeclared provenance confers no
+    eligibility.
+5.4 Education and personal admission share the obligations of conservation.
+    They need not share a derivation procedure. Nothing here asserts their
     equivalence; the registered live-ingestion equivalence failure stands.
-5.4 Records of interaction (conversation turns, feedback) are not admissions.
+5.5 Records of interaction (conversation turns, feedback) are neither
+    conservation of passages nor admission until designated.
+5.6 Machine-derived and undeclared passages SHALL NOT raise automatic
+    questions or enter learning queues. Explicit interrogation of them uses a
+    separate population and separately labelled results.
+5.7 A recount under a changed policy is exact, reversible and recorded by an
+    appended event (policy version and partition digests); earlier events are
+    never edited. A previous counting policy may be reproduced only for
+    historical verification or isolated rollback testing, labelled as such.
 
 6. RETENTION OF DERIVED PRODUCTS
 6.1 Retaining any product of recruitment is a separate, explicit act, never a
@@ -120,10 +144,10 @@ I3 Teaching changes class (b) only (type counts, type symbols, tags, thread
    merely admitted. Conforms to 4(b) and 5.
 I4 Reinterpretation (by code reading): rewrites type tags, type symbols and type
    counts only. Conforms to 4(b).
-I5 CONFLICT WITH 6.3: conserving a machine turn (feedback with designate =
-   conserve) admits it through ordinary ingestion with source dialogue:machine.
-   Its tokens enter the shared occurrence counts (test: 3,140 -> 3,200).
-   Anticipation excludes such passages at read time; lookup and recall counts
-   do not. Neither sealed checkpoint contains one. Not changed. Requires a
-   migration decision before this clause is adopted.
+I5 CONFLICT WITH 6.3 (found in revision 2; corrected, see
+   docs/I5_CORRECTION_RESULTS.md): conserving a machine turn admitted it
+   through ordinary ingestion with source dialogue:machine, and its tokens
+   entered the shared occurrence counts (test: 3,140 -> 3,200). Anticipation
+   excluded such passages at read time; lookup and recall counts did not.
+   Neither sealed checkpoint contains one.
 ```

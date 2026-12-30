@@ -34,7 +34,7 @@ import os, sys, sqlite3, json, re, collections, datetime
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from store import unpack_ints
-import iterator as I
+import iterator as I, eligibility as EL
 
 PAD = 64                                   # sentinel padding; the widest window is PAD tokens
 BOUND = '</p>'
@@ -198,7 +198,9 @@ class Explorer:
             for rid, p, st, at in A.execute('SELECT rowid, passage, type_symbols, superseded_at FROM thread_history'):
                 if ts(at) >= as_of['time']: hist[p].append((rid, st))
         recs = []
+        el = EL.eligible(Lt)                                 # experiential evidence only (I5); fail-closed policy
         for p, lx, so, st in A.execute('SELECT passage, lex, occ_symbols, type_symbols FROM thread'):
+            if p not in el: continue
             if split is not None and split.get(p) not in self.education_splits: continue
             if as_of is not None:
                 if prow[p][0] > as_of['rowid']: continue

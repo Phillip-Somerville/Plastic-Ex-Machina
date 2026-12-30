@@ -19,11 +19,14 @@ These are the only differences from Version 0.1. Each one is tested explicitly.
 2. **Deterministic tie order.** Literals with equal conditional probability are now ordered by literal. In Version 0.1 their order depended on set iteration, and so on the hash seed.
 3. **`state.implementation`.** A new field naming the implementation.
 
+4. **Evidence eligibility (I5, approved 31 Dec 2026).** Conserved passages that are not evidence (machine-derived or undeclared under `pem-eligibility/e1`) no longer count anywhere. This is effective only for estates holding such passages; none of the sealed or checkpoint estates do. New labelled fields appear only where a passage is not evidence or on explicit request, and the substrate declaration names the policy. These are legitimate additions; unaffected outputs are identical.
+
 ## Version 0.1 findings
 
 - **F1. Historical cursors use current symbols after teaching.** Exception 1 corrects this.
 - **F2. Tie order depends on set order.** This was seen in the gates: G1 found 6 tie-order differences in one run and 10 in another. In A8, two Version 0.1 processes gave different orders on one context (unknown/NNS, four literals tied at 7.15e-5). Exception 2 corrects this.
 - **F3. The historical cache is keyed without symbols.** After teaching, a cached historical index is served stale. Cached and uncached Version 0.1 then disagree at the same cursor (G2: unknown/NN against noun.plant). The substrate binds its cache key to the symbols.
+- **F5. Negative-list exclusion.** Version 0.1 anticipation excludes only `dialogue:machine`, so it admits undeclared provenance. Every other Version 0.1 reader counted conserved machine turns as well (I5). Exception 4 corrects both.
 - **F4. Teaching rewrites threads.** Exact reconstruction must therefore replay ingests and teach events in event order. The substrate does this.
 
 ## Results
@@ -51,3 +54,21 @@ Files are in `estate/tests/devround2/`.
 
 - Two `anticipate_tests` runs in parallel exceeded the 8 GB memory limit and were killed. Both were rerun one at a time. The killed directories were moved aside.
 - During the UI run, the operational-designation server I had started could not bind to its port. An earlier server of mine, running the same code, designation and scratch estate, was still on that port and answered instead. That server was then stopped.
+
+## Combined rerun with the I5 correction (31 Dec 2026)
+
+All suites passed in one sequential run (`estate/tests/devround3/run_all.log`).
+
+| Suite | Result |
+|---|---|
+| Eligibility C0–C8 and the routes under the substrate designation | ALL PASS |
+| Adoption G1–G5 | Pass. G1: 37 identical, 9 tie-order only, 0 other |
+| Stage 5 gates, substrate and Version 0.1 paths | ALL PASS on both |
+| Substrate S1–S8 | ALL PASS |
+| v2 T1–T7 | ALL PASS |
+| Regressions | Estate tests, migration, teach, recruit and explore all pass |
+| A8: pre-change against corrected code | GET routes byte-identical; recall, ask and repair identical |
+| UI, 25 checks | Pass under both designations, with no page errors |
+| Conservation and seals | ok before and after; designation unchanged |
+
+The committed regression results files were restored after the run.

@@ -74,8 +74,10 @@ class Recruiter:
     def refresh(self):
         """Rebuild the personal part from the personal estate's threads, as they stand now."""
         cur, sup = self.current_definitions(); exp, ins = [], []
+        el = self.m.per.eligible()
         for pid, w_, z_ in paragraphs(self.m.per):
             if pid in sup: continue                        # superseded instruction: conserved, never evidence
+            if pid not in el: continue                     # conserved but not experiential evidence (I5)
             (ins if pid in cur else exp).append((w_, z_))
         self._per = [self._collect(exp, 'experience'), self._collect(ins, 'instruction')]
         self._mats = {}; self.superseded_excluded = len(sup)

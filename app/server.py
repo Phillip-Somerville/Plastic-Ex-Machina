@@ -16,7 +16,7 @@ from flask import Flask, jsonify, request, send_from_directory
 from ingest import Machine, start_conversation, record_turn, record_feedback, designate
 from query import Query
 from seqmodel import FrozenModel
-import teach as T, store, iterator as I, estate_io as IO, classifier as C, reinterpret as RI, generation as GEN
+import teach as T, store, iterator as I, estate_io as IO, classifier as C, reinterpret as RI, generation as GEN, eligibility as EL
 from store import unpack_ints
 
 if A.education == 'operational': A.education, DESIGNATION = GEN.designated()   # the append-only operational designation
@@ -35,17 +35,21 @@ def zs(z): return '%s/%s' % z
 def ok(**k): return jsonify(k)
 
 # ------------------------------------------------------------------ recall index (all passages, both estates)
-IDX = {'n': -1}
-def recall_index():
+IDX = {'n': -1}; IDX_D = {'n': -1}
+def recall_index(population='evidence'):
+    """BM25 over conserved literal threads. population 'evidence': experiential passages only (I5); 'not_evidence':
+    a separate population of conserved passages that are not evidence, used only on explicit request (decision D2)."""
+    X = IDX if population == 'evidence' else IDX_D
     n = sum(E.lit.execute('SELECT COUNT(*) FROM passage').fetchone()[0] for E in Q.E)
-    if IDX['n'] == n: return IDX
+    if X['n'] == n: return X
     import lib as Lb
     docs, keys = [], []
     for k, E in enumerate(Q.E):
-        rev = Q.lexrev(k)
+        rev = Q.lexrev(k); el = E.eligible()
         for pid, lx in E.asc.execute('SELECT passage, lex FROM thread'):
+            if (pid in el) != (population == 'evidence'): continue
             docs.append([rev[l] for l in unpack_ints(lx) if rev[l] not in C.P and rev[l] != '</p>']); keys.append((k, pid))
-    IDX.update(n=n, bm=Lb.BM25(docs), keys=keys, docs=docs); return IDX
+    X.update(n=n, bm=Lb.BM25(docs) if docs else None, keys=keys, docs=docs); return X
 
 def provenance(k, pid):
     E = Q.E[k]; r = E.lit.execute('SELECT p.source, p.item, p.role, p.literal_sha256, p.provenance, s.title, s.author, s.licence, s.url, p.ingested FROM passage p '
@@ -57,17 +61,27 @@ def snippet(text, words, width=320):
     low = text.lower(); pos = min([low.find(w) for w in words if low.find(w) >= 0] or [0])
     a = max(0, pos - width // 3); return ('…' if a else '') + text[a:a + width] + ('…' if a + width < len(text) else '')
 
-def recall(text):
-    ix = recall_index(); ws = [M.clf.fold(w) for w in M.clf.tokenize(text) if w not in C.P and w not in C.PH]   # a short query is not a passage: no paragraph rule
-    if not ws: return dict(kind='abstained', reason='no words to recall by')
-    s = ix['bm'].scores([ws])[0]; top = np.argsort(-s)[:5]; out = []
+def _recall_in(ix, ws):
+    out = []
+    if ix['bm'] is None: return out
+    s = ix['bm'].scores([ws])[0]; top = np.argsort(-s)[:5]
     for j in top:
         if s[j] <= 0: break
         k, pid = ix['keys'][j]; lit = Q.E[k].literal(pid); doc = collections.Counter(ix['docs'][j]); match = {w: doc[w] for w in set(ws) if doc[w]}
         out.append(dict(kind='faithful', score=round(float(s[j]), 3), provenance=provenance(k, pid), excerpt=snippet(lit, list(match)), matched=match,
                         checksum_verified=hashlib.sha256(lit.encode()).hexdigest() == provenance(k, pid)['literal_sha256']))
-    return dict(kind='faithful' if out else 'abstained', results=out, method='BM25 over conserved literal threads (lexemes), both estates',
-                reason=None if out else 'no conserved passage shares a word with the request')
+    return out
+def recall(text, include_machine_derived=False):
+    ws = [M.clf.fold(w) for w in M.clf.tokenize(text) if w not in C.P and w not in C.PH]   # a short query is not a passage: no paragraph rule
+    if not ws: return dict(kind='abstained', reason='no words to recall by')
+    out = _recall_in(recall_index(), ws)
+    res = dict(kind='faithful' if out else 'abstained', results=out, method='BM25 over conserved literal threads (lexemes), both estates',
+               reason=None if out else 'no conserved passage shares a word with the request')
+    if include_machine_derived:
+        other = _recall_in(recall_index('not_evidence'), ws)
+        for o in other: st, route = Q.E[1 if o['provenance']['estate'] == 'personal' else 0].evidence()[o['provenance']['passage']]; o['evidence'] = dict(status=st, route=route, policy=EL.POLICY)
+        res['not_evidence'] = dict(label='conserved, not experiential evidence; a separate population, scored apart', results=other)
+    return res
 
 # ------------------------------------------------------------------ association (VSSM, literal, LSA), built lazily
 ASSOC = {}
@@ -86,7 +100,8 @@ def assoc_tables():
     lit = collections.defaultdict(collections.Counter)      # literal: word -> neighbouring words, education training + personal
     for k, E in enumerate(Q.E):
         rev = Q.lexrev(k); q = "SELECT t.lex FROM thread t JOIN passage p ON 0" if False else None
-        ids = [p for (p,) in (E.lit.execute("SELECT id FROM passage WHERE split='train'") if k == 0 else E.lit.execute('SELECT id FROM passage'))]
+        el = E.eligible()
+        ids = [p for (p,) in (E.lit.execute("SELECT id FROM passage WHERE split='train'") if k == 0 else E.lit.execute('SELECT id FROM passage')) if p in el]
         for pid in ids:
             L = [rev[l] for l in unpack_ints(E.asc.execute('SELECT lex FROM thread WHERE passage=?', (pid,)).fetchone()[0])]
             for i, w in enumerate(L):
@@ -182,7 +197,7 @@ def converse():
     d = request.get_json(); mode = d.get('mode'); text = d.get('text', '').strip(); cid = conv()
     with LOCK:
         op = record_turn(M, cid, 'operator', mode, text)
-        if mode == 'recall': out = recall(text)
+        if mode == 'recall': out = recall(text, include_machine_derived=bool(d.get('include_machine_derived')))
         elif mode == 'ask':
             w = text.split()[0].strip('?.,"\u201c\u201d').lower() if text else ''
             look = Q.lookup(w); ent = T.entry(M, w); found = look['education']['counted_occurrences'] + look['personal']['counted_occurrences']
@@ -253,6 +268,10 @@ def passages():
     with LOCK:
         rows = E.lit.execute('SELECT p.id, p.source, COALESCE(p.item, s.title), p.n_occ, p.role, p.provenance FROM passage p LEFT JOIN source s ON s.id=p.source ORDER BY p.rowid DESC').fetchall()
         out = [dict(passage=r[0], source=r[1], title=r[2] or json.loads(r[5] or '{}').get('title'), words=r[3], role=r[4], kind=json.loads(r[5] or '{}').get('kind', 'passage')) for r in rows]
+        ev = E.evidence()
+        for o in out:
+            st, route = ev[o['passage']]
+            if st != EL.EXPERIENTIAL: o['evidence'] = dict(status=st, route=route, policy=EL.POLICY)
         if qx: out = [o for o in out if qx in (o['title'] or '').lower() or qx in (o['source'] or '').lower()]
         return ok(kind='faithful', estate=est, total=len(out), passages=out[:200])
 

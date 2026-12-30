@@ -1,0 +1,38 @@
+conservation before: 0
+seals before: {"ok": true, "
+eligibility C0-C8: ALL PASS
+routes (substrate designation): all_pass True 
+routes (Version 0.1 designation, informative): all_pass False 
+adoption G1-G5: True
+stage 5 gates, substrate: ALL PASS
+stage 5 gates, Version 0.1: ALL PASS
+substrate S1-S8: ALL PASS
+v2 T1-T7: ALL PASS
+estate tests: test 11: PASS {"frozen_files": 11, "changed": []} ALL PASS 301 s 
+migration: ALL PASS
+teach: True
+recruit: True
+explore: True
+A8 old vs corrected code: True
+UI ui-sub: 25 pass [] errors []
+UI ui-op: 25 pass [] errors []
+conservation after: 0
+seals after: {"ok": true, "
+designation unchanged: yes
+4ae8b7bd32f60a29
+514dacfe60496a8f
+ M app/server.py
+ M docs/RECRUITMENT_MODES_CLAUSE.md
+ M estate/estate_io.py
+ M estate/explore.py
+ M estate/ingest.py
+ M estate/query.py
+ M estate/recruit.py
+ M estate/reinterpret.py
+ M estate/store.py
+ M estate/substrate.py
+ M estate/teach.py
+?? estate/eligibility.py
+?? estate/tests/eligibility_routes.py
+?? estate/tests/eligibility_tests.py
+run_all done

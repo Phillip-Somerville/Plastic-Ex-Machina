@@ -1,0 +1,119 @@
+{
+ "C2 routes identical to the control estate": {
+  "ok": false,
+  "routes": {
+   "/api/associate?word=toves": true,
+   "/api/associate?word=rath": true,
+   "/api/associate?word=zorblatt": true,
+   "/api/unit?form=toves": true,
+   "/api/symbols": true,
+   "/api/questions": true,
+   "/api/converse {\"mode\": \"recall\", \"text\": \"zorblatt toves\"}": true,
+   "/api/converse {\"mode\": \"recall\", \"text\": \"flarn gribble\"}": true,
+   "/api/converse {\"mode\": \"recall\", \"text\": \"evening wabe\"}": true,
+   "/api/converse {\"mode\": \"ask\", \"text\": \"zorblatt?\"}": true,
+   "/api/converse {\"mode\": \"ask\", \"text\": \"flarn?\"}": true,
+   "/api/converse {\"mode\": \"ask\", \"text\": \"toves?\"}": true,
+   "/api/converse {\"mode\": \"repair\", \"text\": \"the ___ walked slowly down\"}": true,
+   "/api/anticipate {\"context\": \"A zorblatt was seen by the\"}": false
+  },
+  "note": "anticipation compared without estate identity, cursor, evidence revision and the exclusion count, which describe the estate (event ids differ)"
+ },
+ "C1 explicit recall: separate population, labelled (D2)": {
+  "ok": true,
+  "evidence_results": [
+   "e2"
+  ],
+  "not_evidence_results": [
+   [
+    "dialogue:machine",
+    "machine-derived",
+    "conserved machine turn"
+   ],
+   [
+    "dialogue:robot",
+    "undeclared",
+    "undeclared dialogue"
+   ],
+   [
+    "dialogue:machine",
+    "machine-derived",
+    "conserved machine turn"
+   ],
+   [
+    "operator",
+    "undeclared",
+    "undeclared route"
+   ]
+  ],
+  "default_recall_has_no_not_evidence_key": true
+ },
+ "C1 listing: conserved passages listed, labelled only when not evidence": {
+  "ok": true,
+  "labelled": [
+   {
+    "policy": "pem-eligibility/e1",
+    "route": "conserved machine turn",
+    "status": "machine-derived"
+   },
+   {
+    "policy": "pem-eligibility/e1",
+    "route": "undeclared route",
+    "status": "undeclared"
+   },
+   {
+    "policy": "pem-eligibility/e1",
+    "route": "undeclared dialogue",
+    "status": "undeclared"
+   },
+   {
+    "policy": "pem-eligibility/e1",
+    "route": "conserved machine turn",
+    "status": "machine-derived"
+   }
+  ],
+  "control_labels": []
+ },
+ "C7 passage views: provenance unchanged, label separate": {
+  "ok": true,
+  "labelled_views": {
+   "a6ae2b80-f5d5-5e92-8337-4e14e467adba": {
+    "note": "conserved exactly; not experiential evidence",
+    "policy": "pem-eligibility/e1",
+    "route": "conserved machine turn",
+    "status": "machine-derived"
+   },
+   "27944b70-9f53-5af5-bf0c-5b03ff715bc8": {
+    "note": "conserved exactly; not experiential evidence",
+    "policy": "pem-eligibility/e1",
+    "route": "undeclared route",
+    "status": "undeclared"
+   },
+   "a74988c8-c90d-58af-aae7-112400d11423": {
+    "note": "conserved exactly; not experiential evidence",
+    "policy": "pem-eligibility/e1",
+    "route": "undeclared dialogue",
+    "status": "undeclared"
+   },
+   "decafef2-bedc-5b97-abf5-b25f2f335cbc": {
+    "note": "conserved exactly; not experiential evidence",
+    "policy": "pem-eligibility/e1",
+    "route": "conserved machine turn",
+    "status": "machine-derived"
+   }
+  },
+  "shared_views_identical": true
+ },
+ "C2 capacity: experiential word occurrences equal; not-evidence labelled": {
+  "ok": true,
+  "T": {
+   "word_occurrences": 646,
+   "not_evidence": 49
+  },
+  "K": {
+   "word_occurrences": 646
+  }
+ },
+ "all_pass": false,
+ "designation": "operational"
+}

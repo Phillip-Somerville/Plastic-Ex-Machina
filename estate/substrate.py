@@ -20,6 +20,7 @@ import os, json, math, hashlib, sqlite3, collections
 from collections import OrderedDict
 import numpy as np
 from store import unpack_ints
+import eligibility as EL
 CONTRACT = 'pem-substrate/1'; DERIVATION = 'v1'
 D_ABS, LAMBDA = 0.75, 0.5
 EDGE, BOUND = '#', '</p>'
@@ -236,7 +237,7 @@ def personal_history(per_root):
     th = {p: (lx, st) for p, lx, st in A.execute('SELECT passage, lex, type_symbols FROM thread')}
     has = A.execute("SELECT name FROM sqlite_master WHERE name='thread_history'").fetchone()
     hist = A.execute('SELECT rowid, passage, type_symbols, superseded_at, reason FROM thread_history ORDER BY rowid').fetchall() if has else []
-    events = L.execute('SELECT id, at, kind, details FROM event ORDER BY id').fetchall(); src = dict(L.execute('SELECT id, source FROM passage'))
+    events = L.execute('SELECT id, at, kind, details FROM event ORDER BY id').fetchall(); el = EL.eligible(L)   # fail-closed eligibility (I5)
     teach_events = [(e, at, json.loads(d)) for e, at, k, d in events if k == 'teach']
     by_pass = collections.defaultdict(list)
     for _, pid, old, at, note in hist:
@@ -248,7 +249,7 @@ def personal_history(per_root):
         if k != 'ingest': continue
         pid = json.loads(d).get('passage')
         if pid not in th: continue
-        if src.get(pid) in MACHINE_SOURCES: excluded.append(eid); continue
+        if pid not in el: excluded.append(eid); continue
         lx = [lexf[i] for i in unpack_ints(th[pid][0])]; cur = [symf[i] for i in unpack_ints(th[pid][1])]
         ch = by_pass.get(pid, [])
         states = []                       # [(effective from event, type symbols)]: at ingestion, then each reassignment
@@ -288,7 +289,8 @@ class Substrate:
     def declaration(self):
         return dict(contract=CONTRACT, derivation=DERIVATION, inventory_sha256=INVENTORY_SHA256, inventory_size=K, core_sha256=CORE_SHA256,
                     ladder='six-level joint-provenance', D=D_ABS, lift_lambda=LAMBDA, education_evidence='training partition',
-                    personal_evidence='experiential ingest events before the cursor; machine-derived excluded; threads as at the cursor')
+                    personal_evidence='experiential ingest events before the cursor; machine-derived excluded; threads as at the cursor',
+                    evidence_eligibility=EL.POLICY)
     def context(self, text=None, forms=None, symbols=None):
         if text is not None:
             if self.m is None: raise ValueError('a text context needs a classifier; pass forms and symbols instead')

@@ -1,0 +1,172 @@
+{
+ "S1 substrate interrogable with no numerical faculty": {
+  "ok": true,
+  "torch_loaded": false,
+  "seqmodel_loaded": false,
+  "evidence_sum": 1.0,
+  "unseen_in_range": true,
+  "top": "unknown/NNS",
+  "top_literal": "toves",
+  "normalised_literal_kept_beside_exact": true,
+  "availability": {
+   "education": 0,
+   "personal": 3
+  },
+  "core": "1e14e387e8a09afec1974f037e5c8775dabdde8b5b36e53a10cfc79ec795d2a3"
+ },
+ "S2 Arm A through the contract equals operational anticipation": {
+  "ok": true,
+  "contexts": 6,
+  "identical": 6,
+  "historical_cursor_identical": true,
+  "note": "compared as sets of literals with every value; the substrate breaks probability ties by literal, the operational code by set order"
+ },
+ "S3 contract: rejection, validation, abstention, request contents": {
+  "ok": true,
+  "incompatible_rejected": {
+   "inventory": true,
+   "derivation": true,
+   "contract": true
+  },
+  "invalid_rejected": {
+   "length": true,
+   "non-finite": true,
+   "unnormalised": true
+  },
+  "abstention": "abstained",
+  "word_blind_request_has_no_forms": true,
+  "literal_reading_request_has_forms": true,
+  "request_fields": [
+   "contract",
+   "cursor",
+   "derivation",
+   "evidence_revision",
+   "inventory_sha256",
+   "symbols"
+  ],
+  "faculty_logsumexp": {
+   "sym_type_s0_n3000": 2.7884844142800717e-07,
+   "spr_type_s0_n3000": 2.246112736683927e-07,
+   "count-N4": 1.1102230246251565e-16
+  }
+ },
+ "S4 alternative faculties through the contract": {
+  "ok": true,
+  "spr_type_s0_n3000": {
+   "kind": "prospective",
+   "lift": "sealed lift, lambda = 0.5",
+   "top_symbol": "unknown/NNS",
+   "top_literal": "toves",
+   "lifted_equals_faculty": false,
+   "declares": {
+    "reads_literals": true,
+    "uses_substrate_evidence": false
+   },
+   "provenance": [
+    "anticipation_id",
+    "context_lexemes",
+    "evidence",
+    "faculty",
+    "label",
+    "lift",
+    "substrate"
+   ]
+  },
+  "count-N4": {
+   "kind": "prospective",
+   "lift": "not applied: the faculty is itself derived from substrate evidence (no double counting)",
+   "top_symbol": "fn.role/IN",
+   "top_literal": "of",
+   "lifted_equals_faculty": true,
+   "declares": {
+    "reads_literals": false,
+    "uses_substrate_evidence": true
+   },
+   "provenance": [
+    "anticipation_id",
+    "context_lexemes",
+    "evidence",
+    "faculty",
+    "label",
+    "lift",
+    "substrate"
+   ]
+  },
+  "note": "demonstrates interoperability only; no predictive-performance claim"
+ },
+ "S5 exact reconstruction of procedural weights from conserved history": {
+  "ok": true,
+  "checkpoint 2 (Jabberwocky and Humpty Dumpty)": {
+   "threads": true,
+   "history": true,
+   "postings": true,
+   "type_tags": true,
+   "lexemes": true,
+   "symbols": true,
+   "passages": 2,
+   "history_rows": 0,
+   "verify": true
+  },
+  "scratch estate with teaching": {
+   "threads": true,
+   "history": true,
+   "postings": true,
+   "type_tags": true,
+   "lexemes": true,
+   "symbols": true,
+   "passages": 4,
+   "history_rows": 2,
+   "verify": true
+  },
+  "scope": "threads (lexemes, occurrence and type symbols, literal alignment), thread history, postings, type tags, lexeme and symbol tables; from literals, the v1 derivation, the event log and instruction records"
+ },
+ "S6 historical cursors use the symbols available at that time": {
+  "ok": true,
+  "substrate_at_cursor_before_teaching": [
+   "unknown",
+   "NN"
+  ],
+  "substrate_now": [
+   "noun.plant",
+   "NN"
+  ],
+  "operational_anticipation_at_same_cursor": [
+   "noun.plant",
+   "NN"
+  ],
+  "finding": "the operational anticipation (estate/anticipate.py, unchanged) reads current threads even at a historical cursor, so after teaching it shows reassigned symbols for earlier passages"
+ },
+ "S7 bounded caches: limits enforced, exact rebuild after eviction": {
+  "ok": true,
+  "calls": 7,
+  "results_identical_to_unbounded": true,
+  "cache_state": {
+   "limits": {
+    "max_personal": 1,
+    "max_historical": 1,
+    "max_tokens": 600
+   },
+   "held": {
+    "base": 1,
+    "personal": 1,
+    "historical": 1
+   },
+   "tokens_held": 258,
+   "counters": {
+    "built_base": 1,
+    "built_personal": 4,
+    "evicted_budget": 3,
+    "hit_base": 6,
+    "built_historical": 3,
+    "evicted_historical": 1,
+    "evicted_personal": 1
+   }
+  }
+ },
+ "S8 substrate and faculties write nothing": {
+  "ok": true,
+  "estates_unchanged": true,
+  "operational_designation_unchanged": true
+ },
+ "all_pass": true
+}

@@ -1,0 +1,253 @@
+{
+ "C0 fail-closed predicate (unit cases)": {
+  "ok": true,
+  "cases": 15,
+  "failures": [],
+  "unknown_policy_refused": true,
+  "policy": "pem-eligibility/e1",
+  "rules_sha256": "c151ae2a1d68571e6f1eaa1609f7643eba5b95f192662e617bbdd5d9ccce4423",
+  "note": "education-train with a dialogue source stays education build: the education estate is sealed and has no dialogue passages (survey of 418 estates)"
+ },
+ "C5a checkpoints: no change under the policy": {
+  "ok": true,
+  "ck1": {
+   "changed": false,
+   "derived_table_created": false,
+   "files_unchanged": true,
+   "statuses": {
+    "experiential": 1
+   },
+   "verify": true
+  },
+  "ck2": {
+   "changed": false,
+   "derived_table_created": false,
+   "files_unchanged": true,
+   "statuses": {
+    "experiential": 2
+   },
+   "verify": true
+  }
+ },
+ "C1 conservation of machine-derived material": {
+  "ok": true,
+  "literal_exact": true,
+  "certificate_and_checksum": true,
+  "label": {
+   "status": "machine-derived",
+   "route": "conserved machine turn",
+   "policy": "pem-eligibility/e1",
+   "note": "conserved exactly; not experiential evidence"
+  },
+  "explicit_lookup_zorblatt": 7,
+  "explicit_passages": 3,
+  "designation": [
+   "conserve",
+   "decafef2-bedc-5b97-abf5-b25f2f335cbc"
+  ],
+  "derived_postings_equal": true
+ },
+ "C1b survives export and restore": {
+  "ok": true,
+  "literal": true,
+  "status": "machine-derived",
+  "verify": true,
+  "derived_equal": true
+ },
+ "C2 exclusion: every reader identical to the control estate": {
+  "ok": true,
+  "readers": {
+   "experiential postings (type and occurrence, all kinds)": true,
+   "type assignments after reinterpretation": true,
+   "reinterpretation report": true,
+   "thread type symbols (experiential passages)": true,
+   "lookup counted occurrences and symbols": true,
+   "passages containing a word": true,
+   "retrospective repair": true,
+   "symbol members": true,
+   "capacity: experiential word occurrences and queue": true,
+   "unfamiliar-word questions": true,
+   "ingestion report of a later experiential passage (vocabulary novelty, queue, surprise, novel configurations)": true,
+   "post-ingestion hook of that passage": true,
+   "recruitment digest": true,
+   "recruitment vocabulary (candidate inventory)": true,
+   "recruitment profiles": true,
+   "exploration now": true,
+   "exploration at a historical cursor": true,
+   "anticipation now (distributions, literals, unseen mass)": true,
+   "anticipation at a historical cursor": true
+  },
+  "differences": {},
+  "not_evidence_counts_present": true,
+  "control_has_none": true,
+  "note": "lookup unit presence differs by design: literal conservation keeps machine-only units in the alphabet (C1); counts are zero"
+ },
+ "C2b note": {
+  "ok": true,
+  "e2_literal_units_new": {
+   "T": 1,
+   "K": 2
+  },
+  "note": "literal conservation: the unit already exists in T (conserved from the machine turn); novelty against evidence is in the compared report"
+ },
+ "C2b literal conservation difference only": {
+  "ok": true,
+  "units_present_in_T_only": [
+   "quindles",
+   "quindle",
+   "flarn",
+   "gribble"
+  ],
+  "counted_occurrences_of_those_words": {
+   "quindles": 0,
+   "quindle": 0,
+   "flarn": 0,
+   "gribble": 0
+  },
+  "capacity_label": {
+   "T": 38,
+   "K": null
+  },
+  "note": "machine-only literals stay conserved as units (zero counted occurrences); capacity carries a labelled not-evidence figure only in T"
+ },
+ "C2c cache construction: a later machine turn changes no experiential output": {
+  "ok": true,
+  "revision_unchanged": true
+ },
+ "C2d undeclared provenance: no questions, no queue, not evidence": {
+  "ok": true,
+  "u1": {
+   "status": "undeclared",
+   "route": "undeclared dialogue",
+   "policy": "pem-eligibility/e1",
+   "counted_in": "posting_derived"
+  },
+  "u2": {
+   "status": "undeclared",
+   "route": "undeclared route",
+   "policy": "pem-eligibility/e1",
+   "counted_in": "posting_derived"
+  },
+  "u1_asked": []
+ },
+ "V01 reference (informative)": {
+  "ok": true,
+  "identical_to_control": {
+   "A zorblatt was seen by the": false,
+   "The zorblatt": false,
+   "and the": false,
+   "In the evening the toves and the": false,
+   "A rath is a sort of green": false,
+   "Flarn flarn": false
+  },
+  "note": "Version 0.1 anticipation excludes only dialogue:machine (negative list); it is the unchanged historical reference, not the operational policy"
+ },
+ "C3 consistency: every reader goes through the one policy": {
+  "ok": true,
+  "modules_using_policy": {
+   "query.py": true,
+   "recruit.py": true,
+   "explore.py": true,
+   "substrate.py": true,
+   "ingest.py": true,
+   "reinterpret.py": true,
+   "teach.py": true,
+   "estate_io.py": true,
+   "store.py": true,
+   "server.py": true
+  },
+  "negative_list_outside_policy": {
+   "substrate.py": true
+  },
+  "note": "substrate.py keeps the MACHINE_SOURCES constant for import compatibility; personal_history uses the policy"
+ },
+ "C4 experience, operator turns and definitions keep eligibility": {
+  "ok": true,
+  "statuses": {
+   "e1": [
+    "experiential",
+    "live ingestion"
+   ],
+   "m1": [
+    "machine-derived",
+    "conserved machine turn"
+   ],
+   "o1": [
+    "experiential",
+    "conserved operator turn"
+   ],
+   "u1": [
+    "undeclared",
+    "undeclared dialogue"
+   ],
+   "u2": [
+    "undeclared",
+    "undeclared route"
+   ],
+   "e2": [
+    "experiential",
+    "live ingestion"
+   ]
+  }
+ },
+ "C4b control estate: policy counting equals Version 0.1 counting": {
+  "ok": true,
+  "changed": false,
+  "reference_equals_policy": true
+ },
+ "C6a rebuild from plain dumps reproduces both partitions": {
+  "ok": true,
+  "posting": true,
+  "derived": true,
+  "verify": true
+ },
+ "C6b reversal: reference policy (isolated) and back, exactly": {
+  "ok": true,
+  "reference_refused_without_isolation": true,
+  "reference_counts_every_passage": true,
+  "restored_policy_digests_equal": true,
+  "literal_unchanged": true,
+  "threads_and_history_unchanged": true,
+  "earlier_events_unchanged": true,
+  "appended": [
+   [
+    "eligibility_recount",
+    "v0.1-reference (historical verification only)",
+    "reference counting policy: historical verification / isolated rollback only"
+   ],
+   [
+    "eligibility_recount",
+    "pem-eligibility/e1",
+    "evidence eligibility recount"
+   ]
+  ],
+  "event_has_digests": true
+ },
+ "C6c legacy Version 0.1 estate: logged recount, exact partition, exact reversal": {
+  "ok": true,
+  "statuses": {
+   "experiential": 5,
+   "machine-derived": 1
+  },
+  "recounted": true,
+  "evidence_plus_derived_equals_v01": true,
+  "verify_after": true,
+  "reference_reproduces_v01_digest": true,
+  "source_estate_untouched": true
+ },
+ "C7 provenance of sources unchanged; derived products cite exclusion": {
+  "ok": true,
+  "passage_rows_unchanged_by_interrogation_and_recount": true,
+  "anticipation_evidence": {
+   "education_training_passages": 956,
+   "estate_identity": "98acc756f249ab03006af75710eaa1daace8e1e67a3fc591901c14bd4f9bf995",
+   "evidence_revision": "f9139a16d18e75bc896f5f58307b7642493ccbfe59378790ad0196141d08f117",
+   "passages": 6,
+   "machine_derived_excluded": 3,
+   "cursor": 15
+  },
+  "note": "recall and labelled server responses are checked through the routes (eligibility_routes.py)"
+ },
+ "all_pass": true,
+ "gen2_files_unchanged": true
+}

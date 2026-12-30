@@ -179,22 +179,41 @@ class Estate:
     # ---------- postings: rows keyed (kind, bucket); a bucket holds sorted (context suffix, lexeme, count) triples.
     # Two-symbol and single-symbol contexts are their own bucket; three-symbol contexts share a bucket with the
     # other contexts that have the same first two symbols.
-    def get_posting(self, kind, ctx):
+    # posting holds experiential evidence only; posting_derived (eligibility.DERIVED_TABLE) holds the counts of conserved
+    # passages that are not evidence (machine-derived or undeclared), interrogable only on explicit request.
+    def get_posting(self, kind, ctx, table='posting'):
         b, sub = bucket(kind, ctx)
-        r = self.asc.execute('SELECT entries FROM posting WHERE kind=? AND ctx=?', (kind, b)).fetchone()
+        if table != 'posting':
+            import eligibility as EL
+            if table != EL.DERIVED_TABLE: raise ValueError(table)
+            if not EL.has_derived(self.asc): return {}
+        r = self.asc.execute(f'SELECT entries FROM {table} WHERE kind=? AND ctx=?', (kind, b)).fetchone()
         return decode_bucket(r[0]).get(sub, {}) if r else {}
-    def add_counts(self, cnt):
+    def add_counts(self, cnt, table='posting'):
         """Merge {(kind, ctx): Counter(lexeme -> n)} into the postings (read, merge, rewrite each bucket)."""
+        if table != 'posting':
+            import eligibility as EL
+            if table != EL.DERIVED_TABLE: raise ValueError(table)
+            EL.ensure_derived(self.asc)
         by = collections.defaultdict(dict)
         for (kind, ctx), c in cnt.items():
             b, sub = bucket(kind, ctx); by[(kind, b)][sub] = c
         for (kind, b), subs in by.items():
-            r = self.asc.execute('SELECT entries FROM posting WHERE kind=? AND ctx=?', (kind, b)).fetchone()
+            r = self.asc.execute(f'SELECT entries FROM {table} WHERE kind=? AND ctx=?', (kind, b)).fetchone()
             cur = decode_bucket(r[0]) if r else {}
             for sub, c in subs.items():
                 d = cur.setdefault(sub, {})
                 for w, n in c.items(): d[w] = d.get(w, 0) + n
-            self.asc.execute('INSERT OR REPLACE INTO posting VALUES(?,?,?,?)', (kind, b, encode_bucket(cur), sum(sum(d.values()) for d in cur.values())))
+            self.asc.execute(f'INSERT OR REPLACE INTO {table} VALUES(?,?,?,?)', (kind, b, encode_bucket(cur), sum(sum(d.values()) for d in cur.values())))
+    def evidence(self):
+        """{passage id: (status, route)} under the current eligibility policy (cached by passage count)."""
+        import eligibility as EL
+        n = self.lit.execute('SELECT COUNT(*) FROM passage').fetchone()[0]
+        if getattr(self, '_ev', None) is None or self._ev[0] != n: self._ev = (n, EL.statuses(self.lit))
+        return self._ev[1]
+    def eligible(self):
+        import eligibility as EL
+        return {p for p, (s, _) in self.evidence().items() if s == EL.EXPERIENTIAL}
     def lexeme(self, form):
         if form not in self._lex: self._lex[form] = self.asc.execute('INSERT INTO lexeme(form) VALUES(?)', (form,)).lastrowid
         return self._lex[form]

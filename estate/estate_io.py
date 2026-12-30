@@ -15,7 +15,7 @@ The plain dumps alone rebuild an equivalent estate (rebuild_from_dumps); derived
 """
 import os, io, json, zipfile, sqlite3, hashlib, tempfile, shutil, platform, time, collections, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import store, iterator as I
+import store, iterator as I, eligibility as EL
 from store import Estate, unpack_ints, pack_ints
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,13 +39,20 @@ def verify(root, deep=True):
         rec = recount(E); cur = {}
         for kind, b, blob in E.asc.execute('SELECT kind, ctx, entries FROM posting'): cur[(kind, b)] = store.decode_bucket(blob)
         rep['postings_equal'] = rec == cur; rep['posting_rows'] = len(cur)
-    rep['ok'] = not rep['unit_failures'] and not rep['passage_failures'] and rep['postings_equal'] in (True, None)
+        der = recount(E, part='derived')
+        if der or EL.has_derived(E.asc):
+            cd = {(k, b): store.decode_bucket(x) for k, b, x in E.asc.execute(f'SELECT kind, ctx, entries FROM {EL.DERIVED_TABLE}')} if EL.has_derived(E.asc) else {}
+            rep['derived_postings_equal'] = der == cd; rep['derived_posting_rows'] = len(cd)
+    rep['ok'] = not rep['unit_failures'] and not rep['passage_failures'] and rep['postings_equal'] in (True, None) and rep.get('derived_postings_equal', True)
     return rep
 
-def recount(E, roles=('education-train', 'personal')):
-    """Composition counts recomputed from the stored symbol threads of passages that are counted."""
+def recount(E, roles=('education-train', 'personal'), part='evidence', policy=EL.POLICY):
+    """Composition counts recomputed from the stored symbol threads of passages that are counted. part='evidence'
+    gives the experiential partition (table posting); part='derived' the conserved passages that are not evidence
+    (table posting_derived), under the eligibility policy."""
     BOUND = E._lex['</p>']; punct = {i for (s, y), i in E._sym.items() if s == 'punct' or y == 'PH'}
-    pids = [p for p, r in E.lit.execute('SELECT id, role FROM passage') if r in roles]
+    el = EL.eligible(E.lit, policy)
+    pids = [p for p, r in E.lit.execute('SELECT id, role FROM passage') if r in roles and ((p in el) == (part == 'evidence'))]
     cnt = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
     for pid in pids:
         row = E.asc.execute('SELECT lex, type_symbols, occ_symbols FROM thread WHERE passage=?', (pid,)).fetchone()
@@ -199,6 +206,10 @@ def rebuild_from_dumps(bundle, root, passphrase=None):
     E._lex = {f: i for i, f in E.asc.execute('SELECT id, form FROM lexeme')}; E._sym = {(s, y): i for i, s, y in E.asc.execute('SELECT id, sem, syn FROM symbol')}
     rec = recount(E)
     E.asc.executemany('INSERT INTO posting VALUES(?,?,?,?)', [(k, b, store.encode_bucket(subs), sum(sum(c.values()) for c in subs.values())) for (k, b), subs in rec.items()])
+    der = recount(E, part='derived')
+    if der:
+        EL.ensure_derived(E.asc)
+        E.asc.executemany(f'INSERT INTO {EL.DERIVED_TABLE} VALUES(?,?,?,?)', [(k, b, store.encode_bucket(subs), sum(sum(c.values()) for c in subs.values())) for (k, b), subs in der.items()])
     for key in ('estate',):
         v = json.load(open(f'{X}/manifest.json'))['estate']; E.meta('literal', key, v)
     A0 = sqlite3.connect(f'{X}/associative/associative.sqlite')
@@ -222,4 +233,35 @@ def fingerprint(root):
         m = hashlib.sha256()
         for row in conn.execute(sql): m.update(repr(tuple(bytes(x) if isinstance(x, (bytes, memoryview)) else x for x in row)).encode())
         h[name] = m.hexdigest()
+    if EL.has_derived(E.asc): h['postings_derived'] = partition_digest(E.asc, EL.DERIVED_TABLE)
     return h
+
+# ---------------------------------------------------------------- evidence eligibility (I5)
+def partition_digest(conn, table):
+    m = hashlib.sha256()
+    for row in conn.execute(f'SELECT kind, ctx, entries FROM {table} ORDER BY kind, ctx'): m.update(repr((row[0], row[1], bytes(row[2]).hex())).encode())
+    return m.hexdigest()
+def _write(E, table, rec):
+    E.asc.execute(f'DELETE FROM {table}')
+    E.asc.executemany(f'INSERT INTO {table} VALUES(?,?,?,?)', [(k, b, store.encode_bucket(subs), sum(sum(c.values()) for c in subs.values())) for (k, b), subs in sorted(rec.items())])
+def apply_eligibility(root, policy=EL.POLICY, isolated=False, roles=('personal',)):
+    """Bring an estate's derived counts into line with an eligibility policy. Reads only; writes nothing unless the
+    partitioned recount differs from what is stored. A change is an exact recount from the threads, recorded by one
+    appended event (policy, rules, before and after partition digests); the literal store, threads, thread_history
+    and every earlier event are untouched. The reference policy (Version 0.1 counting) is refused unless isolated=True:
+    it exists for historical verification and isolated rollback testing only."""
+    if policy == EL.REFERENCE_POLICY and not isolated: raise PermissionError('the reference policy is for historical verification in an isolated estate only')
+    E = Estate(root)
+    if E.frozen: raise PermissionError('frozen estate: nothing may be written to it')
+    ev, der = recount(E, roles, 'evidence', policy), recount(E, roles, 'derived', policy)
+    cur = {(k, b): store.decode_bucket(x) for k, b, x in E.asc.execute('SELECT kind, ctx, entries FROM posting')}
+    curd = {(k, b): store.decode_bucket(x) for k, b, x in E.asc.execute(f'SELECT kind, ctx, entries FROM {EL.DERIVED_TABLE}')} if EL.has_derived(E.asc) else {}
+    st = collections.Counter(s for s, _ in EL.statuses(E.lit, policy).values())
+    if ev == cur and der == curd: return dict(changed=False, policy=policy, passages=dict(st))
+    before = dict(posting=partition_digest(E.asc, 'posting'), posting_derived=partition_digest(E.asc, EL.DERIVED_TABLE) if EL.has_derived(E.asc) else None)
+    _write(E, 'posting', ev); EL.ensure_derived(E.asc); _write(E, EL.DERIVED_TABLE, der)
+    after = dict(posting=partition_digest(E.asc, 'posting'), posting_derived=partition_digest(E.asc, EL.DERIVED_TABLE))
+    details = dict(policy=policy, rules_sha256=EL.RULES_SHA256 if policy == EL.POLICY else None, passages=dict(st), before=before, after=after,
+                   label='reference counting policy: historical verification / isolated rollback only' if policy == EL.REFERENCE_POLICY else 'evidence eligibility recount')
+    E.log('eligibility_recount', **details); E.lit.commit(); E.asc.commit()
+    return dict(changed=True, **details)
