@@ -1,0 +1,81 @@
+{
+ "G4_tensors": [
+  "S.weight",
+  "blocks.0.att.in_proj_bias",
+  "blocks.0.att.in_proj_weight",
+  "blocks.0.att.out_proj.bias",
+  "blocks.0.att.out_proj.weight",
+  "blocks.0.ff.0.bias",
+  "blocks.0.ff.0.weight",
+  "blocks.0.ff.2.bias",
+  "blocks.0.ff.2.weight",
+  "blocks.0.l1.bias",
+  "blocks.0.l1.weight",
+  "blocks.0.l2.bias",
+  "blocks.0.l2.weight",
+  "blocks.1.att.in_proj_bias",
+  "blocks.1.att.in_proj_weight",
+  "blocks.1.att.out_proj.bias",
+  "blocks.1.att.out_proj.weight",
+  "blocks.1.ff.0.bias",
+  "blocks.1.ff.0.weight",
+  "blocks.1.ff.2.bias",
+  "blocks.1.ff.2.weight",
+  "blocks.1.l1.bias",
+  "blocks.1.l1.weight",
+  "blocks.1.l2.bias",
+  "blocks.1.l2.weight",
+  "cout.bias",
+  "cout.weight",
+  "ln.bias",
+  "ln.weight",
+  "mask",
+  "pos.weight"
+ ],
+ "G4_no_word_tensor": true,
+ "G4_substitution": {
+  "windows": 200,
+  "share_of_words_changed": 0.648203125,
+  "max_abs_logit_difference": 0.0,
+  "bit_identical": true
+ },
+ "G4_positive_control_spr_changes": 12.123761177062988,
+ "G6_N4_max_abs_sum_minus_1": 4.440892098500626e-16,
+ "G5": {
+  "spr0": {
+   "max_abs_difference": {
+    "C1": 0.0,
+    "C2": 0.0,
+    "C2s": 0.0,
+    "C3": 0.0,
+    "C4a": 0.0,
+    "C4b": 0.0,
+    "sym_C3": 0.0,
+    "sym_C4a": 0.0,
+    "sym_C4b": 0.0,
+    "symbol_bits": 0.0,
+    "vol_ratio": 0.0,
+    "passage": 0
+   },
+   "exact": true
+  },
+  "spr1": {
+   "max_abs_difference": {
+    "C1": 0.0,
+    "C2": 0.0,
+    "C2s": 0.0,
+    "C3": 0.0,
+    "C4a": 0.0,
+    "C4b": 0.0,
+    "sym_C3": 0.0,
+    "sym_C4a": 0.0,
+    "sym_C4b": 0.0,
+    "symbol_bits": 0.0,
+    "vol_ratio": 0.0,
+    "passage": 0
+   },
+   "exact": true
+  }
+ },
+ "seconds": 165.4
+}

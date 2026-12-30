@@ -1,6 +1,6 @@
-# Arm A: education of a word-blind symbolic generator. Pre-registration (draft for joint review)
+# Arm A: education of a word-blind symbolic generator. Pre-registration
 
-Draft of 30 Dec 2026. **Not frozen. No training, smoke training or scoring has taken place.** The design follows the December 30 architectural decision.
+Frozen 30 Dec 2026 after joint design review. The architecture and all margins are endorsed, and the five review requirements are incorporated. **No Arm A model has been trained beyond the authorised three-step smoke run, which is quarantined. No Arm A test score has been computed.** Training awaits final authorisation.
 
 This is an architectural investigation in its own right. It is not a continuation or rescue of the tensor-geometry experiment, whose Part II stays deferred and is not affected.
 
@@ -40,7 +40,19 @@ No claim about general reasoning will be made from any outcome.
 
 **Seeds.** Seed 0 is primary and seed 1 is the replication.
 
-**Matching.** Arm A is matched to the frozen SPR model in body, data, batch sequence, steps, optimiser and compute. It differs only by having no lexical parameters. The frozen SPR checkpoints are therefore the matched comparison, and no new lexical model is trained.
+**Matching.** The frozen SPR checkpoints are the matched comparison, and no inherited model is retrained. What is matched, and how far it was verified:
+
+| Element | Matched? | Evidence |
+|---|---|---|
+| Batch sequence | Yes | The seed alone sets the batches: one `randint` per step, and nothing else in the script draws from numpy. The 3,000-step digests for seeds 0 and 1 are regenerated now, and each Arm A run's logged digest must equal them (checked after training). The 3-step smoke digest already equals the regenerated prefix. |
+| Initialisation of shared tensors | Yes, bit-identical | Arm A draws a phantom word table at the same point in construction and initialisation, then discards it. In the new script, all 30 shared tensors (symbol table, positions, both blocks, final norm, output head) and the RNG state after initialisation are bit-identical to the SPR head's, for both seeds. |
+| Dropout sequence | Same draws | After one training-mode forward pass on the first batch, the torch RNG state is identical for both heads and both seeds. Draws per step are set by tensor shapes, which are the same. The masks are applied to different activations, because the inputs differ from step 1. |
+| Link to the inherited run | By code identity | The inherited run logged no RNG state, so its actual trajectory can't be observed without retraining, which is not done. The new script's SPR path is code-identical to `seq_train.py` (see the published diff) and reproduces the inherited checkpoints' validation figures exactly. |
+| Forward computation per token | Yes | 1.04 million FLOPs. The residual is a lookup. |
+| Training exposure | Yes | Same tokens, batches, steps, schedule and clipping. |
+| Total training cost | No (reported) | AdamW updates every parameter densely each step: 6.19 million (SPR) against 0.63 million (Arm A). Optimiser state is 2 × parameters (49.5 MB against 5.0 MB in fp32), and gradient memory scales the same way. Reported: optimiser seconds and peak memory measured for Arm A; inherited wall time from its logs; the SPR optimiser cost estimated analytically, since it was not logged. |
+
+Arm A therefore differs from the inherited SPR model in its lexical parameters, their gradients and optimiser state, and whatever follows from them in training.
 
 **Isolation.**
 - Models are written only to `/home/claude/armA/models`.
@@ -80,7 +92,11 @@ Seed 0 is primary and seed 1 must replicate the outcome. Intervals are passage-c
 | **P3c** | Lift retained | C3(A) − C2(A) | ≤ −0.02 |
 | **P4** | Neural contribution beyond adaptive counts | C3(A) − C4b | ≤ −0.10 |
 
-The margins in P1, P2 and P4 are proposals for joint review. They become binding only at freeze.
+The margins are endorsed and binding.
+
+- **Superiority endpoints** (P1, P3a, P3b, P3c and P4) are met only if the point estimate reaches the registered magnitude and the 95% interval excludes zero in the favourable direction.
+- **P2 is a non-inferiority endpoint.** It is met if the upper bound of the 95% interval is at most +0.10 bits.
+- **Seeds.** Seed 0 is primary. Seed 1 is the required replication: an endpoint counts as met only if it is met in both. Seed s of Arm A is compared with seed s of SPR, which shares its batches.
 
 ## 6. Secondary and descriptive analyses
 
@@ -88,29 +104,39 @@ These are reported in full, but no verdict depends on them.
 
 1. **Cost of blindness at the symbol level.** sym(A) − sym(SPR) and C1(A) − C1(SPR), the gap before lift. This is compared with the Part I residual-zeroed ablation (+0.43) and with the lifted residual-zeroed C3 (10.206).
 2. **Lift substitution.** E3(A) − E3(SPR): whether the lift helps the word-blind generator more, as the diagnostic suggested. Reported with its interval, with no direction registered as a verdict.
-3. **Stratification.** Every endpoint is also reported by target class: lexically determined (single word, or one word at 90% or more) versus ambiguous. Every endpoint is also reported on in-vocabulary positions, free of spelling effects.
-4. **After novel words.** Symbol bits within two tokens after a novel word, A versus SPR.
-5. **Cost accounting.** Parameters, training FLOPs and time, and the validation curves for both arms.
+3. **Target-class stratification.** Every endpoint is also reported by target class: lexically determined (single word, or one word at 90% or more of training tokens) versus ambiguous. Every endpoint is also reported on in-vocabulary positions, free of spelling effects.
+4. **History composition.** Over the generator's visible input history, take the proportion of positions whose symbol is lexically determined, and split targets into quintiles of that proportion. Per quintile, report sym(A) − sym(SPR), C3(A) − C3(SPR) and E3(A) − E3(SPR).
+5. **After novel words.** Every endpoint and comparison on targets within two tokens after a novel word.
+6. **Cost accounting**, matched and unmatched separately (section 3): parameters; forward FLOPs per token; training tokens and steps; optimiser parameters, state and seconds; peak memory; wall time; and the validation curves for both arms.
 
 ## 7. Decision hierarchy
 
-1. **P1 not met.** There is no evidence that a word-blind generator learns symbolic competence beyond conserved symbol counts. Stop. Nothing further is inferred about architecture.
+Every endpoint and every secondary analysis is computed and reported, whatever the outcome of P1 or any other endpoint. The hierarchy governs interpretation only, never what is reported.
+
+1. **P1 not met.** There is no evidence that a word-blind generator learns symbolic competence beyond conserved symbol counts. No architectural conclusion favouring Arm A is drawn. The other endpoints are still reported in full as findings, for example whether acquisition and lift together make up for a weak generator.
 2. **P1 met, P2 not met.** Word-blind competence is educated, but the lexical residual carries predictive value that acquisition and lift do not supply in this configuration. The size of the gap is reported, and the inherited architecture stays the reference.
 3. **P1, P2, P3 (a, b and c) and P4 all met, with seed 1 replicating.** This configuration supports a word-blind generator, combined with conserved acquisition and lift, as an equal alternative to symbol-plus-residual. Adopting it in the operational machine would be a separate joint decision, not part of this registration.
 4. **Any other combination** is reported as found, endpoint by endpoint.
 
-## 8. Gates before scoring
+## 8. Gates (all passed before freeze)
 
-Each gate must pass before any test score is computed. All gates use validation data or sealed figures.
+Evidence is in `experiments/armA/gates_results/`. Gates used validation data, sealed figures or seeds only.
 
-1. **Code identity.** The diff between `train_armA.py` and `seq_train.py` is limited to the `sym` head and the removal of test evaluation. The diff is published at freeze.
-2. **Forward equivalence.** Loading the frozen SPR checkpoint into the new script's `spr` head reproduces the inherited validation figure exactly (4.969178 symbol bits for seed 0, and seed 1 correspondingly).
-3. **Batch identity.** The digest of all 3,000 batch starts for seeds 0 and 1, regenerated from the seed, is logged by arm A's run and must equal the regenerated SPR digest.
-4. **Word-blindness test.** On validation windows, swapping each word for another word of the same type symbol leaves arm A's logits bit-identical, and the model holds no tensor indexed by word.
-5. **Harness equality.** With SPR as the generator, the scoring pipeline reproduces the sealed C1–C3 and C4a/C4b test figures exactly. This is a recomputation of sealed values, not new scoring.
-6. **N4 check.** The N4 baseline normalises exactly on validation windows. Scores are suppressed.
+1. **Code identity: passed.** `train_armA.diff` shows the only changes: the `sym` head, the phantom initialisation draw, removal of test evaluation, logging (batch digest, RNG digests, optimiser time, peak memory), and three engineering modes that never train (`--init-only`, `--eval-checkpoint`, `--rng-probe`).
+2. **Forward equivalence: passed, exactly.** The frozen SPR checkpoints evaluated by the new script reproduce the inherited validation figures exactly: 4.969178 (seed 0) and 4.987451 (seed 1) symbol bits, and every other figure.
+3. **Batch, initialisation and dropout identity: passed** (section 3). The full-run digest is checked again after training.
+4. **Word-blindness: passed.**
+   - Arm A holds no word-indexed tensor.
+   - Replacing 65% of the words in 200 validation windows with other words of the same symbol leaves Arm A's logits bit-identical (maximum difference 0.0).
+   - Positive control: the same substitution moves SPR's logits by up to 12.1.
+   - The gate used the quarantined smoke model, read-only.
+5. **Harness equality: passed, exactly.** With SPR as the generator, the new harness reproduces every sealed per-target test array: C1, C2, C2s, C3, C4a, C4b, the symbol components, symbol bits, volume ratios and passage assignment, with maximum difference 0.0 for both seeds. This recomputes sealed values; no new score is computed.
+6. **N4 normalisation: passed.** Maximum |Σp − 1| is 4.4 × 10⁻¹⁶ on 5,000 validation targets. Scores were suppressed.
+7. **Dry run: passed.** The full scoring path ran on 3,000 validation targets with the quarantined smoke model. Values were suppressed and are not reported.
 
-**Smoke training.** With approval, arm A runs three steps into a scratch folder to test the code. That model is then set aside unused (moved to a quarantine folder; nothing is deleted), and the run is disclosed.
+**Smoke run.** Three steps of Arm A seed 0 were run, as authorised, into `/home/claude/armA/quarantine/smoke`. The folder is read-only, excluded from all training, and never used as an initialisation; it was used only in gates 4 and 7.
+
+**Engineering conservation check: ok.**
 
 ## 9. Conservation
 
@@ -137,13 +163,18 @@ Nothing from arm A enters:
 - **The tensor geometry of arm A**, which belongs to the independent geometry investigation.
 - **Generality.** The test is one corpus, one body size, one training budget and two seeds. In particular, nothing about whether arm A would gain from more capacity or more steps is tested here. Any such question needs a fresh registration.
 
-## 11. Run order after approval
+## 11. Run order after final training authorisation
 
-1. Freeze: write the code, run the gates, and checksum the registration, code and gates.
-2. Push.
-3. Conservation check.
-4. Train seeds 0 and 1.
-5. Conservation check.
-6. Score once.
-7. Conservation check.
-8. Report every endpoint, whatever its outcome.
+`experiments/armA/run_armA.sh` runs each stage between conservation checks. It stops at any discrepancy, and it refuses to run a stage twice.
+
+1. Push the frozen registration and verify `PREREGISTRATION.sha256`.
+2. `run_armA.sh train`: conservation check, train seeds 0 and 1 (3,000 steps, validation-only logging, models made read-only), conservation check.
+3. Verify both logged batch digests against the regenerated ones.
+4. `run_armA.sh score`: conservation check, score once, conservation check.
+5. Report every endpoint and secondary analysis, whatever the outcome.
+
+## 12. Standing restrictions
+
+- No resolver refinement, added capacity, smoothing adjustment or mixing-weight optimisation is made, before or after scoring.
+- Symbolic education (the training fold) stays distinct from inference-time acquisition (conserved threads at historical cursors).
+- Arm A does not test neural education from accrued personal experience, teaching or tensor geometry.

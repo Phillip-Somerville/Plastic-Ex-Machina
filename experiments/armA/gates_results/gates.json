@@ -1,0 +1,85 @@
+{
+ "G1_code_identity": "see train_armA.diff: sym head, phantom initialisation draw, validation-only final evaluation, logging, engineering modes",
+ "G2_forward_equivalence": {
+  "0": {
+   "new_script_val": 4.969177722930908,
+   "inherited_val": 4.969177722930908,
+   "exact": true
+  },
+  "1": {
+   "new_script_val": 4.98745059967041,
+   "inherited_val": 4.98745059967041,
+   "exact": true
+  }
+ },
+ "G3_batch_identity": {
+  "regenerated_3000_step_digests": {
+   "0": "ce361c580c262ed0a66ca84fed9cfa93e443e522614b40814848a61f043b1b9c",
+   "1": "7092cf7c95043f0ced9fe96b60ed23265641ea5e531c211c2be350a27e8c0bea"
+  },
+  "smoke_3_step_digest": "85eb190072cba7d11e4adf14102a287f2443754246c5203629d0ecce4df45277",
+  "regenerated_3_step": "85eb190072cba7d11e4adf14102a287f2443754246c5203629d0ecce4df45277",
+  "smoke_matches": true,
+  "note": "the full-run digest logged by each Arm A seed must equal the regenerated digest; checked after training"
+ },
+ "G3b_initialisation": {
+  "0": {
+   "rng_after_init_equal": true,
+   "shared_tensors": 30,
+   "shared_tensors_bit_identical": true,
+   "spr_only": [
+    "E.weight"
+   ],
+   "params": {
+    "spr": 6185957,
+    "sym": 628325
+   }
+  },
+  "1": {
+   "rng_after_init_equal": true,
+   "shared_tensors": 30,
+   "shared_tensors_bit_identical": true,
+   "spr_only": [
+    "E.weight"
+   ],
+   "params": {
+    "spr": 6185957,
+    "sym": 628325
+   }
+  }
+ },
+ "G3c_dropout_draws": {
+  "spr_s0": "0dfa04d573bbd3d520f2250a7d37f0f9de3643ca35dba11189a0c04ae3770fdd",
+  "spr_s1": "fc1fa0703f7388c740d718c9a3c5b39c54eff709b14a34c117a2e4990c915021",
+  "sym_s0": "0dfa04d573bbd3d520f2250a7d37f0f9de3643ca35dba11189a0c04ae3770fdd",
+  "sym_s1": "fc1fa0703f7388c740d718c9a3c5b39c54eff709b14a34c117a2e4990c915021"
+ },
+ "G3c_equal": {
+  "0": true,
+  "1": true
+ },
+ "G4": {
+  "no_word_tensor": true,
+  "substitution": {
+   "windows": 200,
+   "share_of_words_changed": 0.648203125,
+   "max_abs_logit_difference": 0.0,
+   "bit_identical": true
+  },
+  "spr_positive_control_max_logit_change": 12.123761177062988
+ },
+ "G5": {
+  "spr0": true,
+  "spr1": true
+ },
+ "G6_N4_max_abs_sum_minus_1": 4.440892098500626e-16,
+ "smoke": {
+  "steps": 3,
+  "params": 628325,
+  "optimiser_s": 0.07388138771057129,
+  "peak_rss_mb": 888.48828125,
+  "quarantine": "/home/claude/armA/quarantine/smoke (read-only; excluded from training)"
+ },
+ "dry_run": "scoring path executed on 3000 validation targets with the quarantined smoke model; values suppressed",
+ "conservation_engineering": "ok"
+}
