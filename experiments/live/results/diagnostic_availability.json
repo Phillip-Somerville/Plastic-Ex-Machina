@@ -1,0 +1,95 @@
+{
+ "note": "Post-hoc diagnostic, not a registered gate: the nine failed registered availability checks, located directly in the explorer prospective view at the ingested passage (inclusive; later passages excluded), on the retained estates.",
+ "rows": [
+  {
+   "estate": "I-rel",
+   "form": "almonds",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 25
+  },
+  {
+   "estate": "I-rel",
+   "form": "apollinaris",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 26
+  },
+  {
+   "estate": "I-rel",
+   "form": "alaska",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 27
+  },
+  {
+   "estate": "I-rel",
+   "form": "whisk",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 106
+  },
+  {
+   "estate": "I-unrel",
+   "form": "affront",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 28
+  },
+  {
+   "estate": "I-unrel",
+   "form": "atom",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 62
+  },
+  {
+   "estate": "I-unrel",
+   "form": "ribs",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 97
+  },
+  {
+   "estate": "II-rel",
+   "form": "accomplishments",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 37
+  },
+  {
+   "estate": "II-unrel",
+   "form": "adage",
+   "occurrences_in_passage": 1,
+   "positions_in_cursor_view": 1,
+   "followed_by": [
+    "</p>"
+   ],
+   "view_passages": 87
+  }
+ ]
+}

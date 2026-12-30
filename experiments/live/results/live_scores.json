@@ -1,0 +1,9389 @@
+{
+ "partI": {
+  "L2": {
+   "passages_identical": 80,
+   "unmatched_conserved": 468,
+   "unmatched_live": 4476,
+   "opcodes": [
+    {
+     "passage": "fcd01613-05f7-5790-8192-4b607f881438",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "mrs",
+      ".",
+      "archer",
+      "paled"
+     ]
+    },
+    {
+     "passage": "fcd01613-05f7-5790-8192-4b607f881438",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "xi",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "fcd01613-05f7-5790-8192-4b607f881438",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "archer",
+      "looked",
+      "up"
+     ]
+    },
+    {
+     "passage": "318cc08b-9443-5bfe-b140-85c94944115b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "then"
+     ]
+    },
+    {
+     "passage": "bd320fdb-347d-5d1d-955a-d91fbb427868",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "unpleasant",
+      "!",
+      "said",
+      "archer",
+      "explosively",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "bd320fdb-347d-5d1d-955a-d91fbb427868",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "naturally",
+      ",",
+      "said",
+      "archer"
+     ]
+    },
+    {
+     "passage": "bace91df-b408-55e6-b835-310bb6c2a6c1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "he",
+      "sent",
+      "some",
+      "one",
+      "?",
+      "</p>",
+      "yes",
+      ".",
+      "</p>",
+      "with",
+      "a"
+     ]
+    },
+    {
+     "passage": "bace91df-b408-55e6-b835-310bb6c2a6c1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "and",
+      "the",
+      "person",
+      "?"
+     ]
+    },
+    {
+     "passage": "bace91df-b408-55e6-b835-310bb6c2a6c1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "on",
+      "purpose",
+      "?"
+     ]
+    },
+    {
+     "passage": "8f2683c1-fb89-5ea4-97eb-80676e4dd572",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "xxiv",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "8f2683c1-fb89-5ea4-97eb-80676e4dd572",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "a",
+      "convert",
+      "to",
+      "what",
+      "?"
+     ]
+    },
+    {
+     "passage": "2e4619d2-70d8-5de5-a2c4-a5a35177e941",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "she",
+      "nodded",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "b6c797f7-221d-5444-abb7-b63386b65185",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "rather",
+      "why",
+      "?",
+      "</p>",
+      "he",
+      "'s",
+      "a",
+      "bum",
+      "dancer",
+      ".",
+      "</p>",
+      "amory"
+     ]
+    },
+    {
+     "passage": "b6c797f7-221d-5444-abb7-b63386b65185",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "she",
+      "appreciated",
+      "this"
+     ]
+    },
+    {
+     "passage": "b6c797f7-221d-5444-abb7-b63386b65185",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "yes"
+     ]
+    },
+    {
+     "passage": "b6c797f7-221d-5444-abb7-b63386b65185",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "carnival",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hi",
+      ",",
+      "dibby",
+      "gratulations",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "say",
+      ",",
+      "kerry"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "gratulations",
+      "!"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "sleep",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "that",
+      "makes",
+      "it",
+      "interesting",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "throw",
+      "him",
+      "out",
+      "!"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "what",
+      "?",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "what",
+      "'s",
+      "the",
+      "bill",
+      "?",
+      "</p>",
+      "some",
+      "one",
+      "scanned",
+      "it",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "some",
+      "mistake",
+      ",",
+      "sir"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "rosalind",
+      ":",
+      "dawson",
+      "!",
+      "</p>",
+      "ryder",
+      ":",
+      "what",
+      "?"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "enter",
+      "mrs",
+      ".",
+      "connage",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "amory",
+      "walks",
+      "in",
+      "briskly",
+      ".",
+      "</p>",
+      "amory",
+      ":",
+      "my",
+      "dance",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "amory",
+      ":",
+      "yes",
+      "."
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "gillespie",
+      ":",
+      "what",
+      "!",
+      "</p>",
+      "amory",
+      ":",
+      "oh",
+      ",",
+      "no",
+      "offense",
+      "."
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "rosalind",
+      ":",
+      "so",
+      "?"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "rosalind",
+      ":",
+      "what",
+      "happened",
+      "?"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "rosalind",
+      ":",
+      "greenwich",
+      "village",
+      "?"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "rosalind",
+      ":",
+      "i",
+      "'ve",
+      "suggested",
+      "pretending",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "rosalind",
+      ":",
+      "why",
+      "?"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "very",
+      "deliberately",
+      "they",
+      "kiss",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "rosalind",
+      ":",
+      "not",
+      "that",
+      ".",
+      "</p>",
+      "amory",
+      ":",
+      "what",
+      "then",
+      "?"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "he",
+      "looks",
+      "at",
+      "her",
+      ".",
+      "</p>",
+      "amory",
+      ":",
+      "well",
+      "?",
+      "</p>",
+      "rosalind"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "they",
+      "kiss"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "amory",
+      ":",
+      "say",
+      "it",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "he",
+      "kisses",
+      "her",
+      "again",
+      ".",
+      "</p>",
+      "kismet"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "a",
+      "little",
+      "interlude",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "my",
+      "god",
+      "!",
+      "she",
+      "'s",
+      "wonderful",
+      "!",
+      "</p>",
+      "tom",
+      "sighed",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "oh",
+      ",",
+      "golly",
+      ",",
+      "tom",
+      "!",
+      "</p>",
+      "bitter",
+      "sweet"
+     ]
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "tell",
+      "me",
+      ".",
+      ".",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "always",
+      ",",
+      "will",
+      "you",
+      "?",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "what",
+      "?"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "he",
+      "closed",
+      "his",
+      "eyes"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "aquatic",
+      "incident"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "five",
+      "weeks",
+      "later"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "alec",
+      ":",
+      "hi",
+      ",",
+      "amory",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "amory",
+      ":",
+      "darling",
+      "girl",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "amory",
+      ":",
+      "rosalind",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "!",
+      "</p>",
+      "amory",
+      ":",
+      "rosalind"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "amory",
+      ":",
+      "yes",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "we",
+      "can",
+      "n't",
+      ".",
+      "</p>",
+      "amory",
+      ":",
+      "why",
+      "not",
+      "?",
+      "</p>",
+      "rosalind"
+     ]
+    },
+    {
+     "passage": "cd835894-b0b8-591a-8c6a-5fcf716c77f8",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "rosalind",
+      ":",
+      "do",
+      "n't",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "cd835894-b0b8-591a-8c6a-5fcf716c77f8",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "rosalind",
+      ":",
+      "no"
+     ]
+    },
+    {
+     "passage": "7505f2a2-af62-59f2-a0c7-444f7b566f06",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "part",
+      "ii",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "ce240eef-cf24-5898-85ba-ec584a079d86",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "part",
+      "v",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "they",
+      "are",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "there",
+      "is",
+      "not",
+      "."
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "hyl",
+      ".",
+      "i",
+      "do"
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "the",
+      "very",
+      "same",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "hyl",
+      ".",
+      "right"
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "it",
+      "is",
+      "."
+     ]
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "it",
+      "should",
+      "."
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "nothing",
+      "else",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "right",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "hyl",
+      ".",
+      "they",
+      "have",
+      "not"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "i",
+      "am",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "certainly",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "they",
+      "will",
+      "."
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "i",
+      "have",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "it",
+      "was",
+      "."
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "it",
+      "cannot",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "it",
+      "is",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "i",
+      "own",
+      "it",
+      "."
+     ]
+    },
+    {
+     "passage": "5ce4d9c6-6ec7-57d8-a57a-e7f61c6f2b95",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "without",
+      "doubt",
+      "."
+     ]
+    },
+    {
+     "passage": "5ce4d9c6-6ec7-57d8-a57a-e7f61c6f2b95",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "hyl",
+      ".",
+      "it",
+      "doth",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "18b2bd54-6399-5d76-b822-8e65c4b07258",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "hyl",
+      ".",
+      "it",
+      "is",
+      "."
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "cream",
+      "of",
+      "artichoke",
+      "soup",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "celery",
+      "soup",
+      "i",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "celery",
+      "soup",
+      "ii",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "corn",
+      "soup",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "halibut",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "pea",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "split",
+      "pea",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "kornlet",
+      "soup",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "potato",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "appledore",
+      "soup",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "swiss",
+      "potato",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "leek",
+      "and",
+      "potato",
+      "soup",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "vegetable",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "salmon",
+      "soup",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "squash",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "tomato",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "cream",
+      "of",
+      "tomato",
+      "soup"
+     ]
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "mock",
+      "bisque",
+      "soup"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "chowders",
+      "</p>",
+      "corn",
+      "chowder"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "fish",
+      "chowder"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "connecticut",
+      "chowder",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "clam",
+      "chowder"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "rhode",
+      "island",
+      "chowder",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "lobster",
+      "chowder",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "german",
+      "chowder"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "crisp",
+      "crackers",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "souffl\u00e9d",
+      "crackers"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "crackers",
+      "with",
+      "cheese",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "cro\u00fbtons",
+      "duchess",
+      "crusts"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "cheese",
+      "sticks",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "imperial",
+      "sticks",
+      "in",
+      "rings"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "mock",
+      "almonds"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "pulled",
+      "bread"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "egg",
+      "balls",
+      "i",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "egg",
+      "balls",
+      "ii",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "egg",
+      "custard",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "harlequin",
+      "slices",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "milk",
+      "sherbet"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pineapple",
+      "frapp\u00e9",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pineapple",
+      "sorbet",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "sicilian",
+      "sorbet",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "italian",
+      "sorbet"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "apricot",
+      "sorbet"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "caf\u00e9",
+      "frapp\u00e9"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "cranberry",
+      "frapp\u00e9",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "grape",
+      "frapp\u00e9",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "pomona",
+      "frapp\u00e9"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "clam",
+      "frapp\u00e9",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "frozen",
+      "cranberries"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "frozen",
+      "apricots",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pineapple",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "cardinal",
+      "punch",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "punch",
+      "hollandaise"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "victoria",
+      "punch",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "lenox",
+      "punch"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "german",
+      "punch",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "london",
+      "sherbet"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "roman",
+      "punch",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "coup",
+      "sicilienne"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "coup",
+      "a",
+      "l'ananas"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "mix",
+      "ingredients",
+      ",",
+      "and",
+      "freeze",
+      ".",
+      "</p>",
+      "illustration",
+      ":",
+      "</p>",
+      "coup",
+      "sicilienne"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "chocolate",
+      "sauce",
+      "i",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "chocolate",
+      "sauce",
+      "ii",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "coffee",
+      "sauce"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "vanilla",
+      "ice",
+      "cream",
+      "croquettes",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "chocolate",
+      "ice",
+      "cream",
+      "i"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "chocolate",
+      "ice",
+      "cream",
+      "ii"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "strawberry",
+      "ice",
+      "cream",
+      "i"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "strawberry",
+      "ice",
+      "cream",
+      "ii"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "orange",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pineapple",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "coffee",
+      "ice",
+      "cream"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "caramel",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "burnt",
+      "almond",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "brown",
+      "bread",
+      "ice",
+      "cream"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "bisque",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "burnt",
+      "walnut",
+      "bisque"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "praline",
+      "ice",
+      "cream"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "macaroon",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "banana",
+      "ice",
+      "cream"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "ginger",
+      "ice",
+      "cream"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pistachio",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "pistachio",
+      "bisque"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "fig",
+      "ice",
+      "cream"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "violet",
+      "ice",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "baked",
+      "alaska"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pudding",
+      "glac\u00e9",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "frozen",
+      "pudding",
+      "i"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "frozen",
+      "pudding",
+      "ii",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "frozen",
+      "tom",
+      "and",
+      "jerry",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "university",
+      "pudding"
+     ]
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "covington",
+      "cream",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "ea2d8184-e510-5e6a-94c6-61fef1aae2d1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "after",
+      "processing"
+     ]
+    },
+    {
+     "passage": "ea2d8184-e510-5e6a-94c6-61fef1aae2d1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "label",
+      "and",
+      "inventory"
+     ]
+    },
+    {
+     "passage": "ea2d8184-e510-5e6a-94c6-61fef1aae2d1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "by",
+      "charlotte",
+      "m",
+      ".",
+      "dunn"
+     ]
+    },
+    {
+     "passage": "ea2d8184-e510-5e6a-94c6-61fef1aae2d1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "what",
+      "freezing",
+      "does",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "afa682b6-a122-5a84-9250-a0e3e65a5e4c",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "by",
+      "nadine",
+      "fortna",
+      "tope",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "procedure",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "prepare",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "pretreat",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "dry",
+      "</p>",
+      "oven",
+      ",",
+      "sun",
+      ",",
+      "dehydrator",
+      "</p>",
+      "condition",
+      "and",
+      "store"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "pretreating"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "drying",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "conditioning",
+      "and",
+      "storing"
+     ]
+    },
+    {
+     "passage": "648abeee-9728-5a21-b0cf-07481171eb0e",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "storage",
+      "of",
+      "home",
+      "preserved",
+      "foods",
+      "</p>",
+      "by",
+      "ralph",
+      "w",
+      ".",
+      "johnston"
+     ]
+    },
+    {
+     "passage": "5518a31b-e69c-5670-ab79-9734de18c759",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "vines"
+     ]
+    },
+    {
+     "passage": "2e953b6c-33c4-5894-9240-f73d1707ce09",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "plants",
+      "for",
+      "special",
+      "purposes"
+     ]
+    },
+    {
+     "passage": "67536e5f-0d88-5f19-84d9-5fc7aaa90697",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "christy",
+      ".",
+      "christopher",
+      "mahon",
+      "."
+     ]
+    },
+    {
+     "passage": "95f9157f-4fdc-5536-adf3-e397be059310",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "pegeen",
+      ".",
+      "who",
+      "'s",
+      "there",
+      "?",
+      "</p>",
+      "voice",
+      ".",
+      "outside"
+     ]
+    },
+    {
+     "passage": "95f9157f-4fdc-5536-adf3-e397be059310",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "curtain",
+      ".",
+      "</p>",
+      "act",
+      "ii",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "b400f32c-5249-52ff-b070-643cfc5c9959",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "widow",
+      "quin",
+      ".",
+      "there",
+      "'s",
+      "praying",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "b400f32c-5249-52ff-b070-643cfc5c9959",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "curtain",
+      ".",
+      "</p>",
+      "act",
+      "iii"
+     ]
+    },
+    {
+     "passage": "067d9cfb-5964-5529-a74c-a430b5cf91de",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "jimmy",
+      ".",
+      "i",
+      "'ll",
+      "hold",
+      "him",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "25e8bff8-8dda-5282-98f4-bbd071d44bd5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "mayo",
+      ".",
+      "you",
+      "mean",
+      "bout",
+      "ruth",
+      "?",
+      "</p>",
+      "mrs",
+      "."
+     ]
+    },
+    {
+     "passage": "25e8bff8-8dda-5282-98f4-bbd071d44bd5",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "robert",
+      ".",
+      "thanks",
+      ",",
+      "uncle",
+      "dick",
+      ".",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "0e68627f-031d-55b1-8e17-4de4120044c1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "robert",
+      ".",
+      "andy",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "0e68627f-031d-55b1-8e17-4de4120044c1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "mrs",
+      ".",
+      "mayo",
+      ".",
+      "james",
+      "!",
+      "</p>",
+      "robert",
+      ".",
+      "pa",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "0e68627f-031d-55b1-8e17-4de4120044c1",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "robert",
+      ".",
+      "protestingly",
+      "pa",
+      "!",
+      "</p>"
+     ]
+    },
+    {
+     "passage": "5d13e6b9-4a40-5190-9afe-87115c847b2b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "robert",
+      ".",
+      "no",
+      "."
+     ]
+    },
+    {
+     "passage": "5d13e6b9-4a40-5190-9afe-87115c847b2b",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "robert",
+      ".",
+      "shortly",
+      "come",
+      ",",
+      "mary",
+      "!"
+     ]
+    },
+    {
+     "passage": "6f26f6a1-a229-5c0b-806b-9edb3e72718e",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      "</p>",
+      "ruth",
+      ".",
+      "andy",
+      "!",
+      "please",
+      "!",
+      "do",
+      "n't",
+      "!"
+     ]
+    },
+    {
+     "passage": "a9cb6a5e-1bbd-51a4-ae78-0831625229f6",
+     "op": "insert",
+     "conserved": [],
+     "live": [
+      ".",
+      "</p>",
+      "lecture",
+      "ii"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>",
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>",
+      "ns",
+      "0",
+      ":"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ns",
+      "0",
+      ":",
+      "math",
+      "xmlns",
+      ":",
+      "ns",
+      "0",
+      "<URL>"
+     ]
+    },
+    {
+     "passage": "775a827a-b0b9-5f5a-987f-c6b3c45a8804",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "h",
+      "math"
+     ]
+    },
+    {
+     "passage": "775a827a-b0b9-5f5a-987f-c6b3c45a8804",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "c",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "omega",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "a",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "a",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "text",
+      "pr",
+      "a",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "a'"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a",
+      "c",
+      "math",
+      ",",
+      "math",
+      "overline",
+      "a",
+      ",",
+      "a",
+      "complement",
+      ",",
+      "neg"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "sim",
+      "a",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "a",
+      "cap",
+      "b",
+      ".",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "qid",
+      "q",
+      "120632573",
+      "p",
+      "a",
+      "mbox",
+      "and",
+      "b",
+      "p"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "tfrac",
+      "1",
+      "2",
+      "times",
+      "tfrac",
+      "1",
+      "2",
+      "tfrac",
+      "1",
+      "4",
+      "."
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "a",
+      "cap",
+      "b",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "blockp",
+      "a",
+      "mbox",
+      "and",
+      "b",
+      "p",
+      "a",
+      "cap",
+      "b",
+      "0"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "a",
+      "cup",
+      "b",
+      "math"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "blockp",
+      "a",
+      "mbox",
+      "or",
+      "b",
+      "p",
+      "a",
+      "cup",
+      "b",
+      "p"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "1",
+      "mbox",
+      "or",
+      "2",
+      "p",
+      "1",
+      "p",
+      "2",
+      "tfrac",
+      "1"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "blockp",
+      "left",
+      "a",
+      "hbox",
+      "or",
+      "b",
+      "right",
+      "p",
+      "a",
+      "cup"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "p",
+      "left",
+      "a",
+      "cup",
+      "b",
+      "right",
+      "p",
+      "left",
+      "a"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "tfrac",
+      "13",
+      "52",
+      "tfrac",
+      "12",
+      "52",
+      "tfrac",
+      "3",
+      "52",
+      "tfrac",
+      "11"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "aligned",
+      "p",
+      "left",
+      "a",
+      "cup",
+      "b",
+      "cup",
+      "c"
+     ]
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "p",
+      "a",
+      "mid",
+      "b",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "0",
+      "0",
+      ",",
+      "quad",
+      "f",
+      "1",
+      "1",
+      ","
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n",
+      "2",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "0",
+      "0",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "1",
+      "n",
+      "1",
+      "f",
+      "n",
+      ".",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "psi",
+      "varphi",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "psi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "x",
+      "n",
+      "x",
+      "n",
+      "1",
+      "x",
+      "n",
+      "2",
+      ",",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "psi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "a",
+      "frac",
+      "u",
+      "1",
+      "u",
+      "0",
+      "psi"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "inline",
+      "left",
+      "tfrac",
+      "1",
+      "sqrt",
+      "5",
+      "psi",
+      "n",
+      "right",
+      "tfrac"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "tfrac",
+      "1",
+      "sqrt",
+      "5",
+      "psi",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "left",
+      "lfloor",
+      "frac",
+      "varphi",
+      "n",
+      "sqrt",
+      "5"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "n",
+      "f",
+      "left",
+      "lfloor",
+      "log",
+      "varphi",
+      "sqrt",
+      "5",
+      "f"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "n",
+      "mathrm",
+      "largest",
+      "f",
+      "left",
+      "lfloor",
+      "log",
+      "varphi",
+      "sqrt"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "log",
+      "varphi",
+      "x",
+      "ln",
+      "x",
+      "ln",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "ln",
+      "varphi",
+      "approx",
+      "0.4812",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "n",
+      "sqrt",
+      "5",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "log",
+      "10",
+      "varphi",
+      "approx",
+      "0.2090",
+      ",",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "log",
+      "b",
+      "varphi",
+      "n",
+      "log",
+      "varphi",
+      "log",
+      "b",
+      ".",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "lim",
+      "n",
+      "to",
+      "infty",
+      "frac",
+      "f",
+      "n",
+      "1",
+      "f"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "u",
+      "0",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "u",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "u",
+      "1",
+      "u",
+      "0",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "lim",
+      "n",
+      "to",
+      "infty",
+      "frac",
+      "f",
+      "n",
+      "m",
+      "f"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "varphi",
+      "2",
+      "varphi",
+      "1",
+      ",",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "varphi",
+      "n",
+      "f",
+      "n",
+      "varphi",
+      "f",
+      "n",
+      "1",
+      "."
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "varphi",
+      "n",
+      "1",
+      "f",
+      "n",
+      "varphi",
+      "f"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "psi",
+      "1",
+      "varphi",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "psi",
+      "2",
+      "psi",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "psi",
+      "n",
+      "f",
+      "n",
+      "psi",
+      "f",
+      "n",
+      "1",
+      "."
+     ]
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "f",
+      "n",
+      "2",
+      "f",
+      "n",
+      "1",
+      ".",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "5",
+      "x",
+      "2",
+      "4",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "5",
+      "x",
+      "2",
+      "4",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "x",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "varphi",
+      "n",
+      "1",
+      "n",
+      "varphi",
+      "n",
+      "sqrt",
+      "5",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "n",
+      "f",
+      "n",
+      "varphi",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n",
+      "sqrt"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "x",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "5",
+      "x",
+      "2",
+      "4",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "5",
+      "x",
+      "2",
+      "4",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "x",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "x",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "vec",
+      "f",
+      "n",
+      "mathbf",
+      "a",
+      "n",
+      "vec",
+      "f",
+      "0",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "varphi",
+      "tfrac",
+      "12",
+      "bigl",
+      "1",
+      "sqrt",
+      "5",
+      ";",
+      "!",
+      "bigr",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "psi",
+      "varphi",
+      "1",
+      "tfrac",
+      "12",
+      "bigl",
+      "1",
+      "sqrt",
+      "5",
+      ";",
+      "!"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "vec",
+      "mu",
+      "begin",
+      "pmatrix",
+      "varphi",
+      "1",
+      "end",
+      "pmatrix",
+      ","
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "vec",
+      "f",
+      "0",
+      "begin",
+      "pmatrix",
+      "1",
+      "0",
+      "end",
+      "pmatrix"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "vec",
+      "f",
+      "n",
+      "frac",
+      "1",
+      "sqrt",
+      "5"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "cfrac",
+      "1",
+      "sqrt",
+      "5",
+      "left",
+      "cfrac",
+      "1"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "a",
+      "s",
+      "lambda",
+      "s",
+      "1",
+      ",",
+      "3"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "lambda",
+      "begin",
+      "pmatrix",
+      "varphi",
+      "0",
+      "0",
+      "varphi",
+      "1",
+      "!"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "begin",
+      "pmatrix",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "cfrac",
+      "varphi",
+      "n",
+      "varphi",
+      "n",
+      "sqrt",
+      "5"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "varphi",
+      "1",
+      "cfrac",
+      "1",
+      "1",
+      "cfrac",
+      "1",
+      "1",
+      "cfrac"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "pmatrix",
+      "1",
+      "1",
+      "1",
+      "0",
+      "end",
+      "pmatrix",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "1",
+      "n",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n",
+      "1",
+      "f"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "f",
+      "m",
+      "f",
+      "n",
+      "f",
+      "m",
+      "1"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "0",
+      "0",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "1",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      ".",
+      ".",
+      ".",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n",
+      "2",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "1",
+      ",",
+      ".",
+      ".",
+      ".",
+      ",",
+      "1"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "2",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "3",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "2",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n",
+      "2",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "f",
+      "n",
+      "2"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "2",
+      ",",
+      ".",
+      ".",
+      ".",
+      ",",
+      "1,2",
+      ",",
+      ".",
+      ".",
+      "."
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "1,1",
+      ",",
+      ".",
+      ".",
+      ".",
+      ",",
+      "1,2",
+      ",",
+      "1,1",
+      ",",
+      "."
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "2",
+      "f",
+      "n",
+      "f",
+      "n",
+      "1",
+      ".",
+      ".",
+      "."
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "1",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "f",
+      "n",
+      "2",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "0",
+      "n",
+      "1",
+      "f",
+      "2",
+      "i",
+      "1"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "2",
+      "i",
+      "f",
+      "2"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "2",
+      "n",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "2",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "2",
+      "f",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "times",
+      "f",
+      "n",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      ",",
+      "f",
+      "n",
+      "1",
+      ",",
+      ".",
+      ".",
+      ".",
+      ","
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "f",
+      "n",
+      "2"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>",
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "n",
+      "1",
+      "math",
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "1"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "f",
+      "n",
+      "1",
+      "2",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "2",
+      "f",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>",
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "2",
+      "f",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "sqrt",
+      "5",
+      "f",
+      "n",
+      "varphi",
+      "n",
+      "psi",
+      "n",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "inline",
+      "sum",
+      "i",
+      "1",
+      "n",
+      "f",
+      "i",
+      "f",
+      "n",
+      "2"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "inline",
+      "sqrt",
+      "5",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "begin",
+      "align",
+      "1",
+      "varphi",
+      "varphi",
+      "2",
+      "dots",
+      "varphi",
+      "n"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "inline",
+      "varphi",
+      "2",
+      "varphi",
+      "psi",
+      "2",
+      "psi",
+      "1",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "inline",
+      "varphi",
+      "psi",
+      "sqrt",
+      "5",
+      "f",
+      "1",
+      "sqrt",
+      "5",
+      "math"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "2",
+      "f",
+      "n",
+      "1",
+      "f",
+      "n",
+      "1"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "n",
+      "2",
+      "f",
+      "n",
+      "r",
+      "f",
+      "n",
+      "r"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>",
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "m",
+      "f",
+      "n",
+      "1",
+      "f",
+      "m",
+      "1",
+      "f"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "3",
+      "n",
+      "2",
+      "f",
+      "n",
+      "3",
+      "3",
+      "f"
+     ]
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>",
+      "<FORMULA>",
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "display",
+      "block",
+      "f",
+      "3",
+      "n",
+      "1",
+      "f",
+      "n",
+      "1",
+      "3",
+      "3"
+     ]
+    },
+    {
+     "passage": "9fb1afff-97ad-55c0-9266-a064f9e76869",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "sigma",
+      "math"
+     ]
+    },
+    {
+     "passage": "9fb1afff-97ad-55c0-9266-a064f9e76869",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "delta",
+      "t",
+      "mathrm",
+      "ghe",
+      "math"
+     ]
+    },
+    {
+     "passage": "9fb1afff-97ad-55c0-9266-a064f9e76869",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "delta",
+      "t",
+      "mathrm",
+      "ghe",
+      "math"
+     ]
+    },
+    {
+     "passage": "9fb1afff-97ad-55c0-9266-a064f9e76869",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "a",
+      "math"
+     ]
+    },
+    {
+     "passage": "9fb1afff-97ad-55c0-9266-a064f9e76869",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "math",
+      "mathrm",
+      "eei",
+      "0",
+      "math"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "oa"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ab"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "bc"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "cd"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "oa"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "0"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "oa"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "oa"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ab"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "3",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "bc"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "5",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "c"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "d"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "2",
+      "frac",
+      "2",
+      "3",
+      "frac",
+      "17",
+      "24"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "33",
+      "48"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "0"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "6",
+      "9"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "8",
+      "12"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "7"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "4",
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "5"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "4"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "3",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "5"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "4"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "3",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "4",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "n",
+      "1",
+      ",",
+      "quad",
+      "frac",
+      "2",
+      "n",
+      "2",
+      ",",
+      "quad"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "begin",
+      "gather",
+      "frac",
+      "1",
+      "1",
+      ",",
+      "frac",
+      "1",
+      "2",
+      ",",
+      "frac",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "2",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "5"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "4",
+      "3",
+      "1"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sqrt",
+      "2"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2",
+      "3",
+      "1",
+      "2",
+      "1",
+      "3",
+      ";"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3",
+      "1",
+      "4",
+      ";"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3",
+      "1",
+      "4",
+      ","
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "4"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "1",
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "3",
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "1",
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "a",
+      "b"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "b",
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "1",
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "3",
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "a",
+      "b"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "b",
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b",
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "5"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "5"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a'"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b'"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "ox"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "op": "delete",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": []
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n",
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "n",
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "n",
+      "2"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "n",
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "2",
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "2",
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "2",
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      ",",
+      "quad",
+      "tfrac",
+      "1",
+      "2",
+      ",",
+      "quad",
+      "tfrac",
+      "1",
+      "3",
+      "tfrac"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      ",",
+      "quad",
+      "tfrac",
+      "1",
+      "2",
+      ",",
+      "quad",
+      "tfrac",
+      "1",
+      "2",
+      ","
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "u",
+      "1",
+      ",",
+      "quad",
+      "u",
+      "2",
+      ",",
+      "quad",
+      "u",
+      "3",
+      ",",
+      "dots"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "u",
+      "1",
+      "u",
+      "2",
+      "u",
+      "3",
+      "dots",
+      "u",
+      "n",
+      "dots",
+      "add",
+      "."
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      ",",
+      "quad",
+      "frac",
+      "x",
+      "2",
+      "2",
+      ",",
+      "quad",
+      "frac",
+      "x",
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "f",
+      "n",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "2"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "f",
+      "1",
+      "x",
+      ",",
+      "quad",
+      "f",
+      "2",
+      "x",
+      ",",
+      "quad",
+      "f",
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "f",
+      "1",
+      "x",
+      "f",
+      "2",
+      "x",
+      "f",
+      "3",
+      "x",
+      "dots",
+      "f",
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "k"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "k"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "s",
+      "n",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "s",
+      "n",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "1",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "x",
+      "n",
+      "1",
+      "1",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "20"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "k"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      ".",
+      "001"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "x",
+      "21",
+      "1",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      ".",
+      "001"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "20"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "20"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      ".",
+      "001"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      "x",
+      "x",
+      "2",
+      "x",
+      "3",
+      "dots",
+      "x",
+      "n",
+      "dots"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "0"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "10"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "x",
+      "n",
+      "1",
+      "1",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "k"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "x",
+      "n",
+      "1",
+      "1",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "k",
+      ".",
+      "001"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "frac",
+      "1",
+      "10"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n",
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n",
+      "2"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n",
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      "x",
+      "x",
+      "2",
+      "dots",
+      "x",
+      "n",
+      "dots"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      "x",
+      "x",
+      "2",
+      "dots",
+      "x",
+      "n",
+      "dots"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "dfrac",
+      "1",
+      "1",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      "x",
+      "frac",
+      "x",
+      "2",
+      "2",
+      "!",
+      "frac",
+      "x",
+      "3",
+      "3",
+      "!"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "n",
+      "!"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "exp",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>",
+      "<FORMULA>"
+     ],
+     "live": [
+      "exp",
+      "x",
+      "1",
+      "x",
+      "frac",
+      "x",
+      "2",
+      "2",
+      "!",
+      "frac",
+      "x",
+      "3"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "exp",
+      "x",
+      "exp",
+      "y",
+      "exp",
+      "x",
+      "y",
+      ".",
+      "tag",
+      "a"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "begin",
+      "multline",
+      "exp",
+      "x",
+      "exp",
+      "y",
+      "1",
+      "x",
+      "y",
+      "frac",
+      "x",
+      "y"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "f",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "f",
+      "x",
+      "y"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "y"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sin",
+      "x",
+      "y",
+      "sin",
+      "x",
+      "cos",
+      "y",
+      "cos",
+      "x",
+      "sin",
+      "y",
+      ","
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "cos",
+      "x",
+      "y",
+      "cos",
+      "x",
+      "cos",
+      "y",
+      "sin",
+      "x",
+      "sin",
+      "y",
+      "."
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "sin",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "cos",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "frac",
+      "x",
+      "3",
+      "3",
+      "!",
+      "frac",
+      "x",
+      "5",
+      "5",
+      "!",
+      "frac"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "1",
+      "frac",
+      "x",
+      "2",
+      "2",
+      "!",
+      "frac",
+      "x",
+      "4",
+      "4",
+      "!",
+      "frac"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "begin",
+      "align",
+      "sin",
+      "x",
+      "x",
+      "frac",
+      "x",
+      "3",
+      "3",
+      "!",
+      "frac",
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "oy"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "y",
+      "1"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "0"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "y"
+     ]
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "oa"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "x"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "exp",
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "y",
+      "exp",
+      "x",
+      "2"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "y",
+      "exp",
+      "cx",
+      "sin",
+      "frac",
+      "2",
+      "pi",
+      "x",
+      "p",
+      "add",
+      "."
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "a"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "b"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "o"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "c"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "d"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "e"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "f"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "frac",
+      "1",
+      "2",
+      "p"
+     ]
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "op": "replace",
+     "conserved": [
+      "<FORMULA>"
+     ],
+     "live": [
+      "p"
+     ]
+    }
+   ],
+   "type_symbol_agreement": 1.0,
+   "opcodes_total": 664
+  },
+  "L3": {
+   "passages_identical_contributions": 80,
+   "differing": [
+    {
+     "passage": "fcd01613-05f7-5790-8192-4b607f881438",
+     "key_filler_mass_difference": 84,
+     "symbol_assignment_differences": 2
+    },
+    {
+     "passage": "318cc08b-9443-5bfe-b140-85c94944115b",
+     "key_filler_mass_difference": 12,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "bd320fdb-347d-5d1d-955a-d91fbb427868",
+     "key_filler_mass_difference": 78,
+     "symbol_assignment_differences": 3
+    },
+    {
+     "passage": "bace91df-b408-55e6-b835-310bb6c2a6c1",
+     "key_filler_mass_difference": 138,
+     "symbol_assignment_differences": 3
+    },
+    {
+     "passage": "8f2683c1-fb89-5ea4-97eb-80676e4dd572",
+     "key_filler_mass_difference": 54,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "2e4619d2-70d8-5de5-a2c4-a5a35177e941",
+     "key_filler_mass_difference": 24,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "b6c797f7-221d-5444-abb7-b63386b65185",
+     "key_filler_mass_difference": 150,
+     "symbol_assignment_differences": 6
+    },
+    {
+     "passage": "6eec5d09-cfff-5772-b31f-3a787346def2",
+     "key_filler_mass_difference": 318,
+     "symbol_assignment_differences": 8
+    },
+    {
+     "passage": "edb3a867-f44a-5de3-93ed-256a84e7dfa9",
+     "key_filler_mass_difference": 996,
+     "symbol_assignment_differences": 18
+    },
+    {
+     "passage": "6a0cb107-fd6a-581e-aee9-109355764ac5",
+     "key_filler_mass_difference": 378,
+     "symbol_assignment_differences": 5
+    },
+    {
+     "passage": "cd835894-b0b8-591a-8c6a-5fcf716c77f8",
+     "key_filler_mass_difference": 66,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "7505f2a2-af62-59f2-a0c7-444f7b566f06",
+     "key_filler_mass_difference": 18,
+     "symbol_assignment_differences": 2
+    },
+    {
+     "passage": "ce240eef-cf24-5898-85ba-ec584a079d86",
+     "key_filler_mass_difference": 18,
+     "symbol_assignment_differences": 2
+    },
+    {
+     "passage": "06ee88fa-0712-5758-a346-026e838a1252",
+     "key_filler_mass_difference": 258,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "f22c94e3-f166-5ceb-9f7b-4f32293fe445",
+     "key_filler_mass_difference": 396,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "5ce4d9c6-6ec7-57d8-a57a-e7f61c6f2b95",
+     "key_filler_mass_difference": 72,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "18b2bd54-6399-5d76-b822-8e65c4b07258",
+     "key_filler_mass_difference": 36,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "e475c423-7c77-5130-a6d9-2052fa1a2a64",
+     "key_filler_mass_difference": 390,
+     "symbol_assignment_differences": 8
+    },
+    {
+     "passage": "d49ea640-086b-5932-80ff-c14f96a7d659",
+     "key_filler_mass_difference": 396,
+     "symbol_assignment_differences": 15
+    },
+    {
+     "passage": "916fb749-81cc-56e8-a3dd-512fabf05bd9",
+     "key_filler_mass_difference": 1032,
+     "symbol_assignment_differences": 28
+    },
+    {
+     "passage": "85db37ea-d8d7-5083-a7b0-da267cba0b1b",
+     "key_filler_mass_difference": 630,
+     "symbol_assignment_differences": 11
+    },
+    {
+     "passage": "ea2d8184-e510-5e6a-94c6-61fef1aae2d1",
+     "key_filler_mass_difference": 102,
+     "symbol_assignment_differences": 4
+    },
+    {
+     "passage": "afa682b6-a122-5a84-9250-a0e3e65a5e4c",
+     "key_filler_mass_difference": 30,
+     "symbol_assignment_differences": 3
+    },
+    {
+     "passage": "5436bac1-ba9f-5cb2-b75b-f244c97ed390",
+     "key_filler_mass_difference": 156,
+     "symbol_assignment_differences": 4
+    },
+    {
+     "passage": "648abeee-9728-5a21-b0cf-07481171eb0e",
+     "key_filler_mass_difference": 72,
+     "symbol_assignment_differences": 3
+    },
+    {
+     "passage": "5518a31b-e69c-5670-ab79-9734de18c759",
+     "key_filler_mass_difference": 12,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "2e953b6c-33c4-5894-9240-f73d1707ce09",
+     "key_filler_mass_difference": 30,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "67536e5f-0d88-5f19-84d9-5fc7aaa90697",
+     "key_filler_mass_difference": 36,
+     "symbol_assignment_differences": 2
+    },
+    {
+     "passage": "95f9157f-4fdc-5536-adf3-e397be059310",
+     "key_filler_mass_difference": 210,
+     "symbol_assignment_differences": 5
+    },
+    {
+     "passage": "b400f32c-5249-52ff-b070-643cfc5c9959",
+     "key_filler_mass_difference": 90,
+     "symbol_assignment_differences": 4
+    },
+    {
+     "passage": "067d9cfb-5964-5529-a74c-a430b5cf91de",
+     "key_filler_mass_difference": 48,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "25e8bff8-8dda-5282-98f4-bbd071d44bd5",
+     "key_filler_mass_difference": 138,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "0e68627f-031d-55b1-8e17-4de4120044c1",
+     "key_filler_mass_difference": 186,
+     "symbol_assignment_differences": 2
+    },
+    {
+     "passage": "5d13e6b9-4a40-5190-9afe-87115c847b2b",
+     "key_filler_mass_difference": 78,
+     "symbol_assignment_differences": 1
+    },
+    {
+     "passage": "6f26f6a1-a229-5c0b-806b-9edb3e72718e",
+     "key_filler_mass_difference": 60,
+     "symbol_assignment_differences": 0
+    },
+    {
+     "passage": "a9cb6a5e-1bbd-51a4-ae78-0831625229f6",
+     "key_filler_mass_difference": 24,
+     "symbol_assignment_differences": 2
+    },
+    {
+     "passage": "a0e0bf5b-c13c-507d-938a-70106e7b995c",
+     "key_filler_mass_difference": 2222,
+     "symbol_assignment_differences": 10
+    },
+    {
+     "passage": "775a827a-b0b9-5f5a-987f-c6b3c45a8804",
+     "key_filler_mass_difference": 84,
+     "symbol_assignment_differences": 4
+    },
+    {
+     "passage": "365c3246-b481-5a43-a927-0d9d8fe2da39",
+     "key_filler_mass_difference": 2784,
+     "symbol_assignment_differences": 33
+    },
+    {
+     "passage": "eaa9b9bb-0e3f-5e97-a7bc-004fa239199d",
+     "key_filler_mass_difference": 3116,
+     "symbol_assignment_differences": 32
+    },
+    {
+     "passage": "c2cd7f8a-71bb-5a79-9bdc-a93e86bd58a8",
+     "key_filler_mass_difference": 9434,
+     "symbol_assignment_differences": 40
+    },
+    {
+     "passage": "9fb1afff-97ad-55c0-9266-a064f9e76869",
+     "key_filler_mass_difference": 258,
+     "symbol_assignment_differences": 8
+    },
+    {
+     "passage": "b262ff60-c790-5f8b-89b9-997ebcef6210",
+     "key_filler_mass_difference": 4038,
+     "symbol_assignment_differences": 32
+    },
+    {
+     "passage": "7890f318-675c-5130-82bd-7f8c4a9faffd",
+     "key_filler_mass_difference": 1714,
+     "symbol_assignment_differences": 12
+    },
+    {
+     "passage": "9ef140c2-a7c3-57dc-b818-37c26c838a6c",
+     "key_filler_mass_difference": 5994,
+     "symbol_assignment_differences": 35
+    },
+    {
+     "passage": "a5d308e3-d366-517d-aa8d-2bc5a7b5dc60",
+     "key_filler_mass_difference": 476,
+     "symbol_assignment_differences": 18
+    }
+   ]
+  },
+  "snapshots": {
+   "relevant": {
+    "passages": 126,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 378,
+    "availability_all_exact": false,
+    "literal_exact_all": true
+   },
+   "unrelated": {
+    "passages": 115,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 343,
+    "availability_all_exact": false,
+    "literal_exact_all": true
+   }
+  },
+  "n_live_targets": 161329,
+  "population": {
+   "sealed_targets": 157321,
+   "matched": 156853,
+   "unmatched": 468,
+   "acquired_literal_tokens_matched": 928,
+   "acquired_literal_population": 928
+  },
+  "endpoints": {
+   "L4": [
+    0.00354392399306055,
+    -0.0019840146807455395,
+    0.009068697706402491
+   ],
+   "L5": [
+    0.004161062728169617,
+    -0.0022553311086437483,
+    0.010802230909424063
+   ],
+   "L6": [
+    -0.027008607568745548,
+    -0.0627732183164485,
+    0.0065903403328022815
+   ],
+   "L6_live_saving": [
+    -55.12516924951621,
+    -60.76698477356246,
+    -50.02274705222077
+   ],
+   "L6_sealed_saving": [
+    -55.098160641947466,
+    -60.74265590430381,
+    -49.97780068152011
+   ],
+   "L7a": [
+    -0.5027546291243664,
+    -0.6513617192904786,
+    -0.37127804785259605
+   ],
+   "L7b": [
+    -0.43645906780706156,
+    -0.5837358777162654,
+    -0.3068776015517089
+   ],
+   "L7c": [
+    -0.06833531504916295,
+    -0.09464125837233335,
+    -0.044020115304922884
+   ],
+   "L7b_robustness": [
+    -0.4722143877387227,
+    -0.6386075467472385,
+    -0.3264674627354485
+   ]
+  },
+  "met": {
+   "L1": null,
+   "L4": true,
+   "L5": false,
+   "L6": true,
+   "L7a": true,
+   "L7b": true,
+   "L7c": true,
+   "L7b_robustness_supports": true
+  },
+  "decomposition_live_minus_admitted": {
+   "C1": {
+    "symbol": [
+     0.005276987044299335,
+     0.0018727989050396007,
+     0.009382897685157633
+    ],
+    "literal": [
+     8.570329585954475e-05,
+     -0.0007910293488734601,
+     0.001097642742821105
+    ],
+    "total": [
+     0.005362690340158878,
+     0.001884374123206109,
+     0.009555556271440533
+    ]
+   },
+   "C2": {
+    "symbol": [
+     0.005276987044299335,
+     0.0018727989050396007,
+     0.009382897685157633
+    ],
+    "literal": [
+     -0.0017330630512387849,
+     -0.0058701304946862575,
+     0.0013086889187115774
+    ],
+    "total": [
+     0.00354392399306055,
+     -0.0019840146807455395,
+     0.009068697706402491
+    ]
+   },
+   "C2s": {
+    "symbol": [
+     0.005276987044299335,
+     0.0018727989050396007,
+     0.009382897685157633
+    ],
+    "literal": [
+     -0.0008121744269341332,
+     -0.0030857230882439706,
+     0.0011660283656847676
+    ],
+    "total": [
+     0.004464812617365199,
+     0.0002145334090828182,
+     0.00906594379051383
+    ]
+   },
+   "C3": {
+    "symbol": [
+     0.005413804059171859,
+     0.001393876208351442,
+     0.010324277583533553
+    ],
+    "literal": [
+     -0.0012527413310022468,
+     -0.005418011479592549,
+     0.0017882468530204382
+    ],
+    "total": [
+     0.004161062728169617,
+     -0.0022553311086437483,
+     0.010802230909424063
+    ]
+   }
+  },
+  "invocab": {
+   "C2": [
+    0.005934195461428012,
+    0.0017858461511704097,
+    0.01087070366044175
+   ],
+   "C3": [
+    0.006437985079211694,
+    0.0016027718943972798,
+    0.012450744601078714
+   ]
+  },
+  "live_means": {
+   "C1": {
+    "symbol": 4.967945755632745,
+    "literal": 5.7203947655779155,
+    "total": 10.68834052121066
+   },
+   "C2": {
+    "symbol": 4.967945755632745,
+    "literal": 5.21764013645355,
+    "total": 10.185585892086294
+   },
+   "C2s": {
+    "symbol": 4.967945755632745,
+    "literal": 5.6540992042606115,
+    "total": 10.622044959893357
+   },
+   "C3": {
+    "symbol": 4.897833413554224,
+    "literal": 5.219417163482908,
+    "total": 10.117250577037133
+   }
+  },
+  "sealed_means": {
+   "C1": {
+    "symbol": 4.9452777669937396,
+    "total": 10.542940020150127,
+    "literal": 5.597662253156386
+   },
+   "C2": {
+    "symbol": 4.9452777669937396,
+    "total": 10.103781766693606,
+    "literal": 5.158503999699866
+   },
+   "C2s": {
+    "symbol": 4.9452777669937396,
+    "total": 10.482005645709526,
+    "literal": 5.536727878715787
+   },
+   "C3": {
+    "symbol": 4.878642285223181,
+    "total": 10.037700170818656,
+    "literal": 5.159057885595474
+   }
+  }
+ },
+ "partII": {
+  "snapshots": {
+   "relevant": {
+    "passages": 142,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 426,
+    "availability_all_exact": false,
+    "literal_exact_all": true
+   },
+   "unrelated": {
+    "passages": 146,
+    "threads_changed_after_ingestion": [],
+    "lexemes_with_type_symbol_change_across_passages": 0,
+    "examples": [],
+    "event_order_equals_ingestion_order": true,
+    "distinct_seconds": true,
+    "events_increasing": true,
+    "availability_checked": 438,
+    "availability_all_exact": false,
+    "literal_exact_all": true
+   }
+  },
+  "n_targets": 178596,
+  "out_of_inventory_symbol_tokens": 2,
+  "endpoints": {
+   "N1": [
+    -0.79595766930478,
+    -0.8780626591797096,
+    -0.7135815323801158
+   ],
+   "N2": [
+    -0.639684381872159,
+    -0.7141061262952365,
+    -0.5665635949865635
+   ],
+   "N3": [
+    -0.07614465226813742,
+    -0.08786561946451345,
+    -0.06373781366444627
+   ],
+   "N4": [
+    -0.8439413510214053,
+    -0.8603784006337718,
+    -0.8287681049573847
+   ],
+   "N2_robustness": [
+    -0.6533168663780554,
+    -0.7297476441505097,
+    -0.5788098517505078
+   ]
+  },
+  "met": {
+   "N1": true,
+   "N2": true,
+   "N3": true,
+   "N4": true
+  },
+  "strata": {
+   "invocab": {
+    "N1": [
+     -0.21171681803640544,
+     -0.22911389603533933,
+     -0.19492451958085016
+    ],
+    "N2": [
+     -0.15253479601742834,
+     -0.16959968063926417,
+     -0.13577493898659246
+    ],
+    "N3": [
+     -0.08846488596807363,
+     -0.09988440690985077,
+     -0.07625042854106655
+    ],
+    "N4": [
+     -0.7923368441926115,
+     -0.8049004689387625,
+     -0.7805208031445942
+    ],
+    "n": 173543
+   },
+   "acquired": {
+    "N1": [
+     -48.76104203738685,
+     -50.177955528757316,
+     -47.35660342204914
+    ],
+    "N2": [
+     -44.92165147066103,
+     -46.47128156670778,
+     -43.42926968284133
+    ],
+    "N3": [
+     -0.18227359078734356,
+     -0.3281401490747467,
+     -0.04027039937205608
+    ],
+    "N4": [
+     -1.643359787247239,
+     -1.8458165738809023,
+     -1.44546298784126
+    ],
+    "n": 2168
+   }
+  },
+  "per_work": {
+   "pg18489": {
+    "N1": -0.6498280897243591,
+    "N2": -0.5697510880179097,
+    "N3": -0.0935594283186902,
+    "N4": -0.7989994535092233,
+    "targets": 29797
+   },
+   "pg18894": {
+    "N1": -1.5498296371204185,
+    "N2": -1.179005503912644,
+    "N3": -0.12419690797926301,
+    "N4": -0.8121840679405766,
+    "targets": 28756
+   },
+   "pg41790": {
+    "N1": -0.702971276896656,
+    "N2": -0.5554556810164499,
+    "N3": -0.10501536400241929,
+    "N4": -0.7835805595479268,
+    "targets": 29756
+   },
+   "pg70023": {
+    "N1": -0.5613149036776349,
+    "N2": -0.42449395605765217,
+    "N3": -0.09459933987522842,
+    "N4": -0.8473511607406474,
+    "targets": 31077
+   },
+   "pg73709": {
+    "N1": -0.8176469182822153,
+    "N2": -0.7789961733221833,
+    "N3": -0.05535949728176018,
+    "N4": -0.9522977289474703,
+    "targets": 30280
+   },
+   "pg77420": {
+    "N1": -0.5221251991044856,
+    "N2": -0.3476175036202422,
+    "N3": 0.01731948459155166,
+    "N4": -0.8668049556975713,
+    "targets": 28930
+   }
+  },
+  "leave_one_work_out": {
+   "pg18489": {
+    "N1": -0.8252201178612745,
+    "N2": -0.6536885240839686,
+    "N3": -0.07265734333475532,
+    "N4": -0.8529409660737275
+   },
+   "pg18894": {
+    "N1": -0.6512810655507324,
+    "N2": -0.5361825253225314,
+    "N3": -0.06692287794066058,
+    "N4": -0.8500359347925766
+   },
+   "pg41790": {
+    "N1": -0.8145474508990836,
+    "N2": -0.656523331231622,
+    "N3": -0.07037283757877104,
+    "N4": -0.8560086428185353
+   },
+   "pg70023": {
+    "N1": -0.8453885441574756,
+    "N2": -0.6850173414437222,
+    "N3": -0.07225690677931518,
+    "N4": -0.8432230255403155
+   },
+   "pg73709": {
+    "N1": -0.7915296206853678,
+    "N2": -0.6112426692780576,
+    "N3": -0.08038812224432004,
+    "N4": -0.8218194550452379
+   },
+   "pg77420": {
+    "N1": -0.8488886847852134,
+    "N2": -0.6961400550900437,
+    "N3": -0.09421099652368514,
+    "N4": -0.8395218831176631
+   }
+  },
+  "components": {
+   "C1": {
+    "symbol": 5.0250251866784605,
+    "literal": 4.958053340003161,
+    "total": 9.98307852668162
+   },
+   "C2": {
+    "symbol": 5.0250251866784605,
+    "literal": 4.162095670698381,
+    "total": 9.187120857376842
+   },
+   "C2s": {
+    "symbol": 5.0250251866784605,
+    "literal": 4.80178005257054,
+    "total": 9.826805239249001
+   },
+   "C3": {
+    "symbol": 4.947355906856889,
+    "literal": 4.163620298251815,
+    "total": 9.110976205108704
+   },
+   "C4a": {
+    "symbol": 5.590366577356999,
+    "literal": 5.364416861575469,
+    "total": 10.954783438932468
+   },
+   "C4b": {
+    "symbol": 5.425860916126292,
+    "literal": 4.529056640003817,
+    "total": 9.954917556130109
+   }
+  },
+  "volume_ratio": {
+   "min": 0.0,
+   "share_ge_095": 0.9652567806669802
+  }
+ },
+ "seconds": 177.6
+}

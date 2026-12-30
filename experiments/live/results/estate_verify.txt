@@ -1,0 +1,4 @@
+I-rel {"ok": true, "units": 15709, "passages": 126, "postings_equal": true}
+I-unrel {"ok": true, "units": 13486, "passages": 115, "postings_equal": true}
+II-rel {"ok": true, "units": 13064, "passages": 142, "postings_equal": true}
+II-unrel {"ok": true, "units": 13439, "passages": 146, "postings_equal": true}
