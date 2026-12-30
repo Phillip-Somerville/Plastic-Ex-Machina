@@ -21,27 +21,35 @@ from ingest import Machine
 
 PROBE = r'''
 import sys, json, time, resource, tracemalloc
+T0 = time.time()
 sys.path.insert(0, {est!r}); import nltk; nltk.data.path.insert(0, {nl!r})
 import substrate as S
 from ingest import Machine
 rss = lambda: resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
-r0 = rss(); t = time.time(); base, _ = S.education_base({edu!r}); base_s = time.time() - t; r1 = rss()
-tracemalloc.start(); t = time.time(); idx, ev, _ = S.personal_evidence({root!r}); full_s = time.time() - t; cur, peak = tracemalloc.get_traced_memory(); tracemalloc.stop(); r2 = rss()
-ps = S.personal_history({root!r})[0]; k = {prev}
-part = S.Index(); [part.add_passage((p['passage'], p['lex'], p['states'][-1][1], S.par_starts(p['lex']))) for p in ps[:k]]
-t = time.time(); [part.add_passage((p['passage'], p['lex'], p['states'][-1][1], S.par_starts(p['lex']))) for p in ps[k:]]; inc_s = time.time() - t
-same = part.c == idx.c and part.symof == idx.symof and part.tokens == idx.tokens
-m = Machine({edu!r}, {root!r}, {nl!r}, model=None); sub = S.Substrate({edu!r}, {root!r}, m)
-sub.distribution(sub.context({ctx0!r}))
+r0 = rss(); m = Machine({edu!r}, {root!r}, {nl!r}, model=None); sub = S.Substrate({edu!r}, {root!r}, m); t_import = time.time() - T0
+t = time.time(); cold = sub.distribution(sub.context({ctx0!r})); cold_s = time.time() - t; r_cold = rss()
 lat = []
 for c in {ctxs!r}:
     t = time.time(); sub.distribution(sub.context(c)); lat.append(time.time() - t)
 av = []
 for w in ('the', 'said', 'house'):
     t = time.time(); sub.availability(w); av.append(time.time() - t)
-print(json.dumps(dict(education_base_build_s=base_s, rss_before_mb=r0, rss_after_base_mb=r1, rss_after_personal_mb=r2,
+before = sub.distribution(sub.context({ctx0!r}))
+S.CACHE.personal.clear(); S.CACHE.historical.clear()
+t = time.time(); after = sub.distribution(sub.context({ctx0!r})); evict_s = time.time() - t
+evict_same = json.dumps(before['symbols']) == json.dumps(after['symbols'])
+fresh = S.EvidenceCache(99, 99, 10 ** 12)
+t = time.time(); base, _ = S.education_base({edu!r}, fresh); base_s = time.time() - t
+tracemalloc.start(); t = time.time(); idx, ev, _ = S.personal_evidence({root!r}, cache=fresh); full_s = time.time() - t; cur, peak = tracemalloc.get_traced_memory(); tracemalloc.stop()
+ps = S.personal_history({root!r})[0]; k = {prev}
+part = S.Index(); [part.add_passage((p['passage'], p['lex'], p['states'][-1][1], S.par_starts(p['lex']))) for p in ps[:k]]
+t = time.time(); [part.add_passage((p['passage'], p['lex'], p['states'][-1][1], S.par_starts(p['lex']))) for p in ps[k:]]; inc_s = time.time() - t
+same = part.c == idx.c and part.symof == idx.symof and part.tokens == idx.tokens
+print(json.dumps(dict(process_start_to_ready_s=t_import, cold_first_distribution_s=cold_s, warm_distribution_latency_s=lat, availability_latency_s=av,
+    eviction=dict(rebuild_after_evict_s=evict_s, identical_after_rebuild=evict_same),
+    education_base_build_s=base_s, rss_mb=dict(start=r0, after_cold_call=r_cold, peak=rss()),
     personal_index=dict(keys=len(idx.c), tokens=idx.tokens, passages=ev['passages'], complete_build_s=full_s, tracemalloc_peak_mb=peak / 2 ** 20, tracemalloc_held_mb=cur / 2 ** 20),
-    incremental=dict(from_passages=k, add_s=inc_s, equals_complete_build=same), distribution_latency_s=lat, availability_latency_s=av)))
+    incremental=dict(from_passages=k, add_s=inc_s, equals_complete_build=same))))
 '''
 def probe(prev):
     code = PROBE.format(est=EST, nl=NL, edu=GEN2, root=ROOT, prev=prev, ctx0=CONTEXTS[0], ctxs=CONTEXTS)
@@ -58,8 +66,19 @@ def storage():
     L.close(); A.close(); return r
 
 model, _ = GEN.load_operational(GEN2); Machine.create_personal(ROOT, GEN2); m = Machine(GEN2, ROOT, NL, model=model)
+import resource, numpy, torch, nltk as _n
+def cpu():
+    try: return next(l.split(':', 1)[1].strip() for l in open('/proc/cpuinfo') if l.startswith('model name'))
+    except Exception: return None
+def memtotal():
+    try: return next(l.split()[1] for l in open('/proc/meminfo') if l.startswith('MemTotal'))
+    except Exception: return None
+ENV = dict(python=platform.python_version(), implementation=platform.python_implementation(), os=platform.platform(), machine=platform.machine(), cpu=cpu(), cpus=os.cpu_count(),
+           mem_total_kb=memtotal(), sqlite=sqlite3.sqlite_version, numpy=numpy.__version__, torch=torch.__version__, nltk=_n.__version__, torch_threads=torch.get_num_threads(),
+           commit=subprocess.run(['git', '-C', os.path.join(HERE, '..', '..'), 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip(),
+           note='shared cloud workspace; one run; timings indicative only')
 rec = dict(protocol='docs/ACCRETION_PROTOCOL.md', material=dict(file=os.path.basename(PJ), sha256=hashlib.sha256(open(PJ, 'rb').read()).hexdigest(), passages=len(passages)),
-           increments=inc, host=dict(python=platform.python_version(), machine=platform.machine(), cpus=os.cpu_count()), generator=m.model.identity(), points=[])
+           increments=inc, environment=ENV, generator=m.model.identity(), points=[])
 done = 0; prev_storage = storage()
 for target in inc:
     lat = []
@@ -70,7 +89,7 @@ for target in inc:
     newbytes = sum(st['bytes'].values()) - sum(prev_storage['bytes'].values())
     pt = dict(passages=target, storage=st, increment=dict(new, bytes=newbytes, bytes_per_token=newbytes / max(new['tokens'], 1),
                                                           new_literal_units_per_token=new['units'] / max(new['tokens'], 1)),
-              ingestion_latency_s=dict(mean=statistics.mean(lat), median=statistics.median(lat), max=max(lat), n=len(lat)), probe=probe(done))
+              ingestion_latency_s=dict(mean=statistics.mean(lat), median=statistics.median(lat), max=max(lat), n=len(lat)), probe=probe(done), ingest_process_peak_rss_mb=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024)
     rec['points'].append(pt); prev_storage = st; done = target
     print(json.dumps(dict(passages=target, tokens=st['tokens'], units=st['units'])), flush=True)
 if REPLAY:
@@ -81,5 +100,6 @@ t = time.time(); import replay_reconstruct as RR; RR.replay({ROOT!r}, {os.path.j
 print(json.dumps(dict(replay_s=time.time() - t, peak_rss_mb=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, identical=RR.derived({ROOT!r}) == RR.derived({os.path.join(OUT, 'replayed')!r}))))
 '''
     p = subprocess.run([sys.executable, '-c', code], capture_output=True, text=True, timeout=7200)
+    rec['conservation_note'] = 'checked before and after the run by the wrapper'
     rec['full_replay_reconstruction'] = json.loads(p.stdout.strip().split('\n')[-1]) if p.returncode == 0 else dict(error=p.stderr[-500:])
 json.dump(rec, open(os.path.join(OUT, 'accretion.json'), 'w'), indent=1); print('measured')

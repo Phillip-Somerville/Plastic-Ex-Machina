@@ -23,6 +23,9 @@
 | **Peak index-construction memory** | `tracemalloc` peak during the complete personal-index build. |
 | **Complete against incremental construction** | Time for a complete build, against adding only the increment to an index of the previous passages. The two indices must be equal; a mismatch is reported. |
 | **Interrogation latency** | `Substrate.distribution` on 5 fixed contexts, warm, after one warm-up call; and `Substrate.availability` (`?w`) on 3 fixed literals ("the", "said", "house"). |
+| **Cold against warm operation** | In a fresh process: time from start to ready, and the first (cold) `distribution` call, which builds the education base and the personal index. Then the warm calls. |
+| **Cache eviction cost** | Clear the personal and historical caches; time the next call (the rebuild); check its result is identical to before eviction. |
+| **Peak process memory** | Peak resident memory of the measuring subprocess and of the ingesting process. |
 | **Full reconstruction** (final increment only) | Wall time and peak resident memory of the exact replay (`replay_reconstruct`), plus the identity check of every derived table. |
 
 **Fixed contexts:**
@@ -40,7 +43,8 @@ python3 experiments/accretion/measure.py /home/claude/accretion/material_288.jso
 
 ## Reporting
 
-- **Raw output:** `accretion.json`, with every point, the material checksum, the host (Python version, architecture, CPU count) and the generator identity.
+- **Raw output:** `accretion.json`, with every point, the material checksum, the generator identity and the environment (Python, OS, CPU model and count, memory, SQLite, numpy, torch, NLTK, torch threads, code commit).
+- **Run once,** by `experiments/accretion/run_accretion.sh`, between conservation and seal checks, with the personal estate verified at the end. These extended measures were added at joint request, before the run.
 - **Timings come from one run** on a shared machine. They are reported with that caveat, with no claim of precision beyond the order of magnitude.
 - **Nothing is optimised** in response to the results.
 
