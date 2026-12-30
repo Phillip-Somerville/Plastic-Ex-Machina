@@ -65,6 +65,15 @@ with sync_playwright() as p:
     pg.screenshot(path=f'{SHOTS}/7_external.png', full_page=True)
     # no horizontal overflow at iPad width
     check('no_horizontal_overflow', pg.evaluate('document.documentElement.scrollWidth') <= 822)
+    # Anticipate (stage 5): inactive under the operational designation; active only under a scratch designation (ANTICIPATE=on)
+    want_on = os.environ.get('ANTICIPATE') == 'on'
+    pg.click('nav.panes button[data-pane=anticipate]'); pg.wait_for_function("document.querySelector('#an-status').textContent.length > 0")
+    st = pg.inner_text('#an-status'); check('anticipate_status_shown', ('is active' in st) if want_on else ('inactive' in st))
+    pg.fill('#an-text', 'The keeper walked the'); pg.click('#an-go'); pg.wait_for_selector('#an-out .out')
+    t = pg.inner_text('#an-out')
+    if want_on: check('anticipate_prospective_labelled', 'not recall' in t and 'equivalence' in t and 'Conserved support' in t and 'personal passages before event' in t)
+    else: check('anticipate_abstains_when_inactive', 'Abstained' in t and 'not active' in t)
+    pg.screenshot(path=f'{SHOTS}/9_anticipate.png', full_page=True)
     b.close()
 res['page_errors'] = errors; res['all_pass'] = all(v for k, v in res.items() if k != 'page_errors') and not errors
 print(json.dumps(res, indent=1)); json.dump(res, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results_ui.json'), 'w'), indent=1)

@@ -53,13 +53,16 @@ def designated(path=DESIGNATION):
     g = resolve(root)
     if cur.get('generator_sha256') and cur['generator_sha256'] != g['generator_sha256']: raise RuntimeError('designation and generation disagree on the generator')
     return root, cur
-def designate(education, reason, path=DESIGNATION):
-    """Append a designation; earlier entries are never edited. Rollback is a new designation of an earlier generation."""
+def designate(education, reason, path=DESIGNATION, reciprocal=None):
+    """Append a designation; earlier entries are never edited. Rollback is a new designation of an earlier generation.
+    reciprocal: 'on' or 'off' for stage 5 anticipation (default: carried from the previous entry; absent means off).
+    An absolute education path is kept as given (scratch drills); a name is resolved beside the record."""
     import time
     rec = json.load(open(path)) if os.path.exists(path) else dict(note='Append-only record of the education generation the operational machine runs on. The last entry is current.', designations=[])
     root = os.path.join(os.path.dirname(os.path.abspath(path)), education); g = resolve(root)
     m_sha = sha256(g['operational_generator'] + '.safetensors')
     if g['generator_sha256'] and m_sha != g['generator_sha256']: raise RuntimeError('generator checkpoint does not match its record')
     rec['designations'].append(dict(at=time.strftime('%Y-%m-%dT%H:%M:%S%z'), education=education, generation=g['generation'], generation_record=g['record'],
-                                    generator=os.path.basename(g['operational_generator']), generator_sha256=m_sha, reason=reason))
+                                    generator=os.path.basename(g['operational_generator']), generator_sha256=m_sha, reason=reason,
+                                    reciprocal=reciprocal if reciprocal is not None else (rec['designations'][-1].get('reciprocal', 'off') if rec['designations'] else 'off')))
     tmp = path + '.tmp'; json.dump(rec, open(tmp, 'w'), indent=1); os.replace(tmp, path); return rec['designations'][-1]

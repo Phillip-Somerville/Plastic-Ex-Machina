@@ -9,6 +9,7 @@
   pem.py verify ESTATE                                exact checks: certificates, literals, counts
   pem.py export ESTATE OUT [--passphrase P]           versioned export (encrypted .pex with a passphrase)
   pem.py restore BUNDLE TARGET [--passphrase P]       exact restoration
+  pem.py anticipate "context" [--cursor EVENT]       stage 5 anticipation (read-only; abstains unless activated)
 Environment: PEM_EDUCATION (education estate), PEM_PERSONAL (personal estate), PEM_NLTK (NLTK data), PEM_MODEL (model stem, or 'operational' for the generation's designated generator).
 """
 import sys, os, json, argparse
@@ -31,8 +32,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('cmd'); ap.add_argument('args', nargs='*'); ap.add_argument('--title'); ap.add_argument('--protect', action='store_true')
     ap.add_argument('--mechanism', default='composed triples'); ap.add_argument('--mode', default='type'); ap.add_argument('--passphrase')
+    ap.add_argument('--cursor', type=int)
     a = ap.parse_args(); out = None
-    if a.cmd == 'create-personal':
+    if a.cmd == 'anticipate':
+        import anticipate as AN; out = AN.anticipate(machine(), ' '.join(a.args), cursor=a.cursor)
+    elif a.cmd == 'create-personal':
         from ingest import Machine; Machine.create_personal(a.args[0], os.environ['PEM_EDUCATION']); out = dict(created=a.args[0])
     elif a.cmd == 'ingest':
         m = machine(a.args[0]); r = m.ingest(open(a.args[1], encoding='utf-8').read(), title=a.title or os.path.basename(a.args[1]), protected=a.protect)

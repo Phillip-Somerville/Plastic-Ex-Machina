@@ -1,0 +1,70 @@
+{
+ "note": "A11: descriptive resource measurements on the four retained experimental estates (read-only). Library capacity, scaling and procedural-weight management remain deferred.",
+ "rss_start_mb": 652.3984375,
+ "training_base": {
+  "seconds": 9.2,
+  "keys": 1467385,
+  "tokens": 1117924,
+  "rss_mb": 1224.6
+ },
+ "I-rel": {
+  "passages": 126,
+  "acquisition_tokens": 161330,
+  "acquisition_keys": 279258,
+  "index_build_seconds": 1.15,
+  "anticipate_seconds": [
+   3.623,
+   0.15,
+   0.189,
+   0.218,
+   0.164
+  ],
+  "rss_mb": 1500.5,
+  "estate_unchanged": true
+ },
+ "I-unrel": {
+  "passages": 115,
+  "acquisition_tokens": 142194,
+  "acquisition_keys": 243297,
+  "index_build_seconds": 0.6,
+  "anticipate_seconds": [
+   0.174,
+   0.135,
+   0.183,
+   0.18,
+   0.147
+  ],
+  "rss_mb": 1530.7,
+  "estate_unchanged": true
+ },
+ "II-rel": {
+  "passages": 142,
+  "acquisition_tokens": 178597,
+  "acquisition_keys": 280091,
+  "index_build_seconds": 1.8,
+  "anticipate_seconds": [
+   0.194,
+   0.154,
+   0.187,
+   0.232,
+   0.255
+  ],
+  "rss_mb": 1625.2,
+  "estate_unchanged": true
+ },
+ "II-unrel": {
+  "passages": 146,
+  "acquisition_tokens": 177336,
+  "acquisition_keys": 277247,
+  "index_build_seconds": 0.79,
+  "anticipate_seconds": [
+   0.193,
+   0.146,
+   0.183,
+   0.199,
+   0.162
+  ],
+  "rss_mb": 1705.4,
+  "estate_unchanged": true
+ }
+}

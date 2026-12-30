@@ -96,6 +96,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   <button role="tab" data-pane="reinterpret" aria-selected="false">Reinterpret</button>
   <button role="tab" data-pane="library" aria-selected="false">Library</button>
   <button role="tab" data-pane="external" aria-selected="false">External</button>
+  <button role="tab" data-pane="anticipate" aria-selected="false">Anticipate</button>
 </nav>
 <main>
 
@@ -176,6 +177,15 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   <div id="est-out"></div>
 </section>
 
+<section class="pane" id="anticipate" hidden>
+  <h2>Anticipate</h2>
+  <p class="lead">What the machine expects next, given what you have written so far: the symbol it anticipates, the literals within that symbol, and the conserved occurrences behind each. Derived and prospective, never recall. The live route proved productive; its equivalence to the experimental route was not established.</p>
+  <p class="meta" id="an-status"></p>
+  <label for="an-text">Context</label><textarea id="an-text" rows="4"></textarea>
+  <div class="actions"><button class="go" id="an-go">Anticipate</button></div>
+  <div id="an-out"></div>
+</section>
+
 <section class="pane" id="external" hidden>
   <h2>External comparison</h2>
   <p class="lead">Set another system's answer beside the machine's. It is recorded under the other system's name and is never ingested, counted or used in any measure.</p>
@@ -203,7 +213,7 @@ function block(k, html){ return `<div class="out ${k}">${kindHead(k)}${html}</di
 function prov(p){ return `<div class="meta">${esc(p.title||p.source||'operator')}${p.author? ', '+esc(p.author):''}, ${esc(p.estate)} estate${p.licence? ', '+esc(p.licence):''}${p.provenance&&p.provenance.kind&&p.provenance.kind!=='passage'? ', '+esc(p.provenance.kind):''}</div><div class="hash">sha256 ${esc(p.literal_sha256)}</div>`; }
 
 // panes
-$$('nav.panes button').forEach(b => b.onclick = () => { $$('nav.panes button').forEach(x => x.setAttribute('aria-selected', x===b)); $$('section.pane').forEach(s => s.hidden = s.id !== b.dataset.pane); if(b.dataset.pane==='teach') loadQuestions(); if(b.dataset.pane==='reinterpret') loadPersonal(); if(b.dataset.pane==='library') loadLibrary(); });
+$$('nav.panes button').forEach(b => b.onclick = () => { $$('nav.panes button').forEach(x => x.setAttribute('aria-selected', x===b)); $$('section.pane').forEach(s => s.hidden = s.id !== b.dataset.pane); if(b.dataset.pane==='teach') loadQuestions(); if(b.dataset.pane==='reinterpret') loadPersonal(); if(b.dataset.pane==='library') loadLibrary(); if(b.dataset.pane==='anticipate') anStatus(); });
 async function status(){ const s = await api('/api/status'); $('#estate').innerHTML = `Education <b>${esc(s.education.generation)}</b>, ${s.education.passages} passages, frozen. Personal <b>${s.personal.passages}</b> passages, ${(s.personal.bytes/1e6).toFixed(2)} of ${(s.personal.budget/1e6).toFixed(0)} MB. Model ${esc(s.model)}, weights unchanged since freezing.`; const q=$('#qcount'); q.hidden=!s.questions_open; q.textContent=s.questions_open; }
 
 // interlinear thread
@@ -299,6 +309,17 @@ $('#ext-on').onchange = () => { $('#ext-box').hidden = !$('#ext-on').checked; };
 $('#ext-go').onclick = async () => { const r = await api('/api/external', {model:$('#ext-model').value, prompt:$('#ext-prompt').value, response:$('#ext-resp').value}); $('#ext-out').innerHTML = `<p class="meta">Recorded as ${esc(r.speaker)}. Ingested: no. Counted: no.</p>`; };
 
 status();
+// stage 5 anticipation (read-only)
+async function anStatus(){ const s = await api('/api/anticipate/status'); $('#an-status').textContent = s.active ? 'Anticipation is active.' : 'Anticipation is inactive: stage 5 is not activated in the current designation.'; }
+const pct = x => (100*x).toFixed(1)+'%';
+$('#an-go').onclick = async () => {
+  const r = await api('/api/anticipate', {context: $('#an-text').value});
+  if (r.kind !== 'prospective') { $('#an-out').innerHTML = block('abstained', `<p>${esc(r.reason)}</p>`); return; }
+  const p = r.provenance;
+  const rows = r.symbols.map(s => `<h3>${esc(s.symbol)} <span class="meta">${pct(s.lifted)} (generator ${pct(s.generator)}, evidence ${pct(s.evidence)}); an unseen literal ${pct(s.unseen_literal_conditional)} within it</span></h3>
+    <table><tr><th>Literal</th><th>Within the symbol</th><th>Overall</th><th>Conserved support</th></tr>${s.literals.map(l => `<tr><td>${esc(l.literal)}</td><td>${pct(l.conditional)}</td><td>${pct(l.overall)}</td><td>${l.attested.length ? l.attested.map(a => `${esc(a.context.join(' '))}: ${a.education_training} education, ${a.personal} personal`).join('<br>') : '<i>no conserved occurrence in this context (smoothed)</i>'}</td></tr>`).join('')}</table>`).join('');
+  $('#an-out').innerHTML = `<div class="out prospective"><div class="kind prospective">${esc(p.label)}</div>${rows}<div class="meta">${esc(p.generation)}, ${esc(p.generator)}; evidence: ${p.evidence.education_training_passages} education training passages and ${p.evidence.passages} personal passages before event ${p.evidence.cursor}</div><div class="hash">generator ${esc(p.generator_sha256.slice(0,16))}, configuration ${esc(p.configuration_sha256.slice(0,16))}, anticipation ${esc(p.anticipation_id.slice(0,16))}</div></div>`;
+};
 </script>
 </body>
 </html>

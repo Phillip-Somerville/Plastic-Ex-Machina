@@ -1,0 +1,63 @@
+{
+ "routes": {
+  "/": {
+   "identical": false,
+   "bytes": 32489
+  },
+  "/api/status": {
+   "identical": true,
+   "bytes": 1038
+  },
+  "/api/questions": {
+   "identical": true,
+   "bytes": 49
+  },
+  "/api/symbols": {
+   "identical": true,
+   "bytes": 40300
+  },
+  "/api/associate?word=keeper": {
+   "identical": true,
+   "bytes": 2347
+  },
+  "/api/associate?word=brennick": {
+   "identical": true,
+   "bytes": 1932
+  },
+  "/api/passages?estate=personal": {
+   "identical": true,
+   "bytes": 323
+  },
+  "/api/passages?estate=education&q=heron": {
+   "identical": true,
+   "bytes": 65
+  },
+  "/api/passage/94eb15c8-4a7e-4953-9e14-7db37ac50a38": {
+   "identical": true,
+   "bytes": 3031
+  },
+  "/api/history/94eb15c8-4a7e-4953-9e14-7db37ac50a38": {
+   "identical": true,
+   "bytes": 962
+  },
+  "/api/unit?form=keeper": {
+   "identical": true,
+   "bytes": 369
+  },
+  "/api/capacity": {
+   "identical": true,
+   "bytes": 925
+  },
+  "/api/verify": {
+   "identical": true,
+   "bytes": 1231
+  },
+  "/api/turns": {
+   "identical": true,
+   "bytes": 31
+  }
+ },
+ "all_identical": false,
+ "new_status_active": false,
+ "new_anticipate": "abstained"
+}
