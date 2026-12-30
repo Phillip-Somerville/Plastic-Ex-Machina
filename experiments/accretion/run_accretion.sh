@@ -5,7 +5,7 @@ set -u; R=/home/claude/accretion/run; HERE=$(cd "$(dirname "$0")" && pwd); PEM=$
 check() {
   python3 "$PEM/scripts/conservation_check.py" /home/claude/accretion/conservation/$1.json --compare /home/claude/geometry/conservation/baseline.json \
     --edu /home/claude/estates/education-gen1 --models /home/claude/estates/education-gen1/neural /home/claude/stageA/seq/runs > /home/claude/accretion/conservation/$1.log 2>&1 || { echo "STOP: conservation ($1)"; exit 2; }
-  python3 "$PEM/experiments/live/check_seals.py" /home/claude/live/gates/seals_ref.json > /home/claude/accretion/conservation/$1.seals.json || { echo "STOP: seals or designation ($1)"; exit 2; }
+  python3 "$PEM/experiments/live/check_seals.py" /home/claude/accretion/seals_ref.json > /home/claude/accretion/conservation/$1.seals.json || { echo "STOP: seals or designation ($1)"; exit 2; }
   echo "conservation and seals $1: ok"
 }
 check before
