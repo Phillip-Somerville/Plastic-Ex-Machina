@@ -1,0 +1,33 @@
+{
+ "note": "Append-only record of the education generation the operational machine runs on. The last entry is current.",
+ "designations": [
+  {
+   "at": "2026-12-30T21:26:31+1100",
+   "education": "education-gen1",
+   "generation": "education-gen1",
+   "generation_record": "legacy sqlite metadata",
+   "generator": "spr_type_s0_n3000",
+   "generator_sha256": "599b4af8bc4cf172554c9ea7f352fd4afc1677a9eb1dbc5955bb8e49a69e767f",
+   "reason": "Pre-migration operational generation (SPR), recorded at the switch as the rollback target."
+  },
+  {
+   "at": "2026-12-30T21:26:40+1100",
+   "education": "education-gen2",
+   "generation": "education-gen2",
+   "generation_record": "GENERATION.json",
+   "generator": "sym_type_s0_n3000",
+   "generator_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+   "reason": "Operational switch to Arm A (word-blind symbolic generator), authorised 30 Dec 2026 after migration acceptance. Reciprocal resolver, acquisition and lift not activated (stage 5 deferred)."
+  },
+  {
+   "at": "2026-12-30T23:28:01+1100",
+   "education": "education-gen2",
+   "generation": "education-gen2",
+   "generation_record": "GENERATION.json",
+   "generator": "sym_type_s0_n3000",
+   "generator_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+   "reason": "Stage 5 activation: anticipation on (education-gen2, Arm A seed 0), authorised 30 Dec 2026 after acceptance of gates A1-A11. Live route productive; equivalence to admission not established; formula derivation difference remains.",
+   "reciprocal": "on"
+  }
+ ]
+}

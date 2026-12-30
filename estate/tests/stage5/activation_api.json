@@ -1,0 +1,126 @@
+{
+ "status": {
+  "generation": "education-gen2",
+  "record": "GENERATION.json",
+  "generator": {
+   "architecture": "sym",
+   "generation": "education-gen2",
+   "model": "sym_type_s0_n3000",
+   "sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5"
+  },
+  "designation": {
+   "at": "2026-12-30T23:28:01+1100",
+   "education": "education-gen2",
+   "generation": "education-gen2",
+   "generation_record": "GENERATION.json",
+   "generator": "sym_type_s0_n3000",
+   "generator_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+   "reason": "Stage 5 activation: anticipation on (education-gen2, Arm A seed 0), authorised 30 Dec 2026 after acceptance of gates A1-A11. Live route productive; equivalence to admission not established; formula derivation difference remains.",
+   "reciprocal": "on"
+  }
+ },
+ "anticipate_status": {
+  "active": true,
+  "configuration_sha256": "c92f118b483706374a898bfdb26636caf45e12c7f86f75796846a07584355481",
+  "designation": {
+   "at": "2026-12-30T23:28:01+1100",
+   "education": "education-gen2",
+   "education_root": "/home/claude/estates/education-gen2",
+   "generation": "education-gen2",
+   "generation_record": "GENERATION.json",
+   "generator": "sym_type_s0_n3000",
+   "generator_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+   "reason": "Stage 5 activation: anticipation on (education-gen2, Arm A seed 0), authorised 30 Dec 2026 after acceptance of gates A1-A11. Live route productive; equivalence to admission not established; formula derivation difference remains.",
+   "reciprocal": "on"
+  },
+  "label": "prospective, derived (not recall); live route productive, equivalence to admission not established"
+ },
+ "first_call_seconds": 9.27,
+ "second_call_seconds": 0.05,
+ "before": {
+  "kind": "prospective",
+  "personal_passages": 0,
+  "cursor": 0,
+  "fountain": null
+ },
+ "after": {
+  "kind": "prospective",
+  "personal_passages": 1,
+  "cursor": 4,
+  "fountain": {
+   "symbol": "noun.artifact/NN",
+   "conditional": 0.488,
+   "attested": [
+    {
+     "context": [
+      "to",
+      "the",
+      "old"
+     ],
+     "education_training": 0,
+     "level": 1,
+     "personal": 2
+    },
+    {
+     "context": [
+      "the",
+      "old"
+     ],
+     "education_training": 0,
+     "level": 2,
+     "personal": 2
+    },
+    {
+     "context": [
+      [
+       "fn.det",
+       "DT"
+      ],
+      "old"
+     ],
+     "education_training": 0,
+     "level": 3,
+     "personal": 2
+    },
+    {
+     "context": [
+      "old"
+     ],
+     "education_training": 0,
+     "level": 4,
+     "personal": 2
+    },
+    {
+     "context": [
+      [
+       "adj.all",
+       "JJ"
+      ]
+     ],
+     "education_training": 0,
+     "level": 5,
+     "personal": 2
+    }
+   ]
+  },
+  "feed": "faithful"
+ },
+ "provenance": {
+  "anticipation_id": "c3e5b27338b2b6a156d2029e08d30d0439f5f04f0b55f3757d1339ca1386b2b2",
+  "configuration_sha256": "c92f118b483706374a898bfdb26636caf45e12c7f86f75796846a07584355481",
+  "evidence": {
+   "cursor": 4,
+   "education_training_passages": 956,
+   "estate_identity": "20e86d42399ab90b639ac895b405d4cbaa490d725a21a8d30dfad0c6bad484e5",
+   "evidence_revision": "5e1cfd9829c8db6ba353046ef783669d497622cc829ac01a0fc1072a8a2f8f87",
+   "machine_derived_excluded": 0,
+   "passages": 1
+  },
+  "generation": "education-gen2",
+  "generation_seal_sha256": "3fbb68eca4a6742e1fe7da7002b27e1a42a14d31029fc49f756ee4d043e76c93",
+  "generator": "sym_type_s0_n3000",
+  "generator_sha256": "a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5",
+  "label": "prospective, derived (not recall); live route productive, equivalence to admission not established"
+ },
+ "server_rss_mb": 1385.9
+}
