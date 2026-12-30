@@ -25,6 +25,7 @@ for g in ('education-gen1', 'education-gen2'):
 shutil.copy(os.path.join(SRC, 'OPERATIONAL.json'), E)
 for c in CHECKPOINTS: shutil.copy(os.path.join(SRC, 'exports', c), os.path.join(E, 'exports'))
 shutil.copytree(NLTK, os.path.join(R, 'NLTK_DATA'))
+sys.dont_write_bytecode = True        # nothing is written into the release by importing from it
 sys.path.insert(0, os.path.join(R, 'plastic-ex-machina', 'estate')); os.environ['PEM_ESTATES'] = E
 import eligibility as EL, substrate as S
 rel = dict(release=NAME, code_commit=commit, seals={g: sha(os.path.join(E, g, 'FROZEN.json')) for g in ('education-gen1', 'education-gen2')},
@@ -48,4 +49,4 @@ for dp, _, fs in os.walk(R):
         if os.path.relpath(p, R) != 'MANIFEST.sha256': lines.append(f'{sha(p)}  {os.path.relpath(p, R)}')
 open(os.path.join(R, 'MANIFEST.sha256'), 'w').write('\n'.join(sorted(lines, key=lambda l: l[66:])) + '\n')
 with tarfile.open(os.path.join(OUT, NAME + '.tar.gz'), 'w:gz') as t: t.add(R, arcname=NAME)
-print(json.dumps(dict(release=R, tarball=os.path.join(OUT, NAME + '.tar.gz'), files=len(lines), **rel), indent=1))
+print(json.dumps(dict(folder=R, tarball=os.path.join(OUT, NAME + '.tar.gz'), files=len(lines), **rel), indent=1))
