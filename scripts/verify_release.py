@@ -2,6 +2,9 @@
 
     python3 plastic-ex-machina/scripts/verify_release.py [--no-ui]
 
+Each run writes into its own new folder, verify-work/<UTC date and time>/, so earlier verification records are
+never overwritten; run it as often as you like.
+
 Checks, against the expected values in RELEASE.json (written when the release was built):
   V1 environment   the estates directory resolves to this release; no outside estate path is used
   V2 seals         both education generations match their FROZEN.json; the designation record and the two
@@ -13,14 +16,16 @@ Checks, against the expected values in RELEASE.json (written when the release wa
   V5 operation     the server runs on the operational designation (education-gen2, Arm A, substrate anticipation on):
                    status, anticipation, recall, ask, teach, ingestion, conservation of a turn, export; the command line
   V6 interface     the 25 interface checks (needs Playwright with Chrome; skipped with --no-ui)
-Everything is written under verify-work/ in the release folder; results in verify-work/results.json. Exit 0 if all pass.
+Results: verify-work/<run>/results.json (the folder is printed first). Exit 0 if all pass.
 """
 import os, sys, json, hashlib, subprocess, time, signal, socket, urllib.request, collections, platform
 CODE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); REL = os.path.dirname(CODE)
-EST = os.path.join(REL, 'ESTATES'); NL = os.path.join(REL, 'NLTK_DATA'); WORK = os.path.join(REL, 'verify-work')
+EST = os.path.join(REL, 'ESTATES'); NL = os.path.join(REL, 'NLTK_DATA')
+WORK = os.path.join(REL, 'verify-work', time.strftime('%Y%m%d-%H%M%S', time.gmtime()))
+while os.path.exists(WORK): WORK += '-1'              # never reuse an earlier run's folder
 os.environ['PEM_ESTATES'] = EST; os.environ.pop('PEM_DESIGNATION', None); os.environ.pop('PEM_ANTICIPATE_MAPS', None)
 sys.path.insert(0, os.path.join(CODE, 'estate'))
-os.makedirs(WORK, exist_ok=False)
+os.makedirs(WORK, exist_ok=False); print('verification record:', WORK, flush=True)
 EXP = json.load(open(os.path.join(REL, 'RELEASE.json')))
 R = collections.OrderedDict()
 def done(k, ok, **kw): R[k] = dict(ok=bool(ok), **kw); print(('PASS ' if ok else 'FAIL ') + k, json.dumps(kw, default=str)[:240], flush=True)

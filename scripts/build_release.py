@@ -24,7 +24,9 @@ for g in ('education-gen1', 'education-gen2'):
     if bad: sys.exit(f'refused: {g} does not match its seal: {bad[:3]}')
 shutil.copy(os.path.join(SRC, 'OPERATIONAL.json'), E)
 for c in CHECKPOINTS: shutil.copy(os.path.join(SRC, 'exports', c), os.path.join(E, 'exports'))
-shutil.copytree(NLTK, os.path.join(R, 'NLTK_DATA'))
+for pkg in ('corpora/wordnet', 'taggers/averaged_perceptron_tagger_eng'):        # only the language data the classifier uses
+    shutil.copytree(os.path.join(NLTK, pkg), os.path.join(R, 'NLTK_DATA', pkg))
+for f in ('LICENSE', 'THIRD_PARTY_NOTICES.md'): shutil.copy(os.path.join(R, 'plastic-ex-machina', f), R)
 sys.dont_write_bytecode = True        # nothing is written into the release by importing from it
 sys.path.insert(0, os.path.join(R, 'plastic-ex-machina', 'estate')); os.environ['PEM_ESTATES'] = E
 import eligibility as EL, substrate as S
@@ -32,16 +34,20 @@ rel = dict(release=NAME, code_commit=commit, seals={g: sha(os.path.join(E, g, 'F
            designation_sha256=sha(os.path.join(E, 'OPERATIONAL.json')), checkpoints={c: sha(os.path.join(E, 'exports', c)) for c in CHECKPOINTS},
            eligibility_policy=EL.POLICY, eligibility_rules_sha256=EL.RULES_SHA256, core_sha256=S.CORE_SHA256)
 json.dump(rel, open(os.path.join(R, 'RELEASE.json'), 'w'), indent=1)
-open(os.path.join(R, 'README.txt'), 'w').write(f"""Plastic Ex Machina, release {NAME} (code {commit[:12]})
+open(os.path.join(R, 'README.txt'), 'w').write(f"""Plastic Ex Machina, release {NAME} (code {commit[:12]}): research prototype
 
-Read plastic-ex-machina/README.md for installation, operation, architecture, demonstrated capabilities and
-known limitations. In short, from this folder:
-  pip install flask numpy scipy torch safetensors nltk
+Read plastic-ex-machina/README.md for installation, operation, architecture, what has been shown and its known
+limitations. In short, from this folder:
+  pip install -r plastic-ex-machina/requirements.txt
   sha256sum -c MANIFEST.sha256
-  python3 plastic-ex-machina/scripts/verify_release.py
-  python3 plastic-ex-machina/app/server.py --education operational --personal ESTATES/personal --nltk NLTK_DATA --host 0.0.0.0 --port 8080
-Never edit anything inside ESTATES/education-gen1 or ESTATES/education-gen2: they are sealed.
+  python3 plastic-ex-machina/scripts/verify_release.py          (add --no-ui without Playwright and a browser)
+  python3 plastic-ex-machina/app/server.py --education operational --personal ESTATES/personal --nltk NLTK_DATA
+  then open http://127.0.0.1:8080 on this computer.
+The server has no authentication. Use --host 0.0.0.0 only on a private network you trust, and never expose it
+to the public internet. Never edit anything inside ESTATES/education-gen1 or ESTATES/education-gen2: they are sealed.
+Software: MIT (LICENSE). Bundled data keeps its own terms: THIRD_PARTY_NOTICES.md.
 """)
+
 lines = []
 for dp, _, fs in os.walk(R):
     for f in sorted(fs):

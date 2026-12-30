@@ -1,0 +1,5 @@
+# Optional: the 25 interface checks (app/tests/ui_acceptance.py, and V6 of scripts/verify_release.py).
+# Needs a Chromium-family browser: Google Chrome at /usr/bin/google-chrome, a path in PEM_CHROME, or Playwright's
+# own Chromium (python3 -m playwright install chromium). Without these, run the verifier with --no-ui.
+-r requirements.txt
+playwright==1.63.0

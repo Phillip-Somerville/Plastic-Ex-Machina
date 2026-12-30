@@ -5,7 +5,8 @@ from playwright.sync_api import sync_playwright
 BASE, SHOTS = sys.argv[1:3]; os.makedirs(SHOTS, exist_ok=True); res = {}; errors = []
 def check(name, cond): res[name] = bool(cond)
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+    chrome = os.environ.get('PEM_CHROME') or ('/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None)   # else Playwright's own Chromium
+    b = p.chromium.launch(executable_path=chrome, args=['--no-sandbox'])
     pg = b.new_page(viewport={'width': 820, 'height': 1180}, device_scale_factor=1)
     pg.on('pageerror', lambda e: errors.append(str(e))); pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'fonts.g' not in m.text and 'ERR_' not in m.text else None)
     pg.goto(BASE, wait_until='domcontentloaded'); pg.wait_for_function("document.querySelector('#estate').textContent.includes('Education')")
