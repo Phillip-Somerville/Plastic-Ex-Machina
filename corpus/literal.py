@@ -232,7 +232,7 @@ def main():
                      item=f'{mid} {title}', extra=dict(commit=src['commit'], source_file=f'openstax/{repo}/modules/{mid}/index.cnxml',
                                                        source_sha256=hashlib.sha256(open(path, 'rb').read()).hexdigest()))
         elif fam == 'brown':
-            import nltk; nltk.data.path.insert(0, '/home/claude/nd')
+            import nltk; nltk.data.path.insert(0, os.environ.get('NLTK_DATA', 'nd'))
             from nltk.corpus import brown as B
             def detok(ws):
                 s = ' '.join(ws)

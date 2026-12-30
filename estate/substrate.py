@@ -25,7 +25,7 @@ CONTRACT = 'pem-substrate/1'; DERIVATION = 'v1'
 D_ABS, LAMBDA = 0.75, 0.5
 EDGE, BOUND = '#', '</p>'
 LN2 = math.log(2)
-MAPS = os.environ.get('PEM_ANTICIPATE_MAPS', '/home/claude/estates/education-gen2/neural/sym_type_s0_n3000.maps.json')
+import paths as _PATHS; MAPS = _PATHS.anticipate_maps()   # PEM_ANTICIPATE_MAPS, else the estates directory (paths.py)
 _M = None
 def _maps():
     global _M

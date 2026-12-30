@@ -129,7 +129,7 @@ def openstax(src):
         got += sum(len(t.split()) for t in texts)
 
 def brown(src):
-    import nltk; nltk.data.path.insert(0, '/home/claude/nd')
+    import nltk; nltk.data.path.insert(0, os.environ.get('NLTK_DATA', 'nd'))
     from nltk.corpus import brown as B
     cat = src['id'].split(':')[1]; fids = sorted(B.fileids(categories=cat)); random.Random(cat).shuffle(fids)
     def detok(ws):

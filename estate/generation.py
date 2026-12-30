@@ -45,20 +45,26 @@ def load_operational(education_root, verify=True):
     m.generation = g['generation']; return m, g
 
 # ---------------------------------------------------------------- operational designation (append-only)
-DESIGNATION = os.environ.get('PEM_DESIGNATION', '/home/claude/estates/OPERATIONAL.json')
-def designated(path=DESIGNATION):
+import paths as PATHS
+DESIGNATION = PATHS.designation()      # PEM_DESIGNATION, else OPERATIONAL.json in the estates directory (paths.py)
+def _record(path):
+    path = path or PATHS.designation()
+    if not path: PATHS._need('designation record')
+    return path
+def designated(path=None):
     """The education generation the operational machine runs on: the last entry of the append-only designation
     record. Its generator checksum must equal the generation's own record."""
-    rec = json.load(open(path)); cur = rec['designations'][-1]; root = os.path.join(os.path.dirname(os.path.abspath(path)), cur['education'])
+    path = _record(path); rec = json.load(open(path)); cur = rec['designations'][-1]; root = os.path.join(os.path.dirname(os.path.abspath(path)), cur['education'])
     g = resolve(root)
     if cur.get('generator_sha256') and cur['generator_sha256'] != g['generator_sha256']: raise RuntimeError('designation and generation disagree on the generator')
     return root, cur
-def designate(education, reason, path=DESIGNATION, reciprocal=None, anticipation=None):
+def designate(education, reason, path=None, reciprocal=None, anticipation=None):
     """Append a designation; earlier entries are never edited. Rollback is a new designation of an earlier generation.
     reciprocal: 'on' or 'off' for stage 5 anticipation (default: carried from the previous entry; absent means off).
     An absolute education path is kept as given (scratch drills); a name is resolved beside the record.
     anticipation: 'substrate' selects the adopted anticipation path; absent means Version 0.1. Not carried forward."""
     import time
+    path = _record(path)
     rec = json.load(open(path)) if os.path.exists(path) else dict(note='Append-only record of the education generation the operational machine runs on. The last entry is current.', designations=[])
     root = os.path.join(os.path.dirname(os.path.abspath(path)), education); g = resolve(root)
     m_sha = sha256(g['operational_generator'] + '.safetensors')
