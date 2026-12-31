@@ -128,7 +128,7 @@ They are illustrations, not evaluations: they show no generalisation beyond the 
 
 ## Licences and terms of use
 
-**The release package is for non-commercial research and educational use** (see `NOTICE`), because its education estates include Brown Corpus excerpts. Whether the Brown Corpus terms permit this redistribution is unresolved, and the designation does not itself establish permission. Rights holders can reach us through the repository's issues; we will amend or withdraw affected material on request. The **software** itself is under the MIT licence (`LICENSE`). The **bundled data** (education estates, checkpoints and language data) is not, and keeps its own terms, listed with attributions in `THIRD_PARTY_NOTICES.md`:
+**The release package, and the corpus archive in `archives/`, are for non-commercial research and educational use** (see `NOTICE`), because its education estates include Brown Corpus excerpts. Whether the Brown Corpus terms permit this redistribution is unresolved, and the designation does not itself establish permission. Rights holders can reach us through the repository's issues; we will amend or withdraw affected material on request. The **software** itself is under the MIT licence (`LICENSE`). The **bundled data** (education estates, checkpoints and language data) is not, and keeps its own terms, listed with attributions in `THIRD_PARTY_NOTICES.md`:
 - Project Gutenberg texts: public domain in the USA.
 - Wikipedia and Wikibooks: CC BY-SA 4.0.
 - OpenStax: CC BY 4.0, from pinned pre-2026 releases.

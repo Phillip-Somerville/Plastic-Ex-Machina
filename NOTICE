@@ -3,8 +3,9 @@ Plastic Ex Machina: terms of use for the release
 Software
   The source code is licensed under the MIT licence (LICENSE). Nothing in this notice restricts it.
 
-Bundled data (education estates, experiential checkpoints, language data)
-  The release package is distributed for non-commercial research and educational use.
+Bundled data (education estates, experiential checkpoints, language data, and the corpus archive in archives/)
+  The release package, and the data archives in this repository's archives/ folder, are distributed for
+  non-commercial research and educational use.
 
   The sealed education estates contain excerpts from the Brown Corpus (W. N. Francis and H. Kucera, Brown
   University), obtained through the NLTK data distribution. They are 76 passages, about 5% of the words. The
