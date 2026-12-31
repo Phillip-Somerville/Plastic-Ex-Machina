@@ -1,0 +1,102 @@
+{
+ "V1 environment": {
+  "ok": true,
+  "estates": "/opt/pem-rc3/PlasticExMachina-0.2-rc3/ESTATES",
+  "python": "3.13.18",
+  "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "release": "PlasticExMachina-0.2-rc3",
+  "code_commit": "d701c0db76eefd85432194349fbdf84c91dc76d9"
+ },
+ "V2 seals, designation and checkpoints": {
+  "ok": true,
+  "seals": {
+   "education-gen1": "f1ecb11982d0447d",
+   "education-gen2": "3fbb68eca4a6742e"
+  },
+  "designation_entries": 4,
+  "current": {
+   "education": "education-gen2",
+   "anticipation": "substrate",
+   "reciprocal": "on"
+  },
+  "eligibility_policy": "pem-eligibility/e1",
+  "core_sha256": "1e14e387e8a09afe"
+ },
+ "V3 conservation": {
+  "ok": true,
+  "education-gen1": {
+   "ok": true,
+   "units": 53388,
+   "passages": 1230,
+   "postings_equal": true
+  },
+  "education-gen2": {
+   "ok": true,
+   "units": 53388,
+   "passages": 1230,
+   "postings_equal": true
+  },
+  "personal-2026-12-30-jabberwocky.pex": {
+   "ok": true,
+   "passages": 1,
+   "no_change_under_policy": true
+  },
+  "personal-2026-12-31-humpty-dumpty.pex": {
+   "ok": true,
+   "passages": 2,
+   "no_change_under_policy": true
+  }
+ },
+ "V4 eligibility": {
+  "ok": true,
+  "identical_to_control": {
+   "lookup": true,
+   "passages": true,
+   "anticipate": true,
+   "words": true
+  },
+  "machine_turn": {
+   "status": "machine-derived",
+   "route": "conserved machine turn",
+   "policy": "pem-eligibility/e1",
+   "note": "conserved exactly; not experiential evidence"
+  },
+  "undeclared": {
+   "status": "undeclared",
+   "route": "undeclared dialogue",
+   "policy": "pem-eligibility/e1",
+   "note": "conserved exactly; not experiential evidence"
+  },
+  "interrogable_occurrences": 2
+ },
+ "V5 operation": {
+  "ok": true,
+  "active": true,
+  "designation_anticipation": "substrate",
+  "anticipate": "prospective",
+  "implementation": "substrate (pem-substrate/1) with Arm A through pem-faculty/1",
+  "recall": 2,
+  "ask": "faithful",
+  "teach": "faithful",
+  "feed": "faithful",
+  "conserved_turn_labelled": true,
+  "export": true,
+  "verify": true,
+  "cli": [
+   "prospective",
+   "substrate (pem-substrate/1) with Arm A through pem-faculty/1"
+  ]
+ },
+ "V6 interface": {
+  "ok": true,
+  "passed": 25,
+  "failed": [],
+  "page_errors": []
+ },
+ "V7 nothing sealed changed during verification": {
+  "ok": true,
+  "files": 22
+ },
+ "all_pass": true,
+ "seconds": 237
+}
