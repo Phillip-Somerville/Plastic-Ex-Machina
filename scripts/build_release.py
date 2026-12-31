@@ -26,7 +26,7 @@ shutil.copy(os.path.join(SRC, 'OPERATIONAL.json'), E)
 for c in CHECKPOINTS: shutil.copy(os.path.join(SRC, 'exports', c), os.path.join(E, 'exports'))
 for pkg in ('corpora/wordnet', 'taggers/averaged_perceptron_tagger_eng'):        # only the language data the classifier uses
     shutil.copytree(os.path.join(NLTK, pkg), os.path.join(R, 'NLTK_DATA', pkg))
-for f in ('LICENSE', 'THIRD_PARTY_NOTICES.md'): shutil.copy(os.path.join(R, 'plastic-ex-machina', f), R)
+for f in ('LICENSE', 'NOTICE', 'THIRD_PARTY_NOTICES.md'): shutil.copy(os.path.join(R, 'plastic-ex-machina', f), R)
 sys.dont_write_bytecode = True        # nothing is written into the release by importing from it
 sys.path.insert(0, os.path.join(R, 'plastic-ex-machina', 'estate')); os.environ['PEM_ESTATES'] = E
 import eligibility as EL, substrate as S
@@ -45,7 +45,7 @@ limitations. In short, from this folder:
   then open http://127.0.0.1:8080 on this computer.
 The server has no authentication. Use --host 0.0.0.0 only on a private network you trust, and never expose it
 to the public internet. Never edit anything inside ESTATES/education-gen1 or ESTATES/education-gen2: they are sealed.
-Software: MIT (LICENSE). Bundled data keeps its own terms: THIRD_PARTY_NOTICES.md.
+For non-commercial research and educational use (NOTICE). Software: MIT (LICENSE). Data terms and attributions: THIRD_PARTY_NOTICES.md.
 """)
 
 lines = []

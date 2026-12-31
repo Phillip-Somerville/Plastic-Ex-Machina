@@ -1,0 +1,23 @@
+Plastic Ex Machina: terms of use for the release
+
+Software
+  The source code is licensed under the MIT licence (LICENSE). Nothing in this notice restricts it.
+
+Bundled data (education estates, experiential checkpoints, language data)
+  The release package is distributed for non-commercial research and educational use.
+
+  The sealed education estates contain excerpts from the Brown Corpus (W. N. Francis and H. Kucera, Brown
+  University), obtained through the NLTK data distribution. They are 76 passages, about 5% of the words. The
+  terms published for the Brown Corpus restrict it to non-commercial and scholarly use. Those terms are not
+  fully consistent with one another, and this release follows the most restrictive reading.
+
+  Every other bundled source is under public-domain or open licences, which carry their own attribution and
+  share-alike obligations. All of them, with full attributions, are listed in THIRD_PARTY_NOTICES.md.
+
+  The licensing status of the trained neural weights, which were trained on these texts, is not resolved.
+
+Commercial use
+  Commercial use of the bundled data, or of anything built from it, needs its own clearance: for the Brown
+  Corpus material, from Brown University's Department of Linguistics and the original copyright holders.
+
+This notice is a good-faith statement of the terms as found. It is not legal advice.

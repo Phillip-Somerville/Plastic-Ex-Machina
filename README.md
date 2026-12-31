@@ -1,6 +1,6 @@
 # Plastic Ex Machina
 
-An experimental symbolic machine with a conserved literal memory. It is a research prototype by Phillip Somerville, with Chas (ChatGPT) as external reviewer and Claude as implementer.
+An experimental symbolic machine with a conserved literal memory. It is a research prototype by Phillip Somerville, with Chas (ChatGPT) as external reviewer and Claude as implementer. The code is MIT-licensed; the release package is for non-commercial research and educational use (`NOTICE`).
 
 - **What it does:** keeps every text it is given exactly, with a checkable record of where the text came from. It reorganises associations over that record, and keeps what it has recorded apart from what it derives.
 - **What it is not:** a demonstration of general semantic learning or understanding. Its word classes come from WordNet and a part-of-speech tagger. "Teaching" records the classes and definitions an operator supplies. Anticipation is prediction of the next word class, from a frozen generator combined with counts.
@@ -126,9 +126,9 @@ They are illustrations, not evaluations: they show no generalisation beyond the 
 - **Development scripts:** the test suites under `estate/tests/` and the scripts under `experiments/` reproduce the development record. They refer to the development workspace's paths and data. Releases are checked with `scripts/verify_release.py`.
 - **Version 0.1** is preserved as commit ef2bba1 (tag `v0.1`) and as `estate/anticipate.py`, the historical reference path.
 
-## Licences
+## Licences and terms of use
 
-The **software** is under the MIT licence (`LICENSE`). The **bundled data** (education estates, checkpoints and language data) is not, and keeps its own terms, listed with attributions in `THIRD_PARTY_NOTICES.md`:
+**The release package is for non-commercial research and educational use** (see `NOTICE`), because its education estates include Brown Corpus excerpts. The **software** itself is under the MIT licence (`LICENSE`). The **bundled data** (education estates, checkpoints and language data) is not, and keeps its own terms, listed with attributions in `THIRD_PARTY_NOTICES.md`:
 - Project Gutenberg texts: public domain in the USA.
 - Wikipedia and Wikibooks: CC BY-SA 4.0.
 - OpenStax: CC BY 4.0, from pinned pre-2026 releases.
