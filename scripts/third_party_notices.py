@@ -58,7 +58,8 @@ These figures come from the sealed `education-gen2`. `education-gen1` has the sa
 - **The Brown Corpus** (W. N. Francis and H. Kucera, Brown University, 1964; revised 1971 and 1979) comes through the NLTK data distribution. **Its terms are unresolved.**
   - The corpus README in that distribution states: "Distributed with the permission of the copyright holder, redistribution permitted." That is the statement recorded in the estates.
   - The NLTK data index lists the same package as "May be used for non-commercial purposes", and NLTK's dataset licence summary groups it under non-commercial or educational use.
-  - Until the rights holder or NLTK clarifies, treat the Brown Corpus material in the education estates as **redistributable for non-commercial research and educational use only.**
+  - The original Brown Corpus manual is stricter still. It asks permission for reproduction beyond short extracts, and it treats the tagged version, the form NLTK distributes, as copyrighted as a whole by Francis and Kucera.
+  - **This redistribution has not been confirmed with the rights holders.** The release is designated for non-commercial research and educational use (`NOTICE`), but that designation does not itself establish permission. Rights holders may ask for the material to be amended or withdrawn; contact details are in `NOTICE`.
 
 ### Wikipedia (CC BY-SA 4.0)
 
