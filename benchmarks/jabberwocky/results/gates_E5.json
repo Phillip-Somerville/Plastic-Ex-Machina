@@ -1,0 +1,17 @@
+{
+ "gate": "E5 conservation",
+ "ok": true,
+ "before": {
+  "at": "2027-01-01T22:23:12+0000",
+  "ok": true
+ },
+ "after": {
+  "at": "2027-01-01T22:26:22+0000",
+  "ok": true
+ },
+ "conservation_checksums_identical": true,
+ "estate_and_checkpoint_file_checksums_unchanged": true,
+ "files_checked": "education-gen2 literal.sqlite and associative.sqlite; both checkpoint exports (16-character checksum prefixes)",
+ "seals": "check_seals.py against estate/tests/adoption/seals_reference.json: ok before and after (gates_run.log)",
+ "note": "run by the wrapper around gates.py (run_gates.sh), clean run 5; recorded here as the separate E5 entry"
+}
