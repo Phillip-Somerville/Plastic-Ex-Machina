@@ -1,0 +1,47 @@
+opened; checksum verified 2d6b46664321b5cbff725ae2d145fe9345c0f9a353942ebdda445ac62a306a81
+confirmatory {'passages': 64, 'words': 78269, 'paragraphs': 1008, 'targets_held_out': 8480, 'targets_absent': 2089, 'held_out_families_scored': 1323}
+nonce set 5c1a9794213ee8b11a3864151140447e24fc63d297fb2439c048dcd67cc5f259
+scored A E0 3.337 6
+scored B E0 2.1911 6
+scored C_mu10 E0 2.2185 129
+scored C_half E0 2.1422 186
+scored D E0 2.2809 188
+scored D_R E0 2.9873 189
+scored I E0 2.206 191
+scored Gs E0 2.2056 193
+scored Gp E0 2.2032 194
+scored S E0 2.5581 196
+scored I E1 2.2023 198
+scored Gs E1 2.2018 199
+scored Gp E1 2.201 201
+scored S E1 2.5467 203
+scored I E2 2.2029 204
+scored Gs E2 2.2041 206
+scored Gp E2 2.2037 207
+scored S E2 2.5556 209
+scored I E3 2.2172 211
+scored Gs E3 2.2171 212
+scored Gp E3 2.2203 214
+scored S E3 2.5553 216
+scored E_shuffled E0 2.206 218
+F done
+VERDICT O1 {'E0': ('C_half', -0.0637, [-0.095, -0.0362]), 'E1': ('C_half', -0.06, [-0.1052, -0.0197]), 'E2': ('C_half', -0.0607, [-0.097, -0.0288]), 'E3': ('C_half', -0.0749, [-0.1144, -0.0405])}
+capacity 0.125 {'A': 3.3318, 'B': 2.4132, 'C_mu10': 2.3738, 'C_half': 2.3328, 'D': 2.3728, 'I': 2.4779, 'Gs': 2.4757, 'Gp': 2.4617, 'S': 3.1897} 249
+capacity 0.25 {'A': 3.3342, 'B': 2.3235, 'C_mu10': 2.3046, 'C_half': 2.2578, 'D': 2.3374, 'I': 2.366, 'Gs': 2.3632, 'Gp': 2.3498, 'S': 2.9063} 291
+capacity 0.5 {'A': 3.3367, 'B': 2.2496, 'C_mu10': 2.2561, 'C_half': 2.2001, 'D': 2.3076, 'I': 2.2761, 'Gs': 2.2735, 'Gp': 2.2584, 'S': 2.732} 385
+capacity 1.0 {'A': 3.337, 'B': 2.1911, 'C_mu10': 2.2185, 'C_half': 2.1422, 'D': 2.2809, 'I': 2.206, 'Gs': 2.2056, 'Gp': 2.2032, 'S': 2.5581} 566
+accumulation done
+geometry done
+absent done
+condition deriv {'A': 3.337, 'B': 2.1913, 'C_mu10': 2.2174, 'C_half': 2.1419, 'D': 2.2809, 'I': 2.2061, 'Gs': 2.2057, 'Gp': 2.2033, 'S': 2.5584} 809
+condition type_tag {'A': 3.337, 'B': 2.1654, 'C_mu10': 2.1714, 'C_half': 2.0931, 'D': 2.2548, 'I': 2.1797, 'Gs': 2.178, 'Gp': 2.1898, 'S': 2.6468} 980
+condition occurrence {'A': 3.337, 'B': 2.1678, 'C_mu10': 2.1661, 'C_half': 2.0936, 'D': 2.2337, 'I': 2.1877, 'Gs': 2.1851, 'Gp': 2.1874, 'S': 2.6452} 1334
+nonce set scored
+jabberwocky a_original {'A': 2.597, 'B': 2.154, 'C_mu10': 2.212, 'C_half': 2.244, 'D': 2.551, 'I': 2.103, 'Gs': 2.103, 'Gp': 2.102, 'S': 2.337}
+jabberwocky a_oracle {'A': 2.597, 'B': 2.169, 'C_mu10': 2.141, 'C_half': 2.185, 'D': 2.555, 'I': 2.288, 'Gs': 2.288, 'Gp': 2.176, 'S': 3.142}
+jabberwocky b_suffix_kept {'A': 2.597, 'B': 2.154, 'C_mu10': 2.212, 'C_half': 2.244, 'D': 2.551, 'I': 2.103, 'Gs': 2.103, 'Gp': 2.102, 'S': 2.337}
+jabberwocky b_suffix_stripped {'A': 2.597, 'B': 2.154, 'C_mu10': 2.212, 'C_half': 2.244, 'D': 2.551, 'I': 2.103, 'Gs': 2.103, 'Gp': 2.102, 'S': 2.337}
+jabberwocky b_kept_suffix_classes {'A': 2.597, 'B': 2.385, 'C_mu10': 2.374, 'C_half': 2.322, 'D': 2.704, 'I': 2.377, 'Gs': 2.377, 'Gp': 2.33, 'S': 3.101}
+jabberwocky b_stripped_suffix_classes {'A': 2.597, 'B': 2.373, 'C_mu10': 2.343, 'C_half': 2.399, 'D': 2.709, 'I': 2.356, 'Gs': 2.356, 'Gp': 2.368, 'S': 3.228}
+jabberwocky c_shuffled {'A': 2.597, 'B': 2.154, 'C_mu10': 2.861, 'C_half': 3.039, 'D': 2.708, 'I': 2.103, 'Gs': 2.103, 'Gp': 2.102, 'S': 2.337}
+DONE 1436 s

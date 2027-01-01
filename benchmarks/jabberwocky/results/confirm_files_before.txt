@@ -1,0 +1,6 @@
+d8396f4d476af440981ff1e715bb1e409d60d2b9021dde89c55e573df8fa5ac4  /home/claude/estates/education-gen2/associative.sqlite
+9ec70b386a140411fe08bc58196fb1e14d51f9ec276f1863779e47cd00349f7b  /home/claude/estates/education-gen2/literal.sqlite
+4ae8b7bd32f60a29c9db2ffbd3e12f153bcb6ca61e1382bfac6418f23fcd4cee  /home/claude/estates/exports/personal-2026-12-30-jabberwocky.pex
+514dacfe60496a8f7da3935221c13da4bb1bd90e9c5d73e8fe76b7dc5ff41789  /home/claude/estates/exports/personal-2026-12-31-humpty-dumpty.pex
+a691f2324199171909f6ec46cf9816793ff19b52401ea5592ce1f231f6caedc5  /home/claude/estates/education-gen2/neural/sym_type_s0_n3000.safetensors
+2d6b46664321b5cbff725ae2d145fe9345c0f9a353942ebdda445ac62a306a81  benchmarks/stagecplus/fresh/fresh_phase2_sealed.jsonl
