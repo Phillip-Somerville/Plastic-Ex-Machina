@@ -1,0 +1,16 @@
+E5 conservation before: 0
+{"ok": true,
+gates exit 0
+construction {"corpus_records_joined": 1230, "corpus_records_unmatched": 0, "train_passages": 956, "dev_passages": 211, "train_tokens": 1102351, "families": 32324, "eligible_open_class_families": 30593, "held_out_families": 6120, "training_tokens_masked_before_tagging": 121879, "dictionary_entries":
+targets: reference 445654 dev 31344 (absent from estate: 5723 )
+PASS E1 leakage {"target_family_symbols_visible_in_chains": 0, "dictionary_entries_from_held_out_families": 0, "derivational_relatives_in_windows": 291, "same_class_neighbours": 81010, "neighbours_examined": 1215924, "occurrence_symbols_read": 0, "note": "(ii) and (iii) are reported, as registered; 
+PASS E2 iterator conformance {"verify_py_sha256": "34c2ef112b4d90ed65fa34c2c0d6e9975d4e474eb4d643de671cb8ef851652ec", "verify_py_last_line": "ALL CHECKS PASSED", "published_vectors": "forward-map, inverse-candidate, six certificate vectors and exhaustive L<=10 round trip", "open_loop_steps_checked":
+PASS E3 horizon {"L_exact_bits": 22, "L_exact_symbols": 2.2, "recovery_criterion": "largest L such that the canonical decoder (branch by the threshold T, inverse k_of) recovers the last L control bits exactly in every tested history: 20000 random 80-bit histories and 20000 real dev chains", "recover
+PASS E4 determinism {"signatures_sha256": "b64a8ed4b57c69290ebba9fe749fd3e626f3dc44b6f48b9891639bfe02973307", "run1_bits": 2.4237622704745823, "run2_bits": 2.4237622704745823, "provisional_dev_log_loss_bits": 2.4238, "unconditional_prior_dev_bits": 3.1282, "note": "provisional estimator (k=64, beta=
+PASS E6 sealed-set checksum {"sha256": "2d6b46664321b5cbff725ae2d145fe9345c0f9a353942ebdda445ac62a306a81", "note": "bytes read for the checksum only; not parsed, not scored"}
+PASS E7 nonce invariance {"jabberwocky_invented_words": ["bandersnatch", "beamish", "borogoves", "brillig", "burbled", "callay", "callooh", "chortled", "frabjous", "frumious", "galumphing", "gimble", "gyre", "jabberwock", "jubjub", "manxome", "mimsy", "mome", "outgrabe", "raths", "slithy", "toves", 
+ALL GATES PASS (105 s)
+E5 conservation after: 0
+{"ok": true,
+estate and checkpoint files unchanged
+run done

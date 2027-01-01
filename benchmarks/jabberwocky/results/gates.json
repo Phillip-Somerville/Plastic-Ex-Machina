@@ -1,0 +1,163 @@
+{
+ "E1 leakage": {
+  "ok": true,
+  "target_family_symbols_visible_in_chains": 0,
+  "dictionary_entries_from_held_out_families": 0,
+  "derivational_relatives_in_windows": 291,
+  "same_class_neighbours": 81010,
+  "neighbours_examined": 1215924,
+  "occurrence_symbols_read": 0,
+  "note": "(ii) and (iii) are reported, as registered; (iii) is legitimate evidence"
+ },
+ "E2 iterator conformance": {
+  "ok": true,
+  "verify_py_sha256": "34c2ef112b4d90ed65fa34c2c0d6e9975d4e474eb4d643de671cb8ef851652ec",
+  "verify_py_last_line": "ALL CHECKS PASSED",
+  "published_vectors": "forward-map, inverse-candidate, six certificate vectors and exhaustive L<=10 round trip",
+  "open_loop_steps_checked": 320000,
+  "all_states_in_invariant_interval": true,
+  "digestion_uses_frozen_fwd": true
+ },
+ "E3 horizon": {
+  "ok": true,
+  "L_exact_bits": 22,
+  "L_exact_symbols": 2.2,
+  "recovery_criterion": "largest L such that the canonical decoder (branch by the threshold T, inverse k_of) recovers the last L control bits exactly in every tested history: 20000 random 80-bit histories and 20000 real dev chains",
+  "recovery_share_by_L": {
+   "20": 1.0,
+   "24": 0.996375,
+   "26": 0.94585,
+   "28": 0.7815,
+   "30": 0.260675,
+   "32": 0.05385,
+   "36": 0.000875,
+   "40": 2.5e-05
+  },
+  "mu_per_bit": 0.379488,
+  "mu_per_symbol": 6.194085253705474e-05,
+  "median_r64": 0.0006426805874811328,
+  "persistence_by_distance": {
+   "1": {
+    "p_changed": 1.0,
+    "median_displacement": 0.3279250122650176,
+    "median_ratio_to_r64": 456.6625923508617,
+    "share_ratio_ge_1": 0.988
+   },
+   "2": {
+    "p_changed": 1.0,
+    "median_displacement": 2.0842043127300425e-05,
+    "median_ratio_to_r64": 0.03063200364386269,
+    "share_ratio_ge_1": 0.2598
+   },
+   "3": {
+    "p_changed": 0.9986,
+    "median_displacement": 1.2033808394207313e-09,
+    "median_ratio_to_r64": 1.7897101160804968e-06,
+    "share_ratio_ge_1": 0.0036
+   },
+   "4": {
+    "p_changed": 0.0332,
+    "median_displacement": 0.0,
+    "median_ratio_to_r64": 0.0,
+    "share_ratio_ge_1": 0.0
+   },
+   "5": {
+    "p_changed": 0.0,
+    "median_displacement": 0.0,
+    "median_ratio_to_r64": 0.0,
+    "share_ratio_ge_1": 0.0
+   },
+   "6": {
+    "p_changed": 0.0,
+    "median_displacement": 0.0,
+    "median_ratio_to_r64": 0.0,
+    "share_ratio_ge_1": 0.0
+   },
+   "7": {
+    "p_changed": 0.0,
+    "median_displacement": 0.0,
+    "median_ratio_to_r64": 0.0,
+    "share_ratio_ge_1": 0.0
+   },
+   "8": {
+    "p_changed": 0.0,
+    "median_displacement": 0.0,
+    "median_ratio_to_r64": 0.0,
+    "share_ratio_ge_1": 0.0
+   }
+  },
+  "discriminative_persistence_horizon_symbols": 1,
+  "reference_signatures": 100000,
+  "probes": 5000
+ },
+ "E4 determinism": {
+  "ok": true,
+  "signatures_sha256": "b64a8ed4b57c69290ebba9fe749fd3e626f3dc44b6f48b9891639bfe02973307",
+  "run1_bits": 2.4237622704745823,
+  "run2_bits": 2.4237622704745823,
+  "provisional_dev_log_loss_bits": 2.4238,
+  "unconditional_prior_dev_bits": 3.1282,
+  "note": "provisional estimator (k=64, beta=8, window 4, E0) on dev, for the determinism check only: not evidence, fixes no registered choice"
+ },
+ "E6 sealed-set checksum": {
+  "ok": true,
+  "sha256": "2d6b46664321b5cbff725ae2d145fe9345c0f9a353942ebdda445ac62a306a81",
+  "note": "bytes read for the checksum only; not parsed, not scored"
+ },
+ "E7 nonce invariance": {
+  "ok": true,
+  "jabberwocky_invented_words": [
+   "bandersnatch",
+   "beamish",
+   "borogoves",
+   "brillig",
+   "burbled",
+   "callay",
+   "callooh",
+   "chortled",
+   "frabjous",
+   "frumious",
+   "galumphing",
+   "gimble",
+   "gyre",
+   "jabberwock",
+   "jubjub",
+   "manxome",
+   "mimsy",
+   "mome",
+   "outgrabe",
+   "raths",
+   "slithy",
+   "toves",
+   "tulgey",
+   "tumtum",
+   "uffish",
+   "vorpal",
+   "wabe",
+   "whiffling"
+  ],
+  "poem_signatures_identical": true,
+  "dev_sample_paragraphs": 300,
+  "dev_signatures_identical": true,
+  "note": "under the primary UNKNOWN encoding, suffix-kept and suffix-stripped nonces give identical chains and signatures in all windows and encodings"
+ },
+ "construction": {
+  "corpus_records_joined": 1230,
+  "corpus_records_unmatched": 0,
+  "train_passages": 956,
+  "dev_passages": 211,
+  "train_tokens": 1102351,
+  "families": 32324,
+  "eligible_open_class_families": 30593,
+  "held_out_families": 6120,
+  "training_tokens_masked_before_tagging": 121879,
+  "dictionary_entries": 35118,
+  "code_set": 873,
+  "placeholder": "qzxv",
+  "reference_targets": 445654,
+  "dev_targets": 31344,
+  "dev_targets_absent": 5723
+ },
+ "all_pass": true,
+ "seconds": 105
+}
