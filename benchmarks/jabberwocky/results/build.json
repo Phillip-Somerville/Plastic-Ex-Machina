@@ -1,0 +1,10 @@
+{
+ "held_out_families": 6120,
+ "families": 32324,
+ "dictionary_entries": 35118,
+ "code_set": 873,
+ "reference_targets": 445654,
+ "dev_targets": 31344,
+ "dev_absent": 5723,
+ "seconds": 67
+}
